@@ -4,17 +4,17 @@ spriteTypes = {
 		name = "GFX_focus_unavailable_IMA"
 		textureFile = "gfx/interface/focusview/titlebar/focus_unavailable_IMA.dds"
 	}
-	
+
 	spriteType = {
 		name = "GFX_focus_can_start_IMA"
 		textureFile = "gfx/interface/focusview/titlebar/focus_can_start_IMA.dds"
 	}
 
 	SpriteType = {
-		name = "GFX_focus_current_IMA"  
+		name = "GFX_focus_current_IMA"
 		texturefile = "gfx/interface/focusview/titlebar/focus_can_start_IMA.dds"
 		effectFile = "gfx/FX/buttonstate_onlydisable.lua"
-		#effectFile = "gfx/FX/buttonstate.lua"		
+		#effectFile = "gfx/FX/buttonstate.lua"
 		animation = {
 			animationmaskfile = "gfx/interface/focusview/titlebar/focus_ongoing_mask2.dds"
 			animationtexturefile = "gfx/interface/focusview/titlebar/focus_ongoing_texture.dds" 	# <- the animated file
@@ -25,7 +25,7 @@ spriteTypes = {
 			animationblendmode = "add"       #add, multiply, overlay
 			animationtype = "rotating"      #scrolling, rotating, pulsing
 			animationrotationoffset = { x = 0.0 y = 0.0 }
-			animationtexturescale = { x = 1.0 y = 1.0 } 
+			animationtexturescale = { x = 1.0 y = 1.0 }
 			#animationframes = {1 2 3 }
 		}
 		animation = {
@@ -38,7 +38,7 @@ spriteTypes = {
 			animationblendmode = "add"       #add, multiply, overlay
 			animationtype = "rotating_ccw"      #scrolling, rotating, pulsing
 			animationrotationoffset = { x = 0.0 y = 0.0 }
-			animationtexturescale = { x = 1.0 y = 1.0 } 
+			animationtexturescale = { x = 1.0 y = 1.0 }
 			#animationframes = {1 2 3 }
 		}
 		legacy_lazy_load = no
@@ -48,7 +48,7 @@ spriteTypes = {
 		name = "GFX_focus_completed_IMA"
 		texturefile = "gfx/interface/focusview/titlebar/focus_completed_IMA.dds"
 		effectFile = "gfx/FX/buttonstate_onlydisable.lua"
-		#effectFile = "gfx/FX/buttonstate.lua"		
+		#effectFile = "gfx/FX/buttonstate.lua"
 		animation = {
 			animationmaskfile = "gfx/interface/focusview/titlebar/focus_completed_mask.dds"
 			animationtexturefile = "gfx/interface/focusview/titlebar/focus_completed_texture.dds" 	# <- the animated file
@@ -59,10 +59,10 @@ spriteTypes = {
 			animationblendmode = "add"       #add, multiply, overlay
 			animationtype = "scrolling"      #scrolling, rotating, pulsing
 			animationrotationoffset = { x = 0.0 y = 0.0 }
-			animationtexturescale = { x = 1.0 y = 1.0 } 
+			animationtexturescale = { x = 1.0 y = 1.0 }
 			#animationframes = {1 2 3 }
 		}
-	
+
 		legacy_lazy_load = no
 	}
 
@@ -71,17 +71,17 @@ spriteTypes = {
 		name = "GFX_focus_unavailable_ICG"
 		textureFile = "gfx/interface/focusview/titlebar/focus_unavailable_ICG.dds"
 	}
-	
+
 	spriteType = {
 		name = "GFX_focus_can_start_ICG"
 		textureFile = "gfx/interface/focusview/titlebar/focus_can_start_ICG.dds"
 	}
 
 	SpriteType = {
-		name = "GFX_focus_current_ICG"  
+		name = "GFX_focus_current_ICG"
 		texturefile = "gfx/interface/focusview/titlebar/focus_can_start_ICG.dds"
 		effectFile = "gfx/FX/buttonstate_onlydisable.lua"
-		#effectFile = "gfx/FX/buttonstate.lua"		
+		#effectFile = "gfx/FX/buttonstate.lua"
 		animation = {
 			animationmaskfile = "gfx/interface/focusview/titlebar/focus_ongoing_mask2.dds"
 			animationtexturefile = "gfx/interface/focusview/titlebar/focus_ongoing_texture.dds" 	# <- the animated file
@@ -92,7 +92,7 @@ spriteTypes = {
 			animationblendmode = "add"       #add, multiply, overlay
 			animationtype = "rotating"      #scrolling, rotating, pulsing
 			animationrotationoffset = { x = 0.0 y = 0.0 }
-			animationtexturescale = { x = 1.0 y = 1.0 } 
+			animationtexturescale = { x = 1.0 y = 1.0 }
 			#animationframes = {1 2 3 }
 		}
 		animation = {
@@ -105,7 +105,7 @@ spriteTypes = {
 			animationblendmode = "add"       #add, multiply, overlay
 			animationtype = "rotating_ccw"      #scrolling, rotating, pulsing
 			animationrotationoffset = { x = 0.0 y = 0.0 }
-			animationtexturescale = { x = 1.0 y = 1.0 } 
+			animationtexturescale = { x = 1.0 y = 1.0 }
 			#animationframes = {1 2 3 }
 		}
 		legacy_lazy_load = no
@@ -115,7 +115,7 @@ spriteTypes = {
 		name = "GFX_focus_completed_ICG"
 		texturefile = "gfx/interface/focusview/titlebar/focus_completed_ICG.dds"
 		effectFile = "gfx/FX/buttonstate_onlydisable.lua"
-		#effectFile = "gfx/FX/buttonstate.lua"		
+		#effectFile = "gfx/FX/buttonstate.lua"
 		animation = {
 			animationmaskfile = "gfx/interface/focusview/titlebar/focus_completed_mask.dds"
 			animationtexturefile = "gfx/interface/focusview/titlebar/focus_completed_texture.dds" 	# <- the animated file
@@ -126,10 +126,10 @@ spriteTypes = {
 			animationblendmode = "add"       #add, multiply, overlay
 			animationtype = "scrolling"      #scrolling, rotating, pulsing
 			animationrotationoffset = { x = 0.0 y = 0.0 }
-			animationtexturescale = { x = 1.0 y = 1.0 } 
+			animationtexturescale = { x = 1.0 y = 1.0 }
 			#animationframes = {1 2 3 }
 		}
-	
+
 		legacy_lazy_load = no
 	}
 
@@ -138,17 +138,17 @@ spriteTypes = {
 		name = "GFX_focus_unavailable_IML"
 		textureFile = "gfx/interface/focusview/titlebar/focus_unavailable_IML.dds"
 	}
-	
+
 	spriteType = {
 		name = "GFX_focus_can_start_IML"
 		textureFile = "gfx/interface/focusview/titlebar/focus_can_start_IML.dds"
 	}
 
 	SpriteType = {
-		name = "GFX_focus_current_IML"  
+		name = "GFX_focus_current_IML"
 		texturefile = "gfx/interface/focusview/titlebar/focus_can_start_IML.dds"
 		effectFile = "gfx/FX/buttonstate_onlydisable.lua"
-		#effectFile = "gfx/FX/buttonstate.lua"		
+		#effectFile = "gfx/FX/buttonstate.lua"
 		animation = {
 			animationmaskfile = "gfx/interface/focusview/titlebar/focus_ongoing_mask2.dds"
 			animationtexturefile = "gfx/interface/focusview/titlebar/focus_ongoing_texture.dds" 	# <- the animated file
@@ -159,7 +159,7 @@ spriteTypes = {
 			animationblendmode = "add"       #add, multiply, overlay
 			animationtype = "rotating"      #scrolling, rotating, pulsing
 			animationrotationoffset = { x = 0.0 y = 0.0 }
-			animationtexturescale = { x = 1.0 y = 1.0 } 
+			animationtexturescale = { x = 1.0 y = 1.0 }
 			#animationframes = {1 2 3 }
 		}
 		animation = {
@@ -172,7 +172,7 @@ spriteTypes = {
 			animationblendmode = "add"       #add, multiply, overlay
 			animationtype = "rotating_ccw"      #scrolling, rotating, pulsing
 			animationrotationoffset = { x = 0.0 y = 0.0 }
-			animationtexturescale = { x = 1.0 y = 1.0 } 
+			animationtexturescale = { x = 1.0 y = 1.0 }
 			#animationframes = {1 2 3 }
 		}
 		legacy_lazy_load = no
@@ -182,7 +182,7 @@ spriteTypes = {
 		name = "GFX_focus_completed_IML"
 		texturefile = "gfx/interface/focusview/titlebar/focus_completed_IML.dds"
 		effectFile = "gfx/FX/buttonstate_onlydisable.lua"
-		#effectFile = "gfx/FX/buttonstate.lua"		
+		#effectFile = "gfx/FX/buttonstate.lua"
 		animation = {
 			animationmaskfile = "gfx/interface/focusview/titlebar/focus_completed_mask.dds"
 			animationtexturefile = "gfx/interface/focusview/titlebar/focus_completed_texture.dds" 	# <- the animated file
@@ -193,10 +193,10 @@ spriteTypes = {
 			animationblendmode = "add"       #add, multiply, overlay
 			animationtype = "scrolling"      #scrolling, rotating, pulsing
 			animationrotationoffset = { x = 0.0 y = 0.0 }
-			animationtexturescale = { x = 1.0 y = 1.0 } 
+			animationtexturescale = { x = 1.0 y = 1.0 }
 			#animationframes = {1 2 3 }
 		}
-	
+
 		legacy_lazy_load = no
 	}
 
@@ -205,17 +205,17 @@ spriteTypes = {
 		name = "GFX_focus_unavailable_ISC"
 		textureFile = "gfx/interface/focusview/titlebar/focus_unavailable_ISC.dds"
 	}
-	
+
 	spriteType = {
 		name = "GFX_focus_can_start_ISC"
 		textureFile = "gfx/interface/focusview/titlebar/focus_can_start_ISC.dds"
 	}
 
 	SpriteType = {
-		name = "GFX_focus_current_ISC"  
+		name = "GFX_focus_current_ISC"
 		texturefile = "gfx/interface/focusview/titlebar/focus_can_start_ISC.dds"
 		effectFile = "gfx/FX/buttonstate_onlydisable.lua"
-		#effectFile = "gfx/FX/buttonstate.lua"		
+		#effectFile = "gfx/FX/buttonstate.lua"
 		animation = {
 			animationmaskfile = "gfx/interface/focusview/titlebar/focus_ongoing_mask2.dds"
 			animationtexturefile = "gfx/interface/focusview/titlebar/focus_ongoing_texture.dds" 	# <- the animated file
@@ -226,7 +226,7 @@ spriteTypes = {
 			animationblendmode = "add"       #add, multiply, overlay
 			animationtype = "rotating"      #scrolling, rotating, pulsing
 			animationrotationoffset = { x = 0.0 y = 0.0 }
-			animationtexturescale = { x = 1.0 y = 1.0 } 
+			animationtexturescale = { x = 1.0 y = 1.0 }
 			#animationframes = {1 2 3 }
 		}
 		animation = {
@@ -239,7 +239,7 @@ spriteTypes = {
 			animationblendmode = "add"       #add, multiply, overlay
 			animationtype = "rotating_ccw"      #scrolling, rotating, pulsing
 			animationrotationoffset = { x = 0.0 y = 0.0 }
-			animationtexturescale = { x = 1.0 y = 1.0 } 
+			animationtexturescale = { x = 1.0 y = 1.0 }
 			#animationframes = {1 2 3 }
 		}
 		legacy_lazy_load = no
@@ -249,7 +249,7 @@ spriteTypes = {
 		name = "GFX_focus_completed_ISC"
 		texturefile = "gfx/interface/focusview/titlebar/focus_completed_ISC.dds"
 		effectFile = "gfx/FX/buttonstate_onlydisable.lua"
-		#effectFile = "gfx/FX/buttonstate.lua"		
+		#effectFile = "gfx/FX/buttonstate.lua"
 		animation = {
 			animationmaskfile = "gfx/interface/focusview/titlebar/focus_completed_mask.dds"
 			animationtexturefile = "gfx/interface/focusview/titlebar/focus_completed_texture.dds" 	# <- the animated file
@@ -260,10 +260,10 @@ spriteTypes = {
 			animationblendmode = "add"       #add, multiply, overlay
 			animationtype = "scrolling"      #scrolling, rotating, pulsing
 			animationrotationoffset = { x = 0.0 y = 0.0 }
-			animationtexturescale = { x = 1.0 y = 1.0 } 
+			animationtexturescale = { x = 1.0 y = 1.0 }
 			#animationframes = {1 2 3 }
 		}
-	
+
 		legacy_lazy_load = no
 	}
 
@@ -272,17 +272,17 @@ spriteTypes = {
 		name = "GFX_focus_unavailable_ISM"
 		textureFile = "gfx/interface/focusview/titlebar/focus_unavailable_ISM.dds"
 	}
-	
+
 	spriteType = {
 		name = "GFX_focus_can_start_ISM"
 		textureFile = "gfx/interface/focusview/titlebar/focus_can_start_ISM.dds"
 	}
 
 	SpriteType = {
-		name = "GFX_focus_current_ISM"  
+		name = "GFX_focus_current_ISM"
 		texturefile = "gfx/interface/focusview/titlebar/focus_can_start_ISM.dds"
 		effectFile = "gfx/FX/buttonstate_onlydisable.lua"
-		#effectFile = "gfx/FX/buttonstate.lua"		
+		#effectFile = "gfx/FX/buttonstate.lua"
 		animation = {
 			animationmaskfile = "gfx/interface/focusview/titlebar/focus_ongoing_mask2.dds"
 			animationtexturefile = "gfx/interface/focusview/titlebar/focus_ongoing_texture.dds" 	# <- the animated file
@@ -293,7 +293,7 @@ spriteTypes = {
 			animationblendmode = "add"       #add, multiply, overlay
 			animationtype = "rotating"      #scrolling, rotating, pulsing
 			animationrotationoffset = { x = 0.0 y = 0.0 }
-			animationtexturescale = { x = 1.0 y = 1.0 } 
+			animationtexturescale = { x = 1.0 y = 1.0 }
 			#animationframes = {1 2 3 }
 		}
 		animation = {
@@ -306,7 +306,7 @@ spriteTypes = {
 			animationblendmode = "add"       #add, multiply, overlay
 			animationtype = "rotating_ccw"      #scrolling, rotating, pulsing
 			animationrotationoffset = { x = 0.0 y = 0.0 }
-			animationtexturescale = { x = 1.0 y = 1.0 } 
+			animationtexturescale = { x = 1.0 y = 1.0 }
 			#animationframes = {1 2 3 }
 		}
 		legacy_lazy_load = no
@@ -316,7 +316,7 @@ spriteTypes = {
 		name = "GFX_focus_completed_ISM"
 		texturefile = "gfx/interface/focusview/titlebar/focus_completed_ISM.dds"
 		effectFile = "gfx/FX/buttonstate_onlydisable.lua"
-		#effectFile = "gfx/FX/buttonstate.lua"		
+		#effectFile = "gfx/FX/buttonstate.lua"
 		animation = {
 			animationmaskfile = "gfx/interface/focusview/titlebar/focus_completed_mask.dds"
 			animationtexturefile = "gfx/interface/focusview/titlebar/focus_completed_texture.dds" 	# <- the animated file
@@ -327,10 +327,10 @@ spriteTypes = {
 			animationblendmode = "add"       #add, multiply, overlay
 			animationtype = "scrolling"      #scrolling, rotating, pulsing
 			animationrotationoffset = { x = 0.0 y = 0.0 }
-			animationtexturescale = { x = 1.0 y = 1.0 } 
+			animationtexturescale = { x = 1.0 y = 1.0 }
 			#animationframes = {1 2 3 }
 		}
-	
+
 		legacy_lazy_load = no
 	}
 
@@ -339,17 +339,17 @@ spriteTypes = {
 		name = "GFX_focus_unavailable_IDS"
 		textureFile = "gfx/interface/focusview/titlebar/focus_unavailable_IDS.dds"
 	}
-	
+
 	spriteType = {
 		name = "GFX_focus_can_start_IDS"
 		textureFile = "gfx/interface/focusview/titlebar/focus_can_start_IDS.dds"
 	}
 
 	SpriteType = {
-		name = "GFX_focus_current_IDS"  
+		name = "GFX_focus_current_IDS"
 		texturefile = "gfx/interface/focusview/titlebar/focus_can_start_IDS.dds"
 		effectFile = "gfx/FX/buttonstate_onlydisable.lua"
-		#effectFile = "gfx/FX/buttonstate.lua"		
+		#effectFile = "gfx/FX/buttonstate.lua"
 		animation = {
 			animationmaskfile = "gfx/interface/focusview/titlebar/focus_ongoing_mask2.dds"
 			animationtexturefile = "gfx/interface/focusview/titlebar/focus_ongoing_texture.dds" 	# <- the animated file
@@ -360,7 +360,7 @@ spriteTypes = {
 			animationblendmode = "add"       #add, multiply, overlay
 			animationtype = "rotating"      #scrolling, rotating, pulsing
 			animationrotationoffset = { x = 0.0 y = 0.0 }
-			animationtexturescale = { x = 1.0 y = 1.0 } 
+			animationtexturescale = { x = 1.0 y = 1.0 }
 			#animationframes = {1 2 3 }
 		}
 		animation = {
@@ -373,7 +373,7 @@ spriteTypes = {
 			animationblendmode = "add"       #add, multiply, overlay
 			animationtype = "rotating_ccw"      #scrolling, rotating, pulsing
 			animationrotationoffset = { x = 0.0 y = 0.0 }
-			animationtexturescale = { x = 1.0 y = 1.0 } 
+			animationtexturescale = { x = 1.0 y = 1.0 }
 			#animationframes = {1 2 3 }
 		}
 		legacy_lazy_load = no
@@ -383,7 +383,7 @@ spriteTypes = {
 		name = "GFX_focus_completed_IDS"
 		texturefile = "gfx/interface/focusview/titlebar/focus_completed_IDS.dds"
 		effectFile = "gfx/FX/buttonstate_onlydisable.lua"
-		#effectFile = "gfx/FX/buttonstate.lua"		
+		#effectFile = "gfx/FX/buttonstate.lua"
 		animation = {
 			animationmaskfile = "gfx/interface/focusview/titlebar/focus_completed_mask.dds"
 			animationtexturefile = "gfx/interface/focusview/titlebar/focus_completed_texture.dds" 	# <- the animated file
@@ -394,10 +394,10 @@ spriteTypes = {
 			animationblendmode = "add"       #add, multiply, overlay
 			animationtype = "scrolling"      #scrolling, rotating, pulsing
 			animationrotationoffset = { x = 0.0 y = 0.0 }
-			animationtexturescale = { x = 1.0 y = 1.0 } 
+			animationtexturescale = { x = 1.0 y = 1.0 }
 			#animationframes = {1 2 3 }
 		}
-	
+
 		legacy_lazy_load = no
 	}
 
@@ -406,17 +406,17 @@ spriteTypes = {
 		name = "GFX_focus_unavailable_IGM"
 		textureFile = "gfx/interface/focusview/titlebar/focus_unavailable_IGM.dds"
 	}
-	
+
 	spriteType = {
 		name = "GFX_focus_can_start_IGM"
 		textureFile = "gfx/interface/focusview/titlebar/focus_can_start_IGM.dds"
 	}
 
 	SpriteType = {
-		name = "GFX_focus_current_IGM"  
+		name = "GFX_focus_current_IGM"
 		texturefile = "gfx/interface/focusview/titlebar/focus_can_start_IGM.dds"
 		effectFile = "gfx/FX/buttonstate_onlydisable.lua"
-		#effectFile = "gfx/FX/buttonstate.lua"		
+		#effectFile = "gfx/FX/buttonstate.lua"
 		animation = {
 			animationmaskfile = "gfx/interface/focusview/titlebar/focus_ongoing_mask2.dds"
 			animationtexturefile = "gfx/interface/focusview/titlebar/focus_ongoing_texture.dds" 	# <- the animated file
@@ -427,7 +427,7 @@ spriteTypes = {
 			animationblendmode = "add"       #add, multiply, overlay
 			animationtype = "rotating"      #scrolling, rotating, pulsing
 			animationrotationoffset = { x = 0.0 y = 0.0 }
-			animationtexturescale = { x = 1.0 y = 1.0 } 
+			animationtexturescale = { x = 1.0 y = 1.0 }
 			#animationframes = {1 2 3 }
 		}
 		animation = {
@@ -440,7 +440,7 @@ spriteTypes = {
 			animationblendmode = "add"       #add, multiply, overlay
 			animationtype = "rotating_ccw"      #scrolling, rotating, pulsing
 			animationrotationoffset = { x = 0.0 y = 0.0 }
-			animationtexturescale = { x = 1.0 y = 1.0 } 
+			animationtexturescale = { x = 1.0 y = 1.0 }
 			#animationframes = {1 2 3 }
 		}
 		legacy_lazy_load = no
@@ -450,7 +450,7 @@ spriteTypes = {
 		name = "GFX_focus_completed_IGM"
 		texturefile = "gfx/interface/focusview/titlebar/focus_completed_IGM.dds"
 		effectFile = "gfx/FX/buttonstate_onlydisable.lua"
-		#effectFile = "gfx/FX/buttonstate.lua"		
+		#effectFile = "gfx/FX/buttonstate.lua"
 		animation = {
 			animationmaskfile = "gfx/interface/focusview/titlebar/focus_completed_mask.dds"
 			animationtexturefile = "gfx/interface/focusview/titlebar/focus_completed_texture.dds" 	# <- the animated file
@@ -461,10 +461,10 @@ spriteTypes = {
 			animationblendmode = "add"       #add, multiply, overlay
 			animationtype = "scrolling"      #scrolling, rotating, pulsing
 			animationrotationoffset = { x = 0.0 y = 0.0 }
-			animationtexturescale = { x = 1.0 y = 1.0 } 
+			animationtexturescale = { x = 1.0 y = 1.0 }
 			#animationframes = {1 2 3 }
 		}
-	
+
 		legacy_lazy_load = no
 	}
 
@@ -473,17 +473,17 @@ spriteTypes = {
 		name = "GFX_focus_unavailable_IMA_ICG"
 		textureFile = "gfx/interface/focusview/titlebar/focus_unavailable_IMA_ICG.dds"
 	}
-	
+
 	spriteType = {
 		name = "GFX_focus_can_start_IMA_ICG"
 		textureFile = "gfx/interface/focusview/titlebar/focus_can_start_IMA_ICG.dds"
 	}
 
 	SpriteType = {
-		name = "GFX_focus_current_IMA_ICG"  
+		name = "GFX_focus_current_IMA_ICG"
 		texturefile = "gfx/interface/focusview/titlebar/focus_can_start_IMA_ICG.dds"
 		effectFile = "gfx/FX/buttonstate_onlydisable.lua"
-		#effectFile = "gfx/FX/buttonstate.lua"		
+		#effectFile = "gfx/FX/buttonstate.lua"
 		animation = {
 			animationmaskfile = "gfx/interface/focusview/titlebar/focus_ongoing_mask2.dds"
 			animationtexturefile = "gfx/interface/focusview/titlebar/focus_ongoing_texture.dds" 	# <- the animated file
@@ -494,7 +494,7 @@ spriteTypes = {
 			animationblendmode = "add"       #add, multiply, overlay
 			animationtype = "rotating"      #scrolling, rotating, pulsing
 			animationrotationoffset = { x = 0.0 y = 0.0 }
-			animationtexturescale = { x = 1.0 y = 1.0 } 
+			animationtexturescale = { x = 1.0 y = 1.0 }
 			#animationframes = {1 2 3 }
 		}
 		animation = {
@@ -507,7 +507,7 @@ spriteTypes = {
 			animationblendmode = "add"       #add, multiply, overlay
 			animationtype = "rotating_ccw"      #scrolling, rotating, pulsing
 			animationrotationoffset = { x = 0.0 y = 0.0 }
-			animationtexturescale = { x = 1.0 y = 1.0 } 
+			animationtexturescale = { x = 1.0 y = 1.0 }
 			#animationframes = {1 2 3 }
 		}
 		legacy_lazy_load = no
@@ -517,7 +517,7 @@ spriteTypes = {
 		name = "GFX_focus_completed_IMA_ICG"
 		texturefile = "gfx/interface/focusview/titlebar/focus_completed_IMA_ICG.dds"
 		effectFile = "gfx/FX/buttonstate_onlydisable.lua"
-		#effectFile = "gfx/FX/buttonstate.lua"		
+		#effectFile = "gfx/FX/buttonstate.lua"
 		animation = {
 			animationmaskfile = "gfx/interface/focusview/titlebar/focus_completed_mask.dds"
 			animationtexturefile = "gfx/interface/focusview/titlebar/focus_completed_texture.dds" 	# <- the animated file
@@ -528,29 +528,29 @@ spriteTypes = {
 			animationblendmode = "add"       #add, multiply, overlay
 			animationtype = "scrolling"      #scrolling, rotating, pulsing
 			animationrotationoffset = { x = 0.0 y = 0.0 }
-			animationtexturescale = { x = 1.0 y = 1.0 } 
+			animationtexturescale = { x = 1.0 y = 1.0 }
 			#animationframes = {1 2 3 }
 		}
-	
+
 		legacy_lazy_load = no
 	}
 
-	
+
 	spriteType = {
 		name = "GFX_focus_unavailable_IMA_IML"
 		textureFile = "gfx/interface/focusview/titlebar/focus_unavailable_IMA_IML.dds"
 	}
-	
+
 	spriteType = {
 		name = "GFX_focus_can_start_IMA_IML"
 		textureFile = "gfx/interface/focusview/titlebar/focus_can_start_IMA_IML.dds"
 	}
 
 	SpriteType = {
-		name = "GFX_focus_current_IMA_IML"  
+		name = "GFX_focus_current_IMA_IML"
 		texturefile = "gfx/interface/focusview/titlebar/focus_can_start_IMA_IML.dds"
 		effectFile = "gfx/FX/buttonstate_onlydisable.lua"
-		#effectFile = "gfx/FX/buttonstate.lua"		
+		#effectFile = "gfx/FX/buttonstate.lua"
 		animation = {
 			animationmaskfile = "gfx/interface/focusview/titlebar/focus_ongoing_mask2.dds"
 			animationtexturefile = "gfx/interface/focusview/titlebar/focus_ongoing_texture.dds" 	# <- the animated file
@@ -561,7 +561,7 @@ spriteTypes = {
 			animationblendmode = "add"       #add, multiply, overlay
 			animationtype = "rotating"      #scrolling, rotating, pulsing
 			animationrotationoffset = { x = 0.0 y = 0.0 }
-			animationtexturescale = { x = 1.0 y = 1.0 } 
+			animationtexturescale = { x = 1.0 y = 1.0 }
 			#animationframes = {1 2 3 }
 		}
 		animation = {
@@ -574,7 +574,7 @@ spriteTypes = {
 			animationblendmode = "add"       #add, multiply, overlay
 			animationtype = "rotating_ccw"      #scrolling, rotating, pulsing
 			animationrotationoffset = { x = 0.0 y = 0.0 }
-			animationtexturescale = { x = 1.0 y = 1.0 } 
+			animationtexturescale = { x = 1.0 y = 1.0 }
 			#animationframes = {1 2 3 }
 		}
 		legacy_lazy_load = no
@@ -584,7 +584,7 @@ spriteTypes = {
 		name = "GFX_focus_completed_IMA_IML"
 		texturefile = "gfx/interface/focusview/titlebar/focus_completed_IMA_IML.dds"
 		effectFile = "gfx/FX/buttonstate_onlydisable.lua"
-		#effectFile = "gfx/FX/buttonstate.lua"		
+		#effectFile = "gfx/FX/buttonstate.lua"
 		animation = {
 			animationmaskfile = "gfx/interface/focusview/titlebar/focus_completed_mask.dds"
 			animationtexturefile = "gfx/interface/focusview/titlebar/focus_completed_texture.dds" 	# <- the animated file
@@ -595,29 +595,29 @@ spriteTypes = {
 			animationblendmode = "add"       #add, multiply, overlay
 			animationtype = "scrolling"      #scrolling, rotating, pulsing
 			animationrotationoffset = { x = 0.0 y = 0.0 }
-			animationtexturescale = { x = 1.0 y = 1.0 } 
+			animationtexturescale = { x = 1.0 y = 1.0 }
 			#animationframes = {1 2 3 }
 		}
-	
+
 		legacy_lazy_load = no
 	}
 
-	
+
 	spriteType = {
 		name = "GFX_focus_unavailable_IMA_ISC"
 		textureFile = "gfx/interface/focusview/titlebar/focus_unavailable_IMA_ISC.dds"
 	}
-	
+
 	spriteType = {
 		name = "GFX_focus_can_start_IMA_ISC"
 		textureFile = "gfx/interface/focusview/titlebar/focus_can_start_IMA_ISC.dds"
 	}
 
 	SpriteType = {
-		name = "GFX_focus_current_IMA_ISC"  
+		name = "GFX_focus_current_IMA_ISC"
 		texturefile = "gfx/interface/focusview/titlebar/focus_can_start_IMA_ISC.dds"
 		effectFile = "gfx/FX/buttonstate_onlydisable.lua"
-		#effectFile = "gfx/FX/buttonstate.lua"		
+		#effectFile = "gfx/FX/buttonstate.lua"
 		animation = {
 			animationmaskfile = "gfx/interface/focusview/titlebar/focus_ongoing_mask2.dds"
 			animationtexturefile = "gfx/interface/focusview/titlebar/focus_ongoing_texture.dds" 	# <- the animated file
@@ -628,7 +628,7 @@ spriteTypes = {
 			animationblendmode = "add"       #add, multiply, overlay
 			animationtype = "rotating"      #scrolling, rotating, pulsing
 			animationrotationoffset = { x = 0.0 y = 0.0 }
-			animationtexturescale = { x = 1.0 y = 1.0 } 
+			animationtexturescale = { x = 1.0 y = 1.0 }
 			#animationframes = {1 2 3 }
 		}
 		animation = {
@@ -641,7 +641,7 @@ spriteTypes = {
 			animationblendmode = "add"       #add, multiply, overlay
 			animationtype = "rotating_ccw"      #scrolling, rotating, pulsing
 			animationrotationoffset = { x = 0.0 y = 0.0 }
-			animationtexturescale = { x = 1.0 y = 1.0 } 
+			animationtexturescale = { x = 1.0 y = 1.0 }
 			#animationframes = {1 2 3 }
 		}
 		legacy_lazy_load = no
@@ -651,7 +651,7 @@ spriteTypes = {
 		name = "GFX_focus_completed_IMA_ISC"
 		texturefile = "gfx/interface/focusview/titlebar/focus_completed_IMA_ISC.dds"
 		effectFile = "gfx/FX/buttonstate_onlydisable.lua"
-		#effectFile = "gfx/FX/buttonstate.lua"		
+		#effectFile = "gfx/FX/buttonstate.lua"
 		animation = {
 			animationmaskfile = "gfx/interface/focusview/titlebar/focus_completed_mask.dds"
 			animationtexturefile = "gfx/interface/focusview/titlebar/focus_completed_texture.dds" 	# <- the animated file
@@ -662,29 +662,29 @@ spriteTypes = {
 			animationblendmode = "add"       #add, multiply, overlay
 			animationtype = "scrolling"      #scrolling, rotating, pulsing
 			animationrotationoffset = { x = 0.0 y = 0.0 }
-			animationtexturescale = { x = 1.0 y = 1.0 } 
+			animationtexturescale = { x = 1.0 y = 1.0 }
 			#animationframes = {1 2 3 }
 		}
-	
+
 		legacy_lazy_load = no
 	}
 
-	
+
 	spriteType = {
 		name = "GFX_focus_unavailable_ICG_IML"
 		textureFile = "gfx/interface/focusview/titlebar/focus_unavailable_ICG_IML.dds"
 	}
-	
+
 	spriteType = {
 		name = "GFX_focus_can_start_ICG_IML"
 		textureFile = "gfx/interface/focusview/titlebar/focus_can_start_ICG_IML.dds"
 	}
 
 	SpriteType = {
-		name = "GFX_focus_current_ICG_IML"  
+		name = "GFX_focus_current_ICG_IML"
 		texturefile = "gfx/interface/focusview/titlebar/focus_can_start_ICG_IML.dds"
 		effectFile = "gfx/FX/buttonstate_onlydisable.lua"
-		#effectFile = "gfx/FX/buttonstate.lua"		
+		#effectFile = "gfx/FX/buttonstate.lua"
 		animation = {
 			animationmaskfile = "gfx/interface/focusview/titlebar/focus_ongoing_mask2.dds"
 			animationtexturefile = "gfx/interface/focusview/titlebar/focus_ongoing_texture.dds" 	# <- the animated file
@@ -695,7 +695,7 @@ spriteTypes = {
 			animationblendmode = "add"       #add, multiply, overlay
 			animationtype = "rotating"      #scrolling, rotating, pulsing
 			animationrotationoffset = { x = 0.0 y = 0.0 }
-			animationtexturescale = { x = 1.0 y = 1.0 } 
+			animationtexturescale = { x = 1.0 y = 1.0 }
 			#animationframes = {1 2 3 }
 		}
 		animation = {
@@ -708,7 +708,7 @@ spriteTypes = {
 			animationblendmode = "add"       #add, multiply, overlay
 			animationtype = "rotating_ccw"      #scrolling, rotating, pulsing
 			animationrotationoffset = { x = 0.0 y = 0.0 }
-			animationtexturescale = { x = 1.0 y = 1.0 } 
+			animationtexturescale = { x = 1.0 y = 1.0 }
 			#animationframes = {1 2 3 }
 		}
 		legacy_lazy_load = no
@@ -718,7 +718,7 @@ spriteTypes = {
 		name = "GFX_focus_completed_ICG_IML"
 		texturefile = "gfx/interface/focusview/titlebar/focus_completed_ICG_IML.dds"
 		effectFile = "gfx/FX/buttonstate_onlydisable.lua"
-		#effectFile = "gfx/FX/buttonstate.lua"		
+		#effectFile = "gfx/FX/buttonstate.lua"
 		animation = {
 			animationmaskfile = "gfx/interface/focusview/titlebar/focus_completed_mask.dds"
 			animationtexturefile = "gfx/interface/focusview/titlebar/focus_completed_texture.dds" 	# <- the animated file
@@ -729,29 +729,29 @@ spriteTypes = {
 			animationblendmode = "add"       #add, multiply, overlay
 			animationtype = "scrolling"      #scrolling, rotating, pulsing
 			animationrotationoffset = { x = 0.0 y = 0.0 }
-			animationtexturescale = { x = 1.0 y = 1.0 } 
+			animationtexturescale = { x = 1.0 y = 1.0 }
 			#animationframes = {1 2 3 }
 		}
-	
+
 		legacy_lazy_load = no
 	}
 
-	
+
 	spriteType = {
 		name = "GFX_focus_unavailable_ICG_ISC"
 		textureFile = "gfx/interface/focusview/titlebar/focus_unavailable_ICG_ISC.dds"
 	}
-	
+
 	spriteType = {
 		name = "GFX_focus_can_start_ICG_ISC"
 		textureFile = "gfx/interface/focusview/titlebar/focus_can_start_ICG_ISC.dds"
 	}
 
 	SpriteType = {
-		name = "GFX_focus_current_ICG_ISC"  
+		name = "GFX_focus_current_ICG_ISC"
 		texturefile = "gfx/interface/focusview/titlebar/focus_can_start_ICG_ISC.dds"
 		effectFile = "gfx/FX/buttonstate_onlydisable.lua"
-		#effectFile = "gfx/FX/buttonstate.lua"		
+		#effectFile = "gfx/FX/buttonstate.lua"
 		animation = {
 			animationmaskfile = "gfx/interface/focusview/titlebar/focus_ongoing_mask2.dds"
 			animationtexturefile = "gfx/interface/focusview/titlebar/focus_ongoing_texture.dds" 	# <- the animated file
@@ -762,7 +762,7 @@ spriteTypes = {
 			animationblendmode = "add"       #add, multiply, overlay
 			animationtype = "rotating"      #scrolling, rotating, pulsing
 			animationrotationoffset = { x = 0.0 y = 0.0 }
-			animationtexturescale = { x = 1.0 y = 1.0 } 
+			animationtexturescale = { x = 1.0 y = 1.0 }
 			#animationframes = {1 2 3 }
 		}
 		animation = {
@@ -775,7 +775,7 @@ spriteTypes = {
 			animationblendmode = "add"       #add, multiply, overlay
 			animationtype = "rotating_ccw"      #scrolling, rotating, pulsing
 			animationrotationoffset = { x = 0.0 y = 0.0 }
-			animationtexturescale = { x = 1.0 y = 1.0 } 
+			animationtexturescale = { x = 1.0 y = 1.0 }
 			#animationframes = {1 2 3 }
 		}
 		legacy_lazy_load = no
@@ -785,7 +785,7 @@ spriteTypes = {
 		name = "GFX_focus_completed_ICG_ISC"
 		texturefile = "gfx/interface/focusview/titlebar/focus_completed_ICG_ISC.dds"
 		effectFile = "gfx/FX/buttonstate_onlydisable.lua"
-		#effectFile = "gfx/FX/buttonstate.lua"		
+		#effectFile = "gfx/FX/buttonstate.lua"
 		animation = {
 			animationmaskfile = "gfx/interface/focusview/titlebar/focus_completed_mask.dds"
 			animationtexturefile = "gfx/interface/focusview/titlebar/focus_completed_texture.dds" 	# <- the animated file
@@ -796,29 +796,29 @@ spriteTypes = {
 			animationblendmode = "add"       #add, multiply, overlay
 			animationtype = "scrolling"      #scrolling, rotating, pulsing
 			animationrotationoffset = { x = 0.0 y = 0.0 }
-			animationtexturescale = { x = 1.0 y = 1.0 } 
+			animationtexturescale = { x = 1.0 y = 1.0 }
 			#animationframes = {1 2 3 }
 		}
-	
+
 		legacy_lazy_load = no
 	}
 
-	
+
 	spriteType = {
 		name = "GFX_focus_unavailable_IML_ISC"
 		textureFile = "gfx/interface/focusview/titlebar/focus_unavailable_IML_ISC.dds"
 	}
-	
+
 	spriteType = {
 		name = "GFX_focus_can_start_IML_ISC"
 		textureFile = "gfx/interface/focusview/titlebar/focus_can_start_IML_ISC.dds"
 	}
 
 	SpriteType = {
-		name = "GFX_focus_current_IML_ISC"  
+		name = "GFX_focus_current_IML_ISC"
 		texturefile = "gfx/interface/focusview/titlebar/focus_can_start_IML_ISC.dds"
 		effectFile = "gfx/FX/buttonstate_onlydisable.lua"
-		#effectFile = "gfx/FX/buttonstate.lua"		
+		#effectFile = "gfx/FX/buttonstate.lua"
 		animation = {
 			animationmaskfile = "gfx/interface/focusview/titlebar/focus_ongoing_mask2.dds"
 			animationtexturefile = "gfx/interface/focusview/titlebar/focus_ongoing_texture.dds" 	# <- the animated file
@@ -829,7 +829,7 @@ spriteTypes = {
 			animationblendmode = "add"       #add, multiply, overlay
 			animationtype = "rotating"      #scrolling, rotating, pulsing
 			animationrotationoffset = { x = 0.0 y = 0.0 }
-			animationtexturescale = { x = 1.0 y = 1.0 } 
+			animationtexturescale = { x = 1.0 y = 1.0 }
 			#animationframes = {1 2 3 }
 		}
 		animation = {
@@ -842,7 +842,7 @@ spriteTypes = {
 			animationblendmode = "add"       #add, multiply, overlay
 			animationtype = "rotating_ccw"      #scrolling, rotating, pulsing
 			animationrotationoffset = { x = 0.0 y = 0.0 }
-			animationtexturescale = { x = 1.0 y = 1.0 } 
+			animationtexturescale = { x = 1.0 y = 1.0 }
 			#animationframes = {1 2 3 }
 		}
 		legacy_lazy_load = no
@@ -852,7 +852,7 @@ spriteTypes = {
 		name = "GFX_focus_completed_IML_ISC"
 		texturefile = "gfx/interface/focusview/titlebar/focus_completed_IML_ISC.dds"
 		effectFile = "gfx/FX/buttonstate_onlydisable.lua"
-		#effectFile = "gfx/FX/buttonstate.lua"		
+		#effectFile = "gfx/FX/buttonstate.lua"
 		animation = {
 			animationmaskfile = "gfx/interface/focusview/titlebar/focus_completed_mask.dds"
 			animationtexturefile = "gfx/interface/focusview/titlebar/focus_completed_texture.dds" 	# <- the animated file
@@ -863,29 +863,29 @@ spriteTypes = {
 			animationblendmode = "add"       #add, multiply, overlay
 			animationtype = "scrolling"      #scrolling, rotating, pulsing
 			animationrotationoffset = { x = 0.0 y = 0.0 }
-			animationtexturescale = { x = 1.0 y = 1.0 } 
+			animationtexturescale = { x = 1.0 y = 1.0 }
 			#animationframes = {1 2 3 }
 		}
-	
+
 		legacy_lazy_load = no
 	}
 
-	
+
 	spriteType = {
 		name = "GFX_focus_unavailable_IML_ISM"
 		textureFile = "gfx/interface/focusview/titlebar/focus_unavailable_IML_ISM.dds"
 	}
-	
+
 	spriteType = {
 		name = "GFX_focus_can_start_IML_ISM"
 		textureFile = "gfx/interface/focusview/titlebar/focus_can_start_IML_ISM.dds"
 	}
 
 	SpriteType = {
-		name = "GFX_focus_current_IML_ISM"  
+		name = "GFX_focus_current_IML_ISM"
 		texturefile = "gfx/interface/focusview/titlebar/focus_can_start_IML_ISM.dds"
 		effectFile = "gfx/FX/buttonstate_onlydisable.lua"
-		#effectFile = "gfx/FX/buttonstate.lua"		
+		#effectFile = "gfx/FX/buttonstate.lua"
 		animation = {
 			animationmaskfile = "gfx/interface/focusview/titlebar/focus_ongoing_mask2.dds"
 			animationtexturefile = "gfx/interface/focusview/titlebar/focus_ongoing_texture.dds" 	# <- the animated file
@@ -896,7 +896,7 @@ spriteTypes = {
 			animationblendmode = "add"       #add, multiply, overlay
 			animationtype = "rotating"      #scrolling, rotating, pulsing
 			animationrotationoffset = { x = 0.0 y = 0.0 }
-			animationtexturescale = { x = 1.0 y = 1.0 } 
+			animationtexturescale = { x = 1.0 y = 1.0 }
 			#animationframes = {1 2 3 }
 		}
 		animation = {
@@ -909,7 +909,7 @@ spriteTypes = {
 			animationblendmode = "add"       #add, multiply, overlay
 			animationtype = "rotating_ccw"      #scrolling, rotating, pulsing
 			animationrotationoffset = { x = 0.0 y = 0.0 }
-			animationtexturescale = { x = 1.0 y = 1.0 } 
+			animationtexturescale = { x = 1.0 y = 1.0 }
 			#animationframes = {1 2 3 }
 		}
 		legacy_lazy_load = no
@@ -919,7 +919,7 @@ spriteTypes = {
 		name = "GFX_focus_completed_IML_ISM"
 		texturefile = "gfx/interface/focusview/titlebar/focus_completed_IML_ISM.dds"
 		effectFile = "gfx/FX/buttonstate_onlydisable.lua"
-		#effectFile = "gfx/FX/buttonstate.lua"		
+		#effectFile = "gfx/FX/buttonstate.lua"
 		animation = {
 			animationmaskfile = "gfx/interface/focusview/titlebar/focus_completed_mask.dds"
 			animationtexturefile = "gfx/interface/focusview/titlebar/focus_completed_texture.dds" 	# <- the animated file
@@ -930,29 +930,29 @@ spriteTypes = {
 			animationblendmode = "add"       #add, multiply, overlay
 			animationtype = "scrolling"      #scrolling, rotating, pulsing
 			animationrotationoffset = { x = 0.0 y = 0.0 }
-			animationtexturescale = { x = 1.0 y = 1.0 } 
+			animationtexturescale = { x = 1.0 y = 1.0 }
 			#animationframes = {1 2 3 }
 		}
-	
+
 		legacy_lazy_load = no
 	}
 
-	
+
 	spriteType = {
 		name = "GFX_focus_unavailable_ISM_IGM"
 		textureFile = "gfx/interface/focusview/titlebar/focus_unavailable_ISM_IGM.dds"
 	}
-	
+
 	spriteType = {
 		name = "GFX_focus_can_start_ISM_IGM"
 		textureFile = "gfx/interface/focusview/titlebar/focus_can_start_ISM_IGM.dds"
 	}
 
 	SpriteType = {
-		name = "GFX_focus_current_ISM_IGM"  
+		name = "GFX_focus_current_ISM_IGM"
 		texturefile = "gfx/interface/focusview/titlebar/focus_can_start_ISM_IGM.dds"
 		effectFile = "gfx/FX/buttonstate_onlydisable.lua"
-		#effectFile = "gfx/FX/buttonstate.lua"		
+		#effectFile = "gfx/FX/buttonstate.lua"
 		animation = {
 			animationmaskfile = "gfx/interface/focusview/titlebar/focus_ongoing_mask2.dds"
 			animationtexturefile = "gfx/interface/focusview/titlebar/focus_ongoing_texture.dds" 	# <- the animated file
@@ -963,7 +963,7 @@ spriteTypes = {
 			animationblendmode = "add"       #add, multiply, overlay
 			animationtype = "rotating"      #scrolling, rotating, pulsing
 			animationrotationoffset = { x = 0.0 y = 0.0 }
-			animationtexturescale = { x = 1.0 y = 1.0 } 
+			animationtexturescale = { x = 1.0 y = 1.0 }
 			#animationframes = {1 2 3 }
 		}
 		animation = {
@@ -976,7 +976,7 @@ spriteTypes = {
 			animationblendmode = "add"       #add, multiply, overlay
 			animationtype = "rotating_ccw"      #scrolling, rotating, pulsing
 			animationrotationoffset = { x = 0.0 y = 0.0 }
-			animationtexturescale = { x = 1.0 y = 1.0 } 
+			animationtexturescale = { x = 1.0 y = 1.0 }
 			#animationframes = {1 2 3 }
 		}
 		legacy_lazy_load = no
@@ -986,7 +986,7 @@ spriteTypes = {
 		name = "GFX_focus_completed_ISM_IGM"
 		texturefile = "gfx/interface/focusview/titlebar/focus_completed_ISM_IGM.dds"
 		effectFile = "gfx/FX/buttonstate_onlydisable.lua"
-		#effectFile = "gfx/FX/buttonstate.lua"		
+		#effectFile = "gfx/FX/buttonstate.lua"
 		animation = {
 			animationmaskfile = "gfx/interface/focusview/titlebar/focus_completed_mask.dds"
 			animationtexturefile = "gfx/interface/focusview/titlebar/focus_completed_texture.dds" 	# <- the animated file
@@ -997,10 +997,10 @@ spriteTypes = {
 			animationblendmode = "add"       #add, multiply, overlay
 			animationtype = "scrolling"      #scrolling, rotating, pulsing
 			animationrotationoffset = { x = 0.0 y = 0.0 }
-			animationtexturescale = { x = 1.0 y = 1.0 } 
+			animationtexturescale = { x = 1.0 y = 1.0 }
 			#animationframes = {1 2 3 }
 		}
-	
+
 		legacy_lazy_load = no
 	}
 
@@ -1016,10 +1016,10 @@ spriteTypes = {
 	}
 
 	SpriteType = {
-		name = "GFX_focus_current_IMA_ICG_IML"  
+		name = "GFX_focus_current_IMA_ICG_IML"
 		texturefile = "gfx/interface/focusview/titlebar/focus_can_start_IMA_ICG_IML.dds"
 		effectFile = "gfx/FX/buttonstate_onlydisable.lua"
-		#effectFile = "gfx/FX/buttonstate.lua"		
+		#effectFile = "gfx/FX/buttonstate.lua"
 		animation = {
 			animationmaskfile = "gfx/interface/focusview/titlebar/focus_ongoing_mask2.dds"
 			animationtexturefile = "gfx/interface/focusview/titlebar/focus_ongoing_texture.dds" 	# <- the animated file
@@ -1030,7 +1030,7 @@ spriteTypes = {
 			animationblendmode = "add"       #add, multiply, overlay
 			animationtype = "rotating"      #scrolling, rotating, pulsing
 			animationrotationoffset = { x = 0.0 y = 0.0 }
-			animationtexturescale = { x = 1.0 y = 1.0 } 
+			animationtexturescale = { x = 1.0 y = 1.0 }
 			#animationframes = {1 2 3 }
 		}
 		animation = {
@@ -1043,7 +1043,7 @@ spriteTypes = {
 			animationblendmode = "add"       #add, multiply, overlay
 			animationtype = "rotating_ccw"      #scrolling, rotating, pulsing
 			animationrotationoffset = { x = 0.0 y = 0.0 }
-			animationtexturescale = { x = 1.0 y = 1.0 } 
+			animationtexturescale = { x = 1.0 y = 1.0 }
 			#animationframes = {1 2 3 }
 		}
 		legacy_lazy_load = no
@@ -1053,7 +1053,7 @@ spriteTypes = {
 		name = "GFX_focus_completed_IMA_ICG_IML"
 		texturefile = "gfx/interface/focusview/titlebar/focus_completed_IMA_ICG_IML.dds"
 		effectFile = "gfx/FX/buttonstate_onlydisable.lua"
-		#effectFile = "gfx/FX/buttonstate.lua"		
+		#effectFile = "gfx/FX/buttonstate.lua"
 		animation = {
 			animationmaskfile = "gfx/interface/focusview/titlebar/focus_completed_mask.dds"
 			animationtexturefile = "gfx/interface/focusview/titlebar/focus_completed_texture.dds" 	# <- the animated file
@@ -1064,10 +1064,10 @@ spriteTypes = {
 			animationblendmode = "add"       #add, multiply, overlay
 			animationtype = "scrolling"      #scrolling, rotating, pulsing
 			animationrotationoffset = { x = 0.0 y = 0.0 }
-			animationtexturescale = { x = 1.0 y = 1.0 } 
+			animationtexturescale = { x = 1.0 y = 1.0 }
 			#animationframes = {1 2 3 }
 		}
-	
+
 		legacy_lazy_load = no
 	}
 
@@ -1083,10 +1083,10 @@ spriteTypes = {
 	}
 
 	SpriteType = {
-		name = "GFX_focus_current_BLA_ABY"  
+		name = "GFX_focus_current_BLA_ABY"
 		texturefile = "gfx/interface/focusview/titlebar/focus_can_start_BLA_ABY.dds"
 		effectFile = "gfx/FX/buttonstate_onlydisable.lua"
-		#effectFile = "gfx/FX/buttonstate.lua"		
+		#effectFile = "gfx/FX/buttonstate.lua"
 		animation = {
 			animationmaskfile = "gfx/interface/focusview/titlebar/focus_ongoing_mask2.dds"
 			animationtexturefile = "gfx/interface/focusview/titlebar/focus_ongoing_texture.dds" 	# <- the animated file
@@ -1097,7 +1097,7 @@ spriteTypes = {
 			animationblendmode = "add"       #add, multiply, overlay
 			animationtype = "rotating"      #scrolling, rotating, pulsing
 			animationrotationoffset = { x = 0.0 y = 0.0 }
-			animationtexturescale = { x = 1.0 y = 1.0 } 
+			animationtexturescale = { x = 1.0 y = 1.0 }
 			#animationframes = {1 2 3 }
 		}
 		animation = {
@@ -1110,7 +1110,7 @@ spriteTypes = {
 			animationblendmode = "add"       #add, multiply, overlay
 			animationtype = "rotating_ccw"      #scrolling, rotating, pulsing
 			animationrotationoffset = { x = 0.0 y = 0.0 }
-			animationtexturescale = { x = 1.0 y = 1.0 } 
+			animationtexturescale = { x = 1.0 y = 1.0 }
 			#animationframes = {1 2 3 }
 		}
 		legacy_lazy_load = no
@@ -1120,7 +1120,7 @@ spriteTypes = {
 		name = "GFX_focus_completed_BLA_ABY"
 		texturefile = "gfx/interface/focusview/titlebar/focus_completed_BLA_ABY.dds"
 		effectFile = "gfx/FX/buttonstate_onlydisable.lua"
-		#effectFile = "gfx/FX/buttonstate.lua"		
+		#effectFile = "gfx/FX/buttonstate.lua"
 		animation = {
 			animationmaskfile = "gfx/interface/focusview/titlebar/focus_completed_mask.dds"
 			animationtexturefile = "gfx/interface/focusview/titlebar/focus_completed_texture.dds" 	# <- the animated file
@@ -1131,10 +1131,10 @@ spriteTypes = {
 			animationblendmode = "add"       #add, multiply, overlay
 			animationtype = "scrolling"      #scrolling, rotating, pulsing
 			animationrotationoffset = { x = 0.0 y = 0.0 }
-			animationtexturescale = { x = 1.0 y = 1.0 } 
+			animationtexturescale = { x = 1.0 y = 1.0 }
 			#animationframes = {1 2 3 }
 		}
-	
+
 		legacy_lazy_load = no
 	}
 
@@ -1149,10 +1149,10 @@ spriteTypes = {
 	}
 
 	SpriteType = {
-		name = "GFX_focus_current_BLA_ARI"  
+		name = "GFX_focus_current_BLA_ARI"
 		texturefile = "gfx/interface/focusview/titlebar/focus_can_start_BLA_ARI.dds"
 		effectFile = "gfx/FX/buttonstate_onlydisable.lua"
-		#effectFile = "gfx/FX/buttonstate.lua"		
+		#effectFile = "gfx/FX/buttonstate.lua"
 		animation = {
 			animationmaskfile = "gfx/interface/focusview/titlebar/focus_ongoing_mask2.dds"
 			animationtexturefile = "gfx/interface/focusview/titlebar/focus_ongoing_texture.dds" 	# <- the animated file
@@ -1163,7 +1163,7 @@ spriteTypes = {
 			animationblendmode = "add"       #add, multiply, overlay
 			animationtype = "rotating"      #scrolling, rotating, pulsing
 			animationrotationoffset = { x = 0.0 y = 0.0 }
-			animationtexturescale = { x = 1.0 y = 1.0 } 
+			animationtexturescale = { x = 1.0 y = 1.0 }
 			#animationframes = {1 2 3 }
 		}
 		animation = {
@@ -1176,7 +1176,7 @@ spriteTypes = {
 			animationblendmode = "add"       #add, multiply, overlay
 			animationtype = "rotating_ccw"      #scrolling, rotating, pulsing
 			animationrotationoffset = { x = 0.0 y = 0.0 }
-			animationtexturescale = { x = 1.0 y = 1.0 } 
+			animationtexturescale = { x = 1.0 y = 1.0 }
 			#animationframes = {1 2 3 }
 		}
 		legacy_lazy_load = no
@@ -1186,7 +1186,7 @@ spriteTypes = {
 		name = "GFX_focus_completed_BLA_ARI"
 		texturefile = "gfx/interface/focusview/titlebar/focus_completed_BLA_ARI.dds"
 		effectFile = "gfx/FX/buttonstate_onlydisable.lua"
-		#effectFile = "gfx/FX/buttonstate.lua"		
+		#effectFile = "gfx/FX/buttonstate.lua"
 		animation = {
 			animationmaskfile = "gfx/interface/focusview/titlebar/focus_completed_mask.dds"
 			animationtexturefile = "gfx/interface/focusview/titlebar/focus_completed_texture.dds" 	# <- the animated file
@@ -1197,10 +1197,10 @@ spriteTypes = {
 			animationblendmode = "add"       #add, multiply, overlay
 			animationtype = "scrolling"      #scrolling, rotating, pulsing
 			animationrotationoffset = { x = 0.0 y = 0.0 }
-			animationtexturescale = { x = 1.0 y = 1.0 } 
+			animationtexturescale = { x = 1.0 y = 1.0 }
 			#animationframes = {1 2 3 }
 		}
-	
+
 		legacy_lazy_load = no
 	}
 
@@ -1215,10 +1215,10 @@ spriteTypes = {
 	}
 
 	SpriteType = {
-		name = "GFX_focus_current_BLA_GEH"  
+		name = "GFX_focus_current_BLA_GEH"
 		texturefile = "gfx/interface/focusview/titlebar/focus_can_start_BLA_GEH.dds"
 		effectFile = "gfx/FX/buttonstate_onlydisable.lua"
-		#effectFile = "gfx/FX/buttonstate.lua"		
+		#effectFile = "gfx/FX/buttonstate.lua"
 		animation = {
 			animationmaskfile = "gfx/interface/focusview/titlebar/focus_ongoing_mask2.dds"
 			animationtexturefile = "gfx/interface/focusview/titlebar/focus_ongoing_texture.dds" 	# <- the animated file
@@ -1229,7 +1229,7 @@ spriteTypes = {
 			animationblendmode = "add"       #add, multiply, overlay
 			animationtype = "rotating"      #scrolling, rotating, pulsing
 			animationrotationoffset = { x = 0.0 y = 0.0 }
-			animationtexturescale = { x = 1.0 y = 1.0 } 
+			animationtexturescale = { x = 1.0 y = 1.0 }
 			#animationframes = {1 2 3 }
 		}
 		animation = {
@@ -1242,7 +1242,7 @@ spriteTypes = {
 			animationblendmode = "add"       #add, multiply, overlay
 			animationtype = "rotating_ccw"      #scrolling, rotating, pulsing
 			animationrotationoffset = { x = 0.0 y = 0.0 }
-			animationtexturescale = { x = 1.0 y = 1.0 } 
+			animationtexturescale = { x = 1.0 y = 1.0 }
 			#animationframes = {1 2 3 }
 		}
 		legacy_lazy_load = no
@@ -1252,7 +1252,7 @@ spriteTypes = {
 		name = "GFX_focus_completed_BLA_GEH"
 		texturefile = "gfx/interface/focusview/titlebar/focus_completed_BLA_GEH.dds"
 		effectFile = "gfx/FX/buttonstate_onlydisable.lua"
-		#effectFile = "gfx/FX/buttonstate.lua"		
+		#effectFile = "gfx/FX/buttonstate.lua"
 		animation = {
 			animationmaskfile = "gfx/interface/focusview/titlebar/focus_completed_mask.dds"
 			animationtexturefile = "gfx/interface/focusview/titlebar/focus_completed_texture.dds" 	# <- the animated file
@@ -1263,10 +1263,10 @@ spriteTypes = {
 			animationblendmode = "add"       #add, multiply, overlay
 			animationtype = "scrolling"      #scrolling, rotating, pulsing
 			animationrotationoffset = { x = 0.0 y = 0.0 }
-			animationtexturescale = { x = 1.0 y = 1.0 } 
+			animationtexturescale = { x = 1.0 y = 1.0 }
 			#animationframes = {1 2 3 }
 		}
-	
+
 		legacy_lazy_load = no
 	}
 
@@ -1281,10 +1281,10 @@ spriteTypes = {
 	}
 
 	SpriteType = {
-		name = "GFX_focus_current_BLA_HYA"  
+		name = "GFX_focus_current_BLA_HYA"
 		texturefile = "gfx/interface/focusview/titlebar/focus_can_start_BLA_HYA.dds"
 		effectFile = "gfx/FX/buttonstate_onlydisable.lua"
-		#effectFile = "gfx/FX/buttonstate.lua"		
+		#effectFile = "gfx/FX/buttonstate.lua"
 		animation = {
 			animationmaskfile = "gfx/interface/focusview/titlebar/focus_ongoing_mask2.dds"
 			animationtexturefile = "gfx/interface/focusview/titlebar/focus_ongoing_texture.dds" 	# <- the animated file
@@ -1295,7 +1295,7 @@ spriteTypes = {
 			animationblendmode = "add"       #add, multiply, overlay
 			animationtype = "rotating"      #scrolling, rotating, pulsing
 			animationrotationoffset = { x = 0.0 y = 0.0 }
-			animationtexturescale = { x = 1.0 y = 1.0 } 
+			animationtexturescale = { x = 1.0 y = 1.0 }
 			#animationframes = {1 2 3 }
 		}
 		animation = {
@@ -1308,7 +1308,7 @@ spriteTypes = {
 			animationblendmode = "add"       #add, multiply, overlay
 			animationtype = "rotating_ccw"      #scrolling, rotating, pulsing
 			animationrotationoffset = { x = 0.0 y = 0.0 }
-			animationtexturescale = { x = 1.0 y = 1.0 } 
+			animationtexturescale = { x = 1.0 y = 1.0 }
 			#animationframes = {1 2 3 }
 		}
 		legacy_lazy_load = no
@@ -1318,7 +1318,7 @@ spriteTypes = {
 		name = "GFX_focus_completed_BLA_HYA"
 		texturefile = "gfx/interface/focusview/titlebar/focus_completed_BLA_HYA.dds"
 		effectFile = "gfx/FX/buttonstate_onlydisable.lua"
-		#effectFile = "gfx/FX/buttonstate.lua"		
+		#effectFile = "gfx/FX/buttonstate.lua"
 		animation = {
 			animationmaskfile = "gfx/interface/focusview/titlebar/focus_completed_mask.dds"
 			animationtexturefile = "gfx/interface/focusview/titlebar/focus_completed_texture.dds" 	# <- the animated file
@@ -1329,10 +1329,10 @@ spriteTypes = {
 			animationblendmode = "add"       #add, multiply, overlay
 			animationtype = "scrolling"      #scrolling, rotating, pulsing
 			animationrotationoffset = { x = 0.0 y = 0.0 }
-			animationtexturescale = { x = 1.0 y = 1.0 } 
+			animationtexturescale = { x = 1.0 y = 1.0 }
 			#animationframes = {1 2 3 }
 		}
-	
+
 		legacy_lazy_load = no
 	}
 
@@ -1347,10 +1347,10 @@ spriteTypes = {
 	}
 
 	SpriteType = {
-		name = "GFX_focus_current_BLA_HIG"  
+		name = "GFX_focus_current_BLA_HIG"
 		texturefile = "gfx/interface/focusview/titlebar/focus_can_start_BLA_HIG.dds"
 		effectFile = "gfx/FX/buttonstate_onlydisable.lua"
-		#effectFile = "gfx/FX/buttonstate.lua"		
+		#effectFile = "gfx/FX/buttonstate.lua"
 		animation = {
 			animationmaskfile = "gfx/interface/focusview/titlebar/focus_ongoing_mask2.dds"
 			animationtexturefile = "gfx/interface/focusview/titlebar/focus_ongoing_texture.dds" 	# <- the animated file
@@ -1361,7 +1361,7 @@ spriteTypes = {
 			animationblendmode = "add"       #add, multiply, overlay
 			animationtype = "rotating"      #scrolling, rotating, pulsing
 			animationrotationoffset = { x = 0.0 y = 0.0 }
-			animationtexturescale = { x = 1.0 y = 1.0 } 
+			animationtexturescale = { x = 1.0 y = 1.0 }
 			#animationframes = {1 2 3 }
 		}
 		animation = {
@@ -1374,7 +1374,7 @@ spriteTypes = {
 			animationblendmode = "add"       #add, multiply, overlay
 			animationtype = "rotating_ccw"      #scrolling, rotating, pulsing
 			animationrotationoffset = { x = 0.0 y = 0.0 }
-			animationtexturescale = { x = 1.0 y = 1.0 } 
+			animationtexturescale = { x = 1.0 y = 1.0 }
 			#animationframes = {1 2 3 }
 		}
 		legacy_lazy_load = no
@@ -1384,7 +1384,7 @@ spriteTypes = {
 		name = "GFX_focus_completed_BLA_HIG"
 		texturefile = "gfx/interface/focusview/titlebar/focus_completed_BLA_HIG.dds"
 		effectFile = "gfx/FX/buttonstate_onlydisable.lua"
-		#effectFile = "gfx/FX/buttonstate.lua"		
+		#effectFile = "gfx/FX/buttonstate.lua"
 		animation = {
 			animationmaskfile = "gfx/interface/focusview/titlebar/focus_completed_mask.dds"
 			animationtexturefile = "gfx/interface/focusview/titlebar/focus_completed_texture.dds" 	# <- the animated file
@@ -1395,10 +1395,10 @@ spriteTypes = {
 			animationblendmode = "add"       #add, multiply, overlay
 			animationtype = "scrolling"      #scrolling, rotating, pulsing
 			animationrotationoffset = { x = 0.0 y = 0.0 }
-			animationtexturescale = { x = 1.0 y = 1.0 } 
+			animationtexturescale = { x = 1.0 y = 1.0 }
 			#animationframes = {1 2 3 }
 		}
-	
+
 		legacy_lazy_load = no
 	}
 
@@ -1413,10 +1413,10 @@ spriteTypes = {
 	}
 
 	SpriteType = {
-		name = "GFX_focus_current_BLA_MIL"  
+		name = "GFX_focus_current_BLA_MIL"
 		texturefile = "gfx/interface/focusview/titlebar/focus_can_start_BLA_MIL.dds"
 		effectFile = "gfx/FX/buttonstate_onlydisable.lua"
-		#effectFile = "gfx/FX/buttonstate.lua"		
+		#effectFile = "gfx/FX/buttonstate.lua"
 		animation = {
 			animationmaskfile = "gfx/interface/focusview/titlebar/focus_ongoing_mask2.dds"
 			animationtexturefile = "gfx/interface/focusview/titlebar/focus_ongoing_texture.dds" 	# <- the animated file
@@ -1427,7 +1427,7 @@ spriteTypes = {
 			animationblendmode = "add"       #add, multiply, overlay
 			animationtype = "rotating"      #scrolling, rotating, pulsing
 			animationrotationoffset = { x = 0.0 y = 0.0 }
-			animationtexturescale = { x = 1.0 y = 1.0 } 
+			animationtexturescale = { x = 1.0 y = 1.0 }
 			#animationframes = {1 2 3 }
 		}
 		animation = {
@@ -1440,7 +1440,7 @@ spriteTypes = {
 			animationblendmode = "add"       #add, multiply, overlay
 			animationtype = "rotating_ccw"      #scrolling, rotating, pulsing
 			animationrotationoffset = { x = 0.0 y = 0.0 }
-			animationtexturescale = { x = 1.0 y = 1.0 } 
+			animationtexturescale = { x = 1.0 y = 1.0 }
 			#animationframes = {1 2 3 }
 		}
 		legacy_lazy_load = no
@@ -1450,7 +1450,7 @@ spriteTypes = {
 		name = "GFX_focus_completed_BLA_MIL"
 		texturefile = "gfx/interface/focusview/titlebar/focus_completed_BLA_MIL.dds"
 		effectFile = "gfx/FX/buttonstate_onlydisable.lua"
-		#effectFile = "gfx/FX/buttonstate.lua"		
+		#effectFile = "gfx/FX/buttonstate.lua"
 		animation = {
 			animationmaskfile = "gfx/interface/focusview/titlebar/focus_completed_mask.dds"
 			animationtexturefile = "gfx/interface/focusview/titlebar/focus_completed_texture.dds" 	# <- the animated file
@@ -1461,10 +1461,10 @@ spriteTypes = {
 			animationblendmode = "add"       #add, multiply, overlay
 			animationtype = "scrolling"      #scrolling, rotating, pulsing
 			animationrotationoffset = { x = 0.0 y = 0.0 }
-			animationtexturescale = { x = 1.0 y = 1.0 } 
+			animationtexturescale = { x = 1.0 y = 1.0 }
 			#animationframes = {1 2 3 }
 		}
-	
+
 		legacy_lazy_load = no
 	}
 
@@ -1479,10 +1479,10 @@ spriteTypes = {
 	}
 
 	SpriteType = {
-		name = "GFX_focus_current_BLA_RED"  
+		name = "GFX_focus_current_BLA_RED"
 		texturefile = "gfx/interface/focusview/titlebar/focus_can_start_BLA_RED.dds"
 		effectFile = "gfx/FX/buttonstate_onlydisable.lua"
-		#effectFile = "gfx/FX/buttonstate.lua"		
+		#effectFile = "gfx/FX/buttonstate.lua"
 		animation = {
 			animationmaskfile = "gfx/interface/focusview/titlebar/focus_ongoing_mask2.dds"
 			animationtexturefile = "gfx/interface/focusview/titlebar/focus_ongoing_texture.dds" 	# <- the animated file
@@ -1493,7 +1493,7 @@ spriteTypes = {
 			animationblendmode = "add"       #add, multiply, overlay
 			animationtype = "rotating"      #scrolling, rotating, pulsing
 			animationrotationoffset = { x = 0.0 y = 0.0 }
-			animationtexturescale = { x = 1.0 y = 1.0 } 
+			animationtexturescale = { x = 1.0 y = 1.0 }
 			#animationframes = {1 2 3 }
 		}
 		animation = {
@@ -1506,7 +1506,7 @@ spriteTypes = {
 			animationblendmode = "add"       #add, multiply, overlay
 			animationtype = "rotating_ccw"      #scrolling, rotating, pulsing
 			animationrotationoffset = { x = 0.0 y = 0.0 }
-			animationtexturescale = { x = 1.0 y = 1.0 } 
+			animationtexturescale = { x = 1.0 y = 1.0 }
 			#animationframes = {1 2 3 }
 		}
 		legacy_lazy_load = no
@@ -1516,7 +1516,7 @@ spriteTypes = {
 		name = "GFX_focus_completed_BLA_RED"
 		texturefile = "gfx/interface/focusview/titlebar/focus_completed_BLA_RED.dds"
 		effectFile = "gfx/FX/buttonstate_onlydisable.lua"
-		#effectFile = "gfx/FX/buttonstate.lua"		
+		#effectFile = "gfx/FX/buttonstate.lua"
 		animation = {
 			animationmaskfile = "gfx/interface/focusview/titlebar/focus_completed_mask.dds"
 			animationtexturefile = "gfx/interface/focusview/titlebar/focus_completed_texture.dds" 	# <- the animated file
@@ -1527,10 +1527,10 @@ spriteTypes = {
 			animationblendmode = "add"       #add, multiply, overlay
 			animationtype = "scrolling"      #scrolling, rotating, pulsing
 			animationrotationoffset = { x = 0.0 y = 0.0 }
-			animationtexturescale = { x = 1.0 y = 1.0 } 
+			animationtexturescale = { x = 1.0 y = 1.0 }
 			#animationframes = {1 2 3 }
 		}
-	
+
 		legacy_lazy_load = no
 	}
 
@@ -1545,10 +1545,10 @@ spriteTypes = {
 	}
 
 	SpriteType = {
-		name = "GFX_focus_current_BLA_SHA"  
+		name = "GFX_focus_current_BLA_SHA"
 		texturefile = "gfx/interface/focusview/titlebar/focus_can_start_BLA_SHA.dds"
 		effectFile = "gfx/FX/buttonstate_onlydisable.lua"
-		#effectFile = "gfx/FX/buttonstate.lua"		
+		#effectFile = "gfx/FX/buttonstate.lua"
 		animation = {
 			animationmaskfile = "gfx/interface/focusview/titlebar/focus_ongoing_mask2.dds"
 			animationtexturefile = "gfx/interface/focusview/titlebar/focus_ongoing_texture.dds" 	# <- the animated file
@@ -1559,7 +1559,7 @@ spriteTypes = {
 			animationblendmode = "add"       #add, multiply, overlay
 			animationtype = "rotating"      #scrolling, rotating, pulsing
 			animationrotationoffset = { x = 0.0 y = 0.0 }
-			animationtexturescale = { x = 1.0 y = 1.0 } 
+			animationtexturescale = { x = 1.0 y = 1.0 }
 			#animationframes = {1 2 3 }
 		}
 		animation = {
@@ -1572,7 +1572,7 @@ spriteTypes = {
 			animationblendmode = "add"       #add, multiply, overlay
 			animationtype = "rotating_ccw"      #scrolling, rotating, pulsing
 			animationrotationoffset = { x = 0.0 y = 0.0 }
-			animationtexturescale = { x = 1.0 y = 1.0 } 
+			animationtexturescale = { x = 1.0 y = 1.0 }
 			#animationframes = {1 2 3 }
 		}
 		legacy_lazy_load = no
@@ -1582,7 +1582,7 @@ spriteTypes = {
 		name = "GFX_focus_completed_BLA_SHA"
 		texturefile = "gfx/interface/focusview/titlebar/focus_completed_BLA_SHA.dds"
 		effectFile = "gfx/FX/buttonstate_onlydisable.lua"
-		#effectFile = "gfx/FX/buttonstate.lua"		
+		#effectFile = "gfx/FX/buttonstate.lua"
 		animation = {
 			animationmaskfile = "gfx/interface/focusview/titlebar/focus_completed_mask.dds"
 			animationtexturefile = "gfx/interface/focusview/titlebar/focus_completed_texture.dds" 	# <- the animated file
@@ -1593,10 +1593,10 @@ spriteTypes = {
 			animationblendmode = "add"       #add, multiply, overlay
 			animationtype = "scrolling"      #scrolling, rotating, pulsing
 			animationrotationoffset = { x = 0.0 y = 0.0 }
-			animationtexturescale = { x = 1.0 y = 1.0 } 
+			animationtexturescale = { x = 1.0 y = 1.0 }
 			#animationframes = {1 2 3 }
 		}
-	
+
 		legacy_lazy_load = no
 	}
 
@@ -1611,10 +1611,10 @@ spriteTypes = {
 	}
 
 	SpriteType = {
-		name = "GFX_focus_current_BLA_SRT"  
+		name = "GFX_focus_current_BLA_SRT"
 		texturefile = "gfx/interface/focusview/titlebar/focus_can_start_BLA_SRT.dds"
 		effectFile = "gfx/FX/buttonstate_onlydisable.lua"
-		#effectFile = "gfx/FX/buttonstate.lua"		
+		#effectFile = "gfx/FX/buttonstate.lua"
 		animation = {
 			animationmaskfile = "gfx/interface/focusview/titlebar/focus_ongoing_mask2.dds"
 			animationtexturefile = "gfx/interface/focusview/titlebar/focus_ongoing_texture.dds" 	# <- the animated file
@@ -1625,7 +1625,7 @@ spriteTypes = {
 			animationblendmode = "add"       #add, multiply, overlay
 			animationtype = "rotating"      #scrolling, rotating, pulsing
 			animationrotationoffset = { x = 0.0 y = 0.0 }
-			animationtexturescale = { x = 1.0 y = 1.0 } 
+			animationtexturescale = { x = 1.0 y = 1.0 }
 			#animationframes = {1 2 3 }
 		}
 		animation = {
@@ -1638,7 +1638,7 @@ spriteTypes = {
 			animationblendmode = "add"       #add, multiply, overlay
 			animationtype = "rotating_ccw"      #scrolling, rotating, pulsing
 			animationrotationoffset = { x = 0.0 y = 0.0 }
-			animationtexturescale = { x = 1.0 y = 1.0 } 
+			animationtexturescale = { x = 1.0 y = 1.0 }
 			#animationframes = {1 2 3 }
 		}
 		legacy_lazy_load = no
@@ -1648,7 +1648,7 @@ spriteTypes = {
 		name = "GFX_focus_completed_BLA_SRT"
 		texturefile = "gfx/interface/focusview/titlebar/focus_completed_BLA_SRT.dds"
 		effectFile = "gfx/FX/buttonstate_onlydisable.lua"
-		#effectFile = "gfx/FX/buttonstate.lua"		
+		#effectFile = "gfx/FX/buttonstate.lua"
 		animation = {
 			animationmaskfile = "gfx/interface/focusview/titlebar/focus_completed_mask.dds"
 			animationtexturefile = "gfx/interface/focusview/titlebar/focus_completed_texture.dds" 	# <- the animated file
@@ -1659,10 +1659,10 @@ spriteTypes = {
 			animationblendmode = "add"       #add, multiply, overlay
 			animationtype = "scrolling"      #scrolling, rotating, pulsing
 			animationrotationoffset = { x = 0.0 y = 0.0 }
-			animationtexturescale = { x = 1.0 y = 1.0 } 
+			animationtexturescale = { x = 1.0 y = 1.0 }
 			#animationframes = {1 2 3 }
 		}
-	
+
 		legacy_lazy_load = no
 	}
 
@@ -1677,10 +1677,10 @@ spriteTypes = {
 	}
 
 	SpriteType = {
-		name = "GFX_focus_current_BLA_TRN"  
+		name = "GFX_focus_current_BLA_TRN"
 		texturefile = "gfx/interface/focusview/titlebar/focus_can_start_BLA_TRN.dds"
 		effectFile = "gfx/FX/buttonstate_onlydisable.lua"
-		#effectFile = "gfx/FX/buttonstate.lua"		
+		#effectFile = "gfx/FX/buttonstate.lua"
 		animation = {
 			animationmaskfile = "gfx/interface/focusview/titlebar/focus_ongoing_mask2.dds"
 			animationtexturefile = "gfx/interface/focusview/titlebar/focus_ongoing_texture.dds" 	# <- the animated file
@@ -1691,7 +1691,7 @@ spriteTypes = {
 			animationblendmode = "add"       #add, multiply, overlay
 			animationtype = "rotating"      #scrolling, rotating, pulsing
 			animationrotationoffset = { x = 0.0 y = 0.0 }
-			animationtexturescale = { x = 1.0 y = 1.0 } 
+			animationtexturescale = { x = 1.0 y = 1.0 }
 			#animationframes = {1 2 3 }
 		}
 		animation = {
@@ -1704,7 +1704,7 @@ spriteTypes = {
 			animationblendmode = "add"       #add, multiply, overlay
 			animationtype = "rotating_ccw"      #scrolling, rotating, pulsing
 			animationrotationoffset = { x = 0.0 y = 0.0 }
-			animationtexturescale = { x = 1.0 y = 1.0 } 
+			animationtexturescale = { x = 1.0 y = 1.0 }
 			#animationframes = {1 2 3 }
 		}
 		legacy_lazy_load = no
@@ -1714,7 +1714,7 @@ spriteTypes = {
 		name = "GFX_focus_completed_BLA_TRN"
 		texturefile = "gfx/interface/focusview/titlebar/focus_completed_BLA_TRN.dds"
 		effectFile = "gfx/FX/buttonstate_onlydisable.lua"
-		#effectFile = "gfx/FX/buttonstate.lua"		
+		#effectFile = "gfx/FX/buttonstate.lua"
 		animation = {
 			animationmaskfile = "gfx/interface/focusview/titlebar/focus_completed_mask.dds"
 			animationtexturefile = "gfx/interface/focusview/titlebar/focus_completed_texture.dds" 	# <- the animated file
@@ -1725,10 +1725,10 @@ spriteTypes = {
 			animationblendmode = "add"       #add, multiply, overlay
 			animationtype = "scrolling"      #scrolling, rotating, pulsing
 			animationrotationoffset = { x = 0.0 y = 0.0 }
-			animationtexturescale = { x = 1.0 y = 1.0 } 
+			animationtexturescale = { x = 1.0 y = 1.0 }
 			#animationframes = {1 2 3 }
 		}
-	
+
 		legacy_lazy_load = no
 	}
 
@@ -1743,10 +1743,10 @@ spriteTypes = {
 	}
 
 	SpriteType = {
-		name = "GFX_focus_current_BLA_VAL"  
+		name = "GFX_focus_current_BLA_VAL"
 		texturefile = "gfx/interface/focusview/titlebar/focus_can_start_BLA_VAL.dds"
 		effectFile = "gfx/FX/buttonstate_onlydisable.lua"
-		#effectFile = "gfx/FX/buttonstate.lua"		
+		#effectFile = "gfx/FX/buttonstate.lua"
 		animation = {
 			animationmaskfile = "gfx/interface/focusview/titlebar/focus_ongoing_mask2.dds"
 			animationtexturefile = "gfx/interface/focusview/titlebar/focus_ongoing_texture.dds" 	# <- the animated file
@@ -1757,7 +1757,7 @@ spriteTypes = {
 			animationblendmode = "add"       #add, multiply, overlay
 			animationtype = "rotating"      #scrolling, rotating, pulsing
 			animationrotationoffset = { x = 0.0 y = 0.0 }
-			animationtexturescale = { x = 1.0 y = 1.0 } 
+			animationtexturescale = { x = 1.0 y = 1.0 }
 			#animationframes = {1 2 3 }
 		}
 		animation = {
@@ -1770,7 +1770,7 @@ spriteTypes = {
 			animationblendmode = "add"       #add, multiply, overlay
 			animationtype = "rotating_ccw"      #scrolling, rotating, pulsing
 			animationrotationoffset = { x = 0.0 y = 0.0 }
-			animationtexturescale = { x = 1.0 y = 1.0 } 
+			animationtexturescale = { x = 1.0 y = 1.0 }
 			#animationframes = {1 2 3 }
 		}
 		legacy_lazy_load = no
@@ -1780,7 +1780,7 @@ spriteTypes = {
 		name = "GFX_focus_completed_BLA_VAL"
 		texturefile = "gfx/interface/focusview/titlebar/focus_completed_BLA_VAL.dds"
 		effectFile = "gfx/FX/buttonstate_onlydisable.lua"
-		#effectFile = "gfx/FX/buttonstate.lua"		
+		#effectFile = "gfx/FX/buttonstate.lua"
 		animation = {
 			animationmaskfile = "gfx/interface/focusview/titlebar/focus_completed_mask.dds"
 			animationtexturefile = "gfx/interface/focusview/titlebar/focus_completed_texture.dds" 	# <- the animated file
@@ -1791,10 +1791,10 @@ spriteTypes = {
 			animationblendmode = "add"       #add, multiply, overlay
 			animationtype = "scrolling"      #scrolling, rotating, pulsing
 			animationrotationoffset = { x = 0.0 y = 0.0 }
-			animationtexturescale = { x = 1.0 y = 1.0 } 
+			animationtexturescale = { x = 1.0 y = 1.0 }
 			#animationframes = {1 2 3 }
 		}
-	
+
 		legacy_lazy_load = no
 	}
 
@@ -1809,10 +1809,10 @@ spriteTypes = {
 	}
 
 	SpriteType = {
-		name = "GFX_focus_current_BLA_WIL"  
+		name = "GFX_focus_current_BLA_WIL"
 		texturefile = "gfx/interface/focusview/titlebar/focus_can_start_BLA_WIL.dds"
 		effectFile = "gfx/FX/buttonstate_onlydisable.lua"
-		#effectFile = "gfx/FX/buttonstate.lua"		
+		#effectFile = "gfx/FX/buttonstate.lua"
 		animation = {
 			animationmaskfile = "gfx/interface/focusview/titlebar/focus_ongoing_mask2.dds"
 			animationtexturefile = "gfx/interface/focusview/titlebar/focus_ongoing_texture.dds" 	# <- the animated file
@@ -1823,7 +1823,7 @@ spriteTypes = {
 			animationblendmode = "add"       #add, multiply, overlay
 			animationtype = "rotating"      #scrolling, rotating, pulsing
 			animationrotationoffset = { x = 0.0 y = 0.0 }
-			animationtexturescale = { x = 1.0 y = 1.0 } 
+			animationtexturescale = { x = 1.0 y = 1.0 }
 			#animationframes = {1 2 3 }
 		}
 		animation = {
@@ -1836,7 +1836,7 @@ spriteTypes = {
 			animationblendmode = "add"       #add, multiply, overlay
 			animationtype = "rotating_ccw"      #scrolling, rotating, pulsing
 			animationrotationoffset = { x = 0.0 y = 0.0 }
-			animationtexturescale = { x = 1.0 y = 1.0 } 
+			animationtexturescale = { x = 1.0 y = 1.0 }
 			#animationframes = {1 2 3 }
 		}
 		legacy_lazy_load = no
@@ -1846,7 +1846,7 @@ spriteTypes = {
 		name = "GFX_focus_completed_BLA_WIL"
 		texturefile = "gfx/interface/focusview/titlebar/focus_completed_BLA_WIL.dds"
 		effectFile = "gfx/FX/buttonstate_onlydisable.lua"
-		#effectFile = "gfx/FX/buttonstate.lua"		
+		#effectFile = "gfx/FX/buttonstate.lua"
 		animation = {
 			animationmaskfile = "gfx/interface/focusview/titlebar/focus_completed_mask.dds"
 			animationtexturefile = "gfx/interface/focusview/titlebar/focus_completed_texture.dds" 	# <- the animated file
@@ -1857,10 +1857,76 @@ spriteTypes = {
 			animationblendmode = "add"       #add, multiply, overlay
 			animationtype = "scrolling"      #scrolling, rotating, pulsing
 			animationrotationoffset = { x = 0.0 y = 0.0 }
-			animationtexturescale = { x = 1.0 y = 1.0 } 
+			animationtexturescale = { x = 1.0 y = 1.0 }
 			#animationframes = {1 2 3 }
 		}
-	
+
+		legacy_lazy_load = no
+	}
+
+	spriteType = {
+		name = "GFX_focus_unavailable_BLA_ODY"
+		textureFile = "gfx/interface/focusview/titlebar/focus_unavailable_BLA_ODY.dds"
+	}
+
+	spriteType = {
+		name = "GFX_focus_can_start_BLA_ODY"
+		textureFile = "gfx/interface/focusview/titlebar/focus_can_start_BLA_ODY.dds"
+	}
+
+	SpriteType = {
+		name = "GFX_focus_current_BLA_ODY"
+		texturefile = "gfx/interface/focusview/titlebar/focus_can_start_BLA_ODY.dds"
+		effectFile = "gfx/FX/buttonstate_onlydisable.lua"
+		#effectFile = "gfx/FX/buttonstate.lua"
+		animation = {
+			animationmaskfile = "gfx/interface/focusview/titlebar/focus_ongoing_mask2.dds"
+			animationtexturefile = "gfx/interface/focusview/titlebar/focus_ongoing_texture.dds" 	# <- the animated file
+			animationrotation = -90.0		# -90 clockwise 90 counterclockwise(by default)
+			animationlooping = yes			# yes or no ;)
+			animationtime = 20.0				# in seconds
+			animationdelay = 0.2			# in seconds
+			animationblendmode = "add"       #add, multiply, overlay
+			animationtype = "rotating"      #scrolling, rotating, pulsing
+			animationrotationoffset = { x = 0.0 y = 0.0 }
+			animationtexturescale = { x = 1.0 y = 1.0 }
+			#animationframes = {1 2 3 }
+		}
+		animation = {
+			animationmaskfile = "gfx/interface/focusview/titlebar/focus_ongoing_mask4.dds"
+			animationtexturefile = "gfx/interface/focusview/titlebar/focus_ongoing_texture.dds"
+			animationrotation = 90.0		# -90 clockwise 90 counterclockwise(by default)
+			animationlooping = yes			# yes or no ;)
+			animationtime = 15.0				# in seconds
+			animationdelay = 0.2			# in seconds
+			animationblendmode = "add"       #add, multiply, overlay
+			animationtype = "rotating_ccw"      #scrolling, rotating, pulsing
+			animationrotationoffset = { x = 0.0 y = 0.0 }
+			animationtexturescale = { x = 1.0 y = 1.0 }
+			#animationframes = {1 2 3 }
+		}
+		legacy_lazy_load = no
+	}
+
+	SpriteType = {
+		name = "GFX_focus_completed_BLA_ODY"
+		texturefile = "gfx/interface/focusview/titlebar/focus_completed_BLA_ODY.dds"
+		effectFile = "gfx/FX/buttonstate_onlydisable.lua"
+		#effectFile = "gfx/FX/buttonstate.lua"
+		animation = {
+			animationmaskfile = "gfx/interface/focusview/titlebar/focus_completed_mask.dds"
+			animationtexturefile = "gfx/interface/focusview/titlebar/focus_completed_texture.dds" 	# <- the animated file
+			animationrotation = 0.0		# -90 clockwise 90 counterclockwise(by default)
+			animationlooping = yes			# yes or no ;)
+			animationtime = 26.0				# in seconds
+			animationdelay = 0.0			# in seconds
+			animationblendmode = "add"       #add, multiply, overlay
+			animationtype = "scrolling"      #scrolling, rotating, pulsing
+			animationrotationoffset = { x = 0.0 y = 0.0 }
+			animationtexturescale = { x = 1.0 y = 1.0 }
+			#animationframes = {1 2 3 }
+		}
+
 		legacy_lazy_load = no
 	}
 

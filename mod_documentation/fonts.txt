@@ -1,0 +1,307 @@
+# 폰트 설정시 주의사항
+	- **중요** ttf 파일로 저장해서 올릴 것!
+	- 폰트 변경시 확장 로마자 대응이 되야 하는 폰트가 존재해야 합니다 - 단순 로마자 52자(A-Z, a-z)만 대응하면 고유 명사가 깨지는 문제가 존재합니다
+	- 영문 폰트는 자기가 영어 폰트 깔끔한 걸로 교환할 수 있는 게 아니면 손대지 마시오(제발, 중요하니 두번 말함)
+	- 권장 사항은 한글 폰트와 비슷한 (확장 로마자 대응이 되는) 영어 폰트를 사용하는 것을 권장
+
+# 신규 추가 폰트 호환 관련
+	GyeonggiTitle_Light - Ubuntu-Regular
+	GyeonggiTitle_Medium - Ubuntu-Medium
+	GyeonggiTitle_Bold/GyeonggiTitleV_Bold - Ubuntu-Bold
+
+	KoPubBatang_Medium - typewriter
+	KoPubBatang_Bold - 별도 호환 없음(중점 설명용 폰트)
+
+	NanumMyeongjo - EBGaramond-Regular/EBGaramond-HoIDigits
+	NanumMyeongjo_Bold - EBGaramond-SemiBold
+	NanumMyeongjo_ExtraBold - EBGaramond-Bold
+
+	NanumBarunGothic - LiberationSans-Regular
+
+	Maruburi_Bold - AFLFont-nonmetric
+
+	Gosanja - 별도 호환 없음(맵 지도용 폰트)
+	KoPubWorldDotum_Bold - 별도 호환 없음(확장 로마자 지원함)
+	Pretendard - 별도 호환 없음(확장 로마자 지원함)
+
+# 인게임 폰트 사용 관련
+	AnimatedMapText
+		- 바닐라: (hoi_18)
+		- 신규: ubuntu_medium
+		- IOI: X
+	Arial12
+		- 바닐라: Arial
+		- 신규: liberation_sans
+		- IOI: 나눔바른고딕
+	cg_16b
+		- 바닐라: Century Gothic
+		- 신규: urw_gothic_demi
+		- IOI: KoPubWorld돋움체 Bold
+	cg_18b *
+		- 바닐라: Century Gothic
+		- 신규: X
+		- IOI: KoPubWorld돋움체 Bold
+	CJKblackcite *
+		- 바닐라: AFL Font nonmetric
+		- 신규: X
+		- IOI: X
+	garamond_12 *
+		- 바닐라: Garamond
+		- 신규: X
+		- IOI: 나눔명조
+	garamond_14
+		- 바닐라: Garamond
+		- 신규: eb_garamond_hoi_digits
+		- IOI: 나눔명조
+	garamond_14_bold
+		- 바닐라: Garamond
+		- 신규: X
+		- IOI: 나눔명조
+	garamond_16
+		- 바닐라: Garamond
+		- 신규: X
+		- IOI: 나눔명조
+	garamond_16_bold
+		- 바닐라: Garamond
+		- 신규: X
+		- IOI: 나눔명조
+	garamond_24 *
+		- 바닐라: Garamond
+		- 신규: X
+		- IOI: 나눔명조
+	hoi_16mbs
+		- 바닐라: Ubuntu
+		- 신규: ubuntu_bold
+		- IOI: 경기천년제목 Bold
+	hoi_16nationalfocustext
+		- 바닐라: X
+		- 신규: X
+		- IOI: KoPub바탕체 Bold
+	hoi_16tooltip3
+		- 바닐라: Century Gothic
+		- 신규: X
+		- IOI: KoPubWorld돋움체 Bold
+	hoi_16typewriter
+		- 바닐라: Times New Roman
+		- 신규: X
+		- IOI: KoPub바탕체 Medium
+	hoi_16typewriter_inverted
+		- 바닐라: Times New Roman
+		- 신규: X
+		- IOI: KoPub바탕체 Medium
+	hoi_18
+		- 바닐라: Ubuntu Light
+		- 신규: ubuntu_medium
+		- IOI: 경기천년제목 Medium
+	hoi_18b
+		- 바닐라: Ubuntu Light
+		- 신규: ubuntu_medium
+		- IOI: 경기천년제목 Medium
+	hoi_18mbs
+		- 바닐라: Ubuntu
+		- 신규: ubuntu_bold
+		- IOI: 경기천년제목 Bold
+	hoi_18nationalfocustext
+		- 바닐라: X
+		- 신규: X
+		- IOI: KoPub바탕체 Bold
+	hoi_20
+		- 바닐라: Ubuntu Light
+		- 신규: X
+		- IOI: 경기천년제목 Bold
+	hoi_20b
+		- 바닐라: Ubuntu Light
+		- 신규: ubuntu_medium
+		- IOI: 경기천년제목 Medium
+	hoi_20bs
+		- 바닐라: Ubuntu Light
+		- 신규: ubuntu_medium
+		- IOI: 경기천년제목 Medium
+	hoi_20mapfont
+		- 바닐라: X
+		- 신규: X
+		- IOI: 고산자
+	hoi_22chat
+		- 바닐라: (hoi_22tech)
+		- 신규: ubuntu_bold
+		- IOI: X
+	hoi_22tech
+		- 바닐라: Ubuntu
+		- 신규: ubuntu_bold
+		- IOI: 경기천년제목 Bold
+	hoi_22typewriter
+		- 바닐라: Times New Roman
+		- 신규: X
+		- IOI: KoPub바탕체 Medium
+	hoi_22typewriter_inverted
+		- 바닐라: Times New Roman
+		- 신규: X
+		- IOI: KoPub바탕체 Medium
+	hoi_24header
+		- 바닐라: 나눔스퀘어 ExtraBold extend
+		- 신규: orator
+		- IOI: 경기천년제목 Bold
+	hoi_24header_kor
+		- 바닐라: 나눔스퀘어 ExtraBold extend
+		- 신규: X
+		- IOI: X
+	nsb_hoi_24header
+		- 바닐라: (hoi_24header)
+		- 신규: orator
+		- IOI: X
+	hoi_26mbs
+		- 바닐라: Ubuntu Light
+		- 신규: X
+		- IOI: 경기천년제목 Medium
+	hoi_30
+		- 바닐라: Ubuntu Light
+		- 신규: ubuntu_medium
+		- IOI: 경기천년제목 Bold
+	hoi_30header
+		- 바닐라: 나눔스퀘어 ExtraBold extend
+		- 신규: orator
+		- IOI: 경기천년제목 Bold
+	hoi_30header_kor
+		- 바닐라: 나눔스퀘어 ExtraBold extend
+		- 신규: X
+		- IOI: X
+	hoi_33
+		- 바닐라: Ubuntu
+		- 신규: ubuntu_bold
+		- IOI: 경기천년제목 Bold
+	hoi_36header
+		- 바닐라: 나눔스퀘어 ExtraBold extend
+		- 신규: orator
+		- IOI: Pretendard Variable Black
+	hoi_36header_kor
+		- 바닐라: 나눔스퀘어 ExtraBold extend
+		- 신규: X
+		- IOI: X
+	hoi_36header_num
+		- 바닐라: X
+		- 신규: X
+		- IOI: 경기천년제목V Bold
+	nsb_hoi_36header
+		- 바닐라: (hoi_36header)
+		- 신규: orator
+		- IOI: X
+	hoi_arrow_font
+		- 바닐라: Ubuntu
+		- 신규: ubuntu_regular
+		- IOI: 경기천년제목 Medium
+	hoi_mapfont4
+		- 바닐라: Tahoma
+		- 신규: X
+		- IOI: 경기천년제목 Bold
+	hoi_mapfont4_kor
+		- 바닐라: Noto Sans Mono CJK KR Bold
+		- 신규: X
+		- IOI: X
+	hoi_statnumber13
+		- 바닐라: X
+		- 신규: X
+		- IOI: 경기천년제목 Bold
+	hoi_statnumber23
+		- 바닐라: X
+		- 신규: X
+		- IOI: 경기천년제목 Bold
+	hoi4_typewriter16
+		- 바닐라: AFL Font nonmetric
+		- 신규: typewriter
+		- IOI: KoPub바탕체 Medium
+	hoi4_typewriter16_inverted
+		- 바닐라: AFL Font nonmetric
+		- 신규: typewriter
+		- IOI: KoPub바탕체 Medium
+	hoi4_typewriter16w
+		- 바닐라: X
+		- 신규: X
+		- IOI: KoPub바탕체 Light
+	hoi4_typewriter22
+		- 바닐라: AFL Font nonmetric
+		- 신규: typewriter
+		- IOI: KoPub바탕체 Medium
+	hoi4_typewriter22_inverted
+		- 바닐라: AFL Font nonmetric
+		- 신규: typewriter
+		- IOI: KoPub바탕체 Medium
+	Main_14
+		- 바닐라: (garamond_14)
+		- 신규: eb_garamond_hoi_digits
+		- IOI: X
+	Main_14_grey
+		- 바닐라: (garamond_14)
+		- 신규: eb_garamond_hoi_digits
+		- IOI: X
+	Main_14_black
+		- 바닐라: (garamond_14_bold)
+		- 신규: eb_garamond_bold
+		- IOI: X
+	Main_14_bold
+		- 바닐라: (garamond_14_bold)
+		- 신규: eb_garamond_bold
+		- IOI: X
+	Main_14_eu
+		- 바닐라: (garamond_14)
+		- 신규: eb_garamond_hoi_digits
+		- IOI: X
+	Main_16
+		- 바닐라: (garamond_16_bold)
+		- 신규: eb_garamond_bold
+		- IOI: X
+	standard_18 *
+		- 바닐라: Adobe Garamond Pro
+		- 신규: X
+		- IOI: 경기천년제목 Light
+	standard_22 *
+		- 바닐라: Garamond Premr Pro
+		- 신규: X
+		- IOI: 경기천년제목 Light
+	tahoma_60
+		- 바닐라: (hoi_mapfont4)
+		- 신규: tahoma_bold
+		- IOI: X
+	ToolTip_Font
+		- 바닐라: (garamond_16)
+		- 신규: eb_garamond
+		- IOI: X
+	vic_18
+		- 바닐라: Adobe Garamond Pro
+		- 신규: eb_garamond_semibold
+		- IOI: 경기천년제목 Light
+	vic_18_black
+		- 바닐라: (vic_18)
+		- 신규: eb_garamond_semibold
+		- IOI: X
+	vic_18_grey
+		- 바닐라: Adobe Garamond Pro
+		- 신규: eb_garamond_semibold
+		- IOI: 경기천년제목 Light
+	vic_18s
+		- 바닐라: Adobe Garamond Pro
+		- 신규: eb_garamond_semibold
+		- IOI: 경기천년제목 Light
+	vic_22
+		- 바닐라: Garamond Premr Pro
+		- 신규: eb_garamond
+		- IOI: 경기천년제목 Light
+	vic_22_bl *
+		- 바닐라: Garamond Premr Pro
+		- 신규: X
+		- IOI: 경기천년제목 Light
+	vic_22s *
+		- 바닐라: Garamond Premr Pro
+		- 신규: X
+		- IOI: 경기천년제목 Light
+	vic_36
+		- 바닐라: Garamond Premr Pro
+		- 신규: eb_garamond
+		- IOI: 경기천년제목 Light
+	vic_36_black
+		- 바닐라: (vic_36)
+		- 신규: eb_garamond
+		- IOI: X
+	vic_36s *
+		- 바닐라: Adobe Garamond Pro
+		- 신규: X
+		- IOI: 경기천년제목 Light

@@ -1,0 +1,1036 @@
+#bitmapfonts = { #1.20.3 오픈베타로 폰트 선행 대응용 업데이트, 업데이트 확인시 폰트 파일 교체할 것
+#	# Global text colors used in the entire game, for use in loc files ex: "§G Text Text§!"
+#	textcolors = {
+#		C = { 35 206 255 }  # Cyan
+#		L = { 195 176 145 } # Lilac
+#		W = { 255 255 255 } # White
+#		B = { 0 0 255 }     # Blue
+#		G = { 0 159 3 }     # Green
+#		R = { 255 50 50 }   # Red
+#		b = { 0 0 0 }       # Black
+#		g = { 176 176 176 } # Grey
+#		Y = { 255 189 0 }   # Yellow
+#		H = { 255 189 0 }   # Header
+#		T = { 255 255 255 } # Title
+#		O = { 255 112 25 }  # Orange
+#		0 = { 203 0 203 }   # Gradient Step 0 - purple 		{ 102 0 102 }
+#		1 = { 128 120 211 }   # Gradient Step 1 - lilac 		{ 51 43 133 }
+#		2 = { 81 112 243 }	# Gradient Step 2 - blue 		{ 10 43 153 }
+#		3 = { 81 143 220 }	# Gradient Step 3 - navy blue	{ 33 92 166 }
+#		4 = { 90 190 231 }	# Gradient Step 4 - light blue	{ 28 143 191 }
+#		5 = { 63 181 194 }	# Gradient Step 5 - cyan 		{ 63 181 194 }
+#		6 = { 119 204 186 }	# Gradient Step 6 -	turquiose	{ 119 204 186 }
+#		7 = { 153 209 153 }	# Gradient Step 7 - light green	{ 153 209 153 }
+#		8 = { 204 163 51 }	# Gradient Step 8 - mustard		{ 204 163 51 }
+#		9 = { 252 169 125 }	# Gradient Step 9 - orange		{ 250 102 25 }
+#		t = { 255 76 77 }	# Gradient Step 10 - red 		{ 229 0 0 }
+
+#		### IOI ideology colour
+#		c = { 0 115 205 }	# Con	보수 파랑
+#		l = { 253 228 26 }	# Lib	자유 노랑
+#		p = { 0 164 77 }	# Pro	진보 녹색
+#		D = { 255 63 159 }	# SoD 	사민 분홍
+#		S = { 255 100 100 } 	# Soc	사회 빨강
+#		m = { 255 0 0 }		# AuC	권위공산 빨강
+#		o = { 233 70 70 }		# Com	공산 빨강
+#		A = { 187 0 0 }		# Ana	아나코 생디칼리즘 빨강
+#		F = { 64 64 64 }	# Fas	파시즘 검정
+#		M = { 150 75 0 }	# Mil	군국주의 갈색
+#		e = { 192 192 192 }	# AuD	권위민주 회색
+#		u = { 100 100 100 }	# Aut	군주주의 회색
+
+#		#* lighter than their ideology colour wheel counterparts
+
+#		#N = { 167 89 37 }	# Brown
+#		#M = { 204 163 51 }	# Mustard	(copy of Gradient Step 8)
+#		#x = { 168 0 75 }	# Maximist Red
+#		#p = { 255 119 196 }	# Pink
+
+#		### Chinese Alignments
+#		#e = { 189 113 33 }	# Anguojun
+#		#j = { 252 201 185 }	# GEACPS
+#		#f = { 149 93 127 }	# Federalist
+#		#k = { 222 42 24 }	# Left Kuomintang
+#		#z = { 93 99 122 }	# Northern Zhili
+#		#q = { 8 99 156 }	# Restorationist
+#		#s = { 42 96 59 }	# Southern Republican
+#	}
+
+#	bitmapfont = {
+#		name = "hoi_20mapfont"
+#		fontfiles = "Gosanja"
+#		size = 15
+#		hinting = native
+#		line_height = 20
+#		baseline = 16
+#		color = 0xffffffff
+#	}
+
+#	bitmapfont = {
+#		name = "hoi_36header_num"
+#		fontfiles = "GyeonggiTitleV_Bold"
+#		size = 27
+#		hinting = none
+#		embolden = 0.4
+#		supersample = 2
+#		line_height = 36
+#		baseline = 28
+#		border_color = 0xbd000000
+#		color = 0xffffffff
+
+#		textcolors = {
+#			G = { 86 172 91 }
+#			R = { 222 86 70 }
+#			Y = { 238 201 35 }
+#			H = { 238 201 35 }
+#			T = { 255 255 255 }
+#		}
+
+#		language_override = {
+#			languages = { "l_korean" }
+#			size = 23
+#			supersample = 1
+#			embolden = 1.0
+#			line_height = 26
+#			baseline = 25
+#			effects = {
+#				shadow = { offset = { 0 3 } blur = 1.27 spread = 3.96 }
+#			}
+#		}
+#	}
+
+#	bitmapfont = {
+#		name = "hoi_16nationalfocustext"
+#		fontfiles = "KoPubBatang_Bold"
+#		size = 12
+#		hinting = native
+#		embolden = 0.15
+#		supersample = 3
+#		line_height = 16
+#		baseline = 12
+#		border_color = 0xc7000000
+#		outline = { blur = 0.72 spread = 3.75 }
+#		shadow = { offset = { 0.5 1.3 } blur = 0.72 spread = 2.0 }
+#		gradient = { top = 1.0 start = 0.35 bottom = 0.73 }
+#		color = 0xffffffff
+
+#		textcolors = {
+#			G = { 86 172 91 }
+#			R = { 222 86 70 }
+#			Y = { 238 201 35 }
+#			O = { 238 123 35 }
+#			H = { 238 201 35 }
+#			T = { 255 255 255 }
+#			g = { 175 175 175 }
+#		}
+#	}
+
+#	bitmapfont = {
+#		name = "hoi_18nationalfocustext"
+#		fontfiles = "KoPubBatang_Bold"
+#		size = 13
+#		hinting = native
+#		line_height = 18
+#		baseline = 14
+#		color = 0xffffffff
+
+#		textcolors = {
+#			G = { 86 172 91 }
+#			R = { 222 86 70 }
+#			Y = { 238 201 35 }
+#			H = { 238 201 35 }
+#			T = { 255 255 255 }
+#		}
+#	}
+
+#	bitmapfont = {
+#		name = "hoi4_typewriter16w"
+#		fontfiles = "KoPubBatang_Medium"
+#		size = 13.55
+#		linear_advances = yes
+#		line_height = 16
+#		baseline = 13
+#		color = 0xffffffff
+
+#		textcolors = {
+#			G = { 86 172 91 }
+#			R = { 238 0 0 }
+#			Y = { 238 201 35 }
+#			H = { 238 201 35 }
+#			T = { 255 255 255 }
+#		}
+
+#		language_override = {
+#			languages = { "l_korean" }
+#			size = 13
+#			hinting = none
+#		}
+#	}
+
+#	bitmapfont = {
+#		name = "hoi_statnumber13"
+#		fontfiles = "GyeonggiTitle_Bold"
+#		size = 12
+#		hinting = native
+#		embolden = 0.15
+#		supersample = 3
+#		line_height = 16
+#		baseline = 12
+#		border_color = 0xc7000000
+#		outline = { blur = 0.72 spread = 3.75 }
+#		shadow = { offset = { 0.5 1.3 } blur = 0.72 spread = 2.0 }
+#		gradient = { top = 1.0 start = 0.35 bottom = 0.73 }
+#		color = 0xffffffff
+
+#		textcolors = {
+#			G = { 86 172 91 }
+#			R = { 222 86 70 }
+#			Y = { 238 201 35 }
+#			O = { 238 123 35 }
+#			H = { 238 201 35 }
+#			T = { 255 255 255 }
+#			g = { 175 175 175 }
+#		}
+#	}
+
+#	bitmapfont = {
+#		name = "hoi_statnumber23"
+#		fontfiles = "GyeonggiTitle_Bold"
+#		size = 22.5
+#		hinting = none
+#		embolden = 1.0
+#		supersample = 2
+#		line_height = 29
+#		baseline = 23
+#		border_color = 0xbf000000
+#		outline = { blur = 1.21 spread = 5.78 }
+#		shadow = { offset = { 0.64 1.11 } blur = 1.62 spread = 3.17 }
+#		gradient = { top = 1.0 start = 0.35 bottom = 0.68 }
+#		color = 0xffffffff
+
+#		textcolors = {
+#			G = { 86 172 91 }
+#			R = { 222 86 70 }
+#			Y = { 238 201 35 }
+#			H = { 238 201 35 }
+#			T = { 255 255 255 }
+#		}
+
+#		language_override = {
+#			languages = { "l_korean" }
+#			size = 21
+#			supersample = 1
+#			line_height = 23
+#			baseline = 21
+#			effects = {
+#				shadow = { offset = { -0.54 1.62 } blur = 0.86 spread = 3.82 }
+#				gradient = { top = 0.75 start = 0.52 bottom = 0.65 }
+#			}
+#		}
+#	}
+
+#	truetypefont = {
+#		name = "ToolTip_Font"
+#		fontfiles = "KoPubWorldDotum_Bold"
+#		size = 14
+#		line_height = 16
+#		baseline = 12
+#		color = 0xffffffff
+#	}
+
+#	truetypefont = {
+#		name = "AnimatedMapText"
+#		fontfiles = "GyeonggiTitle_Medium"
+#		size = 13
+#		line_height = 18
+#		baseline = 14
+#		color = 0xff7799ff
+#	}
+
+#	truetypefont = {
+#		name = "Main_16"
+#		fontfiles = "NanumMyeongjo_ExtraBold"
+#		size = 14
+#		line_height = 16
+#		baseline = 12
+#		color = 0xffffffff
+#	}
+
+#	truetypefont = {
+#		name = "Main_14"
+#		fontfiles = "NanumMyeongjo"
+#		size = 13
+#		antialias = no
+#		line_height = 14
+#		baseline = 11
+#		color = 0xffffffff
+#	}
+
+#	truetypefont = {
+#		name = "Main_14_grey"
+#		fontfiles = "NanumMyeongjo"
+#		size = 13
+#		antialias = no
+#		line_height = 14
+#		baseline = 11
+#		color = 0xffbbbbbb
+
+#		language_override = {
+#			languages = { "l_japanese" "l_simp_chinese" "l_korean" }
+#			antialias = yes
+#			hinting = light
+#		}
+#	}
+
+#	truetypefont = {
+#		name = "Main_14_black"
+#		fontfiles = "NanumMyeongjo_ExtraBold"
+#		size = 12
+#		hinting = none
+#		line_height = 14
+#		baseline = 12
+#		color = 0xff000000
+#	}
+
+#	truetypefont = {
+#		name = "Main_14_bold"
+#		fontfiles = "NanumMyeongjo_ExtraBold"
+#		size = 12
+#		hinting = none
+#		line_height = 14
+#		baseline = 12
+#		color = 0xffffffff
+#	}
+
+#	truetypefont = {
+#		name = "Main_14_eu"
+#		fontfiles = "NanumMyeongjo"
+#		size = 13
+#		antialias = no
+#		line_height = 14
+#		baseline = 11
+#		color = 0xffaaffff
+
+#		language_override = {
+#			languages = { "l_japanese" "l_simp_chinese" "l_korean" }
+#			antialias = yes
+#			hinting = light
+#		}
+#	}
+
+#	truetypefont = {
+#		name = "garamond_14"
+#		fontfiles = "NanumMyeongjo"
+#		size = 13
+#		antialias = no
+#		line_height = 14
+#		baseline = 11
+#		color = 0xffffffff
+
+#		language_override = {
+#			languages = { "l_japanese" "l_simp_chinese" "l_korean" }
+#			antialias = yes
+#			hinting = light
+#		}
+#	}
+
+#	truetypefont = {
+#		name = "vic_18_black"
+#		fontfiles = "GyeonggiTitle_Light"
+#		size = 14
+#		line_height = 18
+#		baseline = 13
+#		color = 0xff000000
+
+#		textcolors = {
+#			G = { 24 112 26 }
+#			R = { 124 24 24 }
+#			Y = { 0 0 0 }
+#			H = { 219 203 71 }
+#			T = { 255 255 255 }
+#		}
+
+#		language_override = {
+#			languages = { "l_korean" }
+#			size = 12
+#			hinting = none
+#		}
+#	}
+
+#	truetypefont = {
+#		name = "vic_18"
+#		fontfiles = "GyeonggiTitle_Light"
+#		size = 14
+#		line_height = 18
+#		baseline = 13
+#		color = 0xffffffff
+
+#		textcolors = {
+#			G = { 44 171 50 }
+#			R = { 181 61 61 }
+#			Y = { 219 203 71 }
+#			H = { 219 203 71 }
+#			T = { 255 255 255 }
+#		}
+
+#		language_override = {
+#			languages = { "l_korean" }
+#			size = 12
+#			hinting = none
+#		}
+#	}
+
+#	truetypefont = {
+#		name = "vic_22"
+#		fontfiles = "GyeonggiTitle_Light"
+#		size = 17
+#		hinting = none
+#		line_height = 22
+#		baseline = 16
+#		color = 0xffffffff
+
+
+#		textcolors = {
+#			G = { 44 171 50 }
+#			R = { 181 61 61 }
+#			Y = { 219 203 71 }
+#			H = { 219 203 71 }
+#			T = { 255 255 255 }
+#		}
+
+#		language_override = {
+#			languages = { "l_korean" }
+#			size = 14
+#		}
+#	}
+
+#	truetypefont = {
+#		name = "vic_36_black"
+#		fontfiles = "GyeonggiTitle_Light"
+#		size = 28
+#		hinting = none
+#		line_height = 36
+#		baseline = 26
+#		color_pages = yes
+#		color = 0xff000000
+
+#		textcolors = {
+#			G = { 24 112 26 }
+#			R = { 124 24 24 }
+#			Y = { 0 0 0 }
+#			H = { 219 203 71 }
+#			T = { 255 255 255 }
+#		}
+
+#		language_override = {
+#			languages = { "l_korean" }
+#			size = 24
+#		}
+#	}
+
+#	truetypefont = {
+#		name = "vic_36"
+#		fontfiles = "GyeonggiTitle_Light"
+#		size = 28
+#		hinting = none
+#		line_height = 36
+#		baseline = 26
+#		color = 0xffffffff
+
+#		textcolors = {
+#			G = { 44 171 50 }
+#			R = { 181 61 61 }
+#			Y = { 219 203 71 }
+#			H = { 219 203 71 }
+#			T = { 255 255 255 }
+#		}
+
+#		language_override = {
+#			languages = { "l_korean" }
+#			size = 24
+#		}
+#	}
+
+#	########## HOI FONTS ############
+
+#	truetypefont = {
+#		name = "hoi_16mbs"
+#		fontfiles = "GyeonggiTitle_Bold"
+#		size = 12
+#		hinting = native
+#		embolden = 0.15
+#		supersample = 3
+#		line_height = 16
+#		baseline = 12
+#		border_color = 0xc7000000
+#		outline = { blur = 0.72 spread = 3.75 }
+#		shadow = { offset = { 0.5 1.3 } blur = 0.72 spread = 2.0 }
+#		gradient = { top = 1.0 start = 0.35 bottom = 0.73 }
+#		color = 0xffffffff
+
+#		textcolors = {
+#			G = { 86 172 91 }
+#			R = { 222 86 70 }
+#			Y = { 238 201 35 }
+#			O = { 238 123 35 }
+#			H = { 238 201 35 }
+#			T = { 255 255 255 }
+#			g = { 175 175 175 }
+#		}
+#	}
+
+#	truetypefont = {
+#		name = "hoi_18"
+#		fontfiles = "GyeonggiTitle_Medium"
+#		size = 13
+#		hinting = native
+#		line_height = 18
+#		baseline = 14
+#		color = 0xffffffff
+
+#		textcolors = {
+#			G = { 86 172 91 }
+#			R = { 222 86 70 }
+#			Y = { 238 201 35 }
+#			H = { 238 201 35 }
+#			T = { 255 255 255 }
+#		}
+#	}
+
+#	truetypefont = {
+#		name = "hoi_18b"
+#		fontfiles = "GyeonggiTitle_Medium"
+#		size = 13
+#		hinting = native
+#		line_height = 18
+#		baseline = 14
+#		color = 0xffffffff
+
+#		textcolors = {
+#			G = { 86 172 91 }
+#			R = { 222 86 70 }
+#			Y = { 238 201 35 }
+#			H = { 238 201 35 }
+#			T = { 255 255 255 }
+#		}
+#	}
+
+#	truetypefont = {
+#		name = "hoi_18mbs"
+#		fontfiles = "GyeonggiTitle_Bold"
+#		size = 14
+#		hinting = native
+#		line_height = 18
+#		baseline = 15
+#		border_color = 0xc7000000
+#		outline = { blur = 0.72 spread = 4.2 }
+#		shadow = { offset = { 0.4 1.15 } blur = 0.8 spread = 2.0 }
+#		gradient = { top = 1.0 start = 0.5 bottom = 0.64 }
+#		color = 0xffffffff
+
+#		textcolors = {
+#			G = { 86 172 91 }
+#			R = { 222 86 70 }
+#			Y = { 238 201 35 }
+#			H = { 238 201 35 }
+#			T = { 255 255 255 }
+#		}
+#	}
+
+#	truetypefont = {
+#		name = "hoi_20b"
+#		fontfiles = "GyeonggiTitle_Medium"
+#		size = 15
+#		hinting = native
+#		line_height = 20
+#		baseline = 16
+#		color = 0xffffffff
+
+#		textcolors = {
+#			G = { 86 172 91 }
+#			R = { 222 86 70 }
+#			Y = { 238 201 35 }
+#			H = { 238 201 35 }
+#			T = { 255 255 255 }
+#		}
+#	}
+
+#	truetypefont = {
+#		name = "hoi_20bs"
+#		fontfiles = "GyeonggiTitle_Medium"
+#		size = 15
+#		hinting = native
+#		line_height = 20
+#		baseline = 16
+#		border_color = 0xb8000000
+#		outline = { blur = 0.75 spread = 4.1 }
+#		shadow = { offset = { 0.45 0.9 } blur = 0.85 spread = 2.0 }
+#		color = 0xffffffff
+
+#		textcolors = {
+#			G = { 86 172 91 }
+#			R = { 222 86 70 }
+#			Y = { 238 201 35 }
+#			H = { 238 201 35 }
+#			T = { 255 255 255 }
+#		}
+#	}
+
+#	truetypefont = {
+#		name = "hoi4_typewriter16"
+#		fontfiles = "KoPubBatang_Medium"
+#		size = 13.55
+#		linear_advances = yes
+#		line_height = 16
+#		baseline = 13
+#		color = 0xff000000
+
+#		textcolors = {
+#			G = { 86 172 91 }
+#			R = { 238 0 0 }
+#			Y = { 238 201 35 }
+#			H = { 238 201 35 }
+#			T = { 255 255 255 }
+#		}
+
+#		language_override = {
+#			languages = { "l_korean" }
+#			size = 13
+#			hinting = none
+#		}
+#	}
+
+
+#	truetypefont = {
+#		name = "hoi4_typewriter16_inverted"
+#		fontfiles = "KoPubBatang_Medium"
+#		size = 13.55
+#		linear_advances = yes
+#		line_height = 16
+#		baseline = 13
+#		gradient = { top = 0.0 bottom = 0.0 }
+#		color = 0xffffffff
+
+#		textcolors = {
+#			G = { 86 172 91 }
+#			R = { 222 86 70 }
+#			Y = { 238 201 35 }
+#			H = { 238 201 35 }
+#			T = { 255 255 255 }
+#		}
+
+#		language_override = {
+#			languages = { "l_korean" }
+#			size = 14
+#			hinting = none
+#		}
+#	}
+
+#	truetypefont = {
+#		name = "hoi4_typewriter22"
+#		fontfiles = "KoPubBatang_Medium"
+#		size = 18.62
+#		linear_advances = yes
+#		line_height = 22
+#		baseline = 18
+#		color = 0xff000000
+
+#		textcolors = {
+#			G = { 86 172 91 }
+#			R = { 222 86 70 }
+#			Y = { 238 201 35 }
+#			H = { 238 201 35 }
+#			T = { 255 255 255 }
+#		}
+
+#		language_override = {
+#			languages = { "l_korean" }
+#			size = 18
+#			hinting = none
+#		}
+#	}
+
+#	truetypefont = {
+#		name = "hoi4_typewriter22_inverted"
+#		fontfiles = "KoPubBatang_Medium"
+#		size = 18.62
+#		linear_advances = yes
+#		line_height = 22
+#		baseline = 18
+#		gradient = { top = 0.0 bottom = 0.0 }
+#		color = 0xffffffff
+
+#		textcolors = {
+#			G = { 86 172 91 }
+#			R = { 222 86 70 }
+#			Y = { 238 201 35 }
+#			H = { 238 201 35 }
+#			T = { 255 255 255 }
+#		}
+
+#		language_override = {
+#			languages = { "l_korean" }
+#			size = 18
+#			hinting = none
+#		}
+#	}
+
+#	truetypefont = {
+#		name = "hoi_24header"
+#		fontfiles = "GyeonggiTitle_Bold"
+#		size = 18
+#		hinting = none
+#		embolden = 1.0
+#		supersample = 2
+#		line_height = 24
+#		baseline = 19
+#		border_color = 0xb0000000
+#		outline = { blur = 0.55 spread = 1.66 }
+#		shadow = { offset = { 0.46 1.47 } blur = 0.87 spread = 1.98 }
+#		gradient = { top = 0.94 start = 0.52 bottom = 0.74 }
+#		cursor_offset = { 0 4 }
+#		color = 0xffffffff
+
+
+#		textcolors = {
+#			G = { 86 172 91 }
+#			R = { 222 86 70 }
+#			Y = { 238 201 35 }
+#			H = { 238 201 35 }
+#			T = { 255 255 255 }
+#		}
+
+#		language_override = {
+#			languages = { "l_korean" }
+#			size = 16
+#			supersample = 1
+#			line_height = 18
+#			baseline = 14
+#			effects = {
+#				outline = { blur = 0.84 spread = 7.2 }
+#				shadow = { offset = { 0.43 0.85 } blur = 0.9 spread = 3.62 }
+#				gradient = { top = 0.9 start = 0.3 bottom = 0.71 }
+#			}
+#		}
+#	}
+
+#	truetypefont = {
+#		name = "nsb_hoi_24header"
+#		fontfiles = "GyeonggiTitle_Bold"
+#		size = 18
+#		hinting = none
+#		embolden = 1.0
+#		supersample = 2
+#		line_height = 24
+#		baseline = 19
+#		border_color = 0xb0000000
+#		outline = { blur = 0.55 spread = 1.66 }
+#		shadow = { offset = { 0.46 1.47 } blur = 0.87 spread = 1.98 }
+#		gradient = { top = 0.94 start = 0.52 bottom = 0.74 }
+#		cursor_offset = { 0 4 }
+#		color = 0xffffffff
+
+
+#		textcolors = {
+#			G = { 86 172 91 }
+#			R = { 222 86 70 }
+#			Y = { 238 201 35 }
+#			H = { 238 201 35 }
+#			T = { 255 255 255 }
+#		}
+
+#		language_override = {
+#			languages = { "l_korean" }
+#			size = 16
+#			supersample = 1
+#			line_height = 18
+#			baseline = 14
+#			effects = {
+#				outline = { blur = 0.84 spread = 7.2 }
+#				shadow = { offset = { 0.43 0.85 } blur = 0.9 spread = 3.62 }
+#				gradient = { top = 0.9 start = 0.3 bottom = 0.71 }
+#			}
+#		}
+#	}
+
+#	truetypefont = {
+#		name = "hoi_30header"
+#		fontfiles = "GyeonggiTitle_Bold"
+#		size = 22.5
+#		hinting = none
+#		embolden = 1.0
+#		supersample = 2
+#		line_height = 29
+#		baseline = 23
+#		border_color = 0xbf000000
+#		outline = { blur = 1.21 spread = 5.78 }
+#		shadow = { offset = { 0.64 1.11 } blur = 1.62 spread = 3.17 }
+#		gradient = { top = 1.0 start = 0.35 bottom = 0.68 }
+#		color = 0xffffffff
+
+#		textcolors = {
+#			G = { 86 172 91 }
+#			R = { 222 86 70 }
+#			Y = { 238 201 35 }
+#			H = { 238 201 35 }
+#			T = { 255 255 255 }
+#		}
+
+#		language_override = {
+#			languages = { "l_korean" }
+#			size = 21
+#			supersample = 1
+#			line_height = 23
+#			baseline = 21
+#			effects = {
+#				shadow = { offset = { -0.54 1.62 } blur = 0.86 spread = 3.82 }
+#				gradient = { top = 0.75 start = 0.52 bottom = 0.65 }
+#			}
+#		}
+#	}
+
+#	truetypefont = {
+#		name = "hoi_36header"
+#		fontfiles = "Pretended"
+#		size = 27
+#		hinting = none
+#		embolden = 0.4
+#		supersample = 2
+#		line_height = 36
+#		baseline = 28
+#		border_color = 0xbd000000
+#		color = 0xffffffff
+
+#		textcolors = {
+#			G = { 86 172 91 }
+#			R = { 222 86 70 }
+#			Y = { 238 201 35 }
+#			H = { 238 201 35 }
+#			T = { 255 255 255 }
+#		}
+
+#		language_override = {
+#			languages = { "l_korean" }
+#			size = 23
+#			supersample = 1
+#			embolden = 1.0
+#			line_height = 26
+#			baseline = 25
+#			effects = {
+#				shadow = { offset = { 0 3 } blur = 1.27 spread = 3.96 }
+#			}
+#		}
+#	}
+
+#	truetypefont = {
+#		name = "nsb_hoi_36header"
+#		fontfiles = "Pretended"
+#		size = 27
+#		hinting = none
+#		embolden = 0.4
+#		supersample = 2
+#		line_height = 36
+#		baseline = 28
+#		border_color = 0xbd000000
+#		color = 0xffffffff
+
+#		textcolors = {
+#			G = { 86 172 91 }
+#			R = { 222 86 70 }
+#			Y = { 238 201 35 }
+#			H = { 238 201 35 }
+#			T = { 255 255 255 }
+#		}
+
+#		language_override = {
+#			languages = { "l_korean" }
+#			size = 23
+#			supersample = 1
+#			embolden = 1.0
+#			line_height = 26
+#			baseline = 25
+#			effects = {
+#				shadow = { offset = { 0 3 } blur = 1.27 spread = 3.96 }
+#			}
+#		}
+#	}
+
+#	truetypefont = {
+#		name = "hoi_22tech"
+#		fontfiles = "GyeonggiTitle_Bold"
+#		size = 17
+#		hinting = native
+#		line_height = 21
+#		baseline = 17
+#		border_color = 0xf5000000
+#		outline = { blur = 0.57 spread = 3.84 }
+#		gradient = { top = 0.77 bottom = 0.77 }
+#		color = 0x44ffffff
+
+#		textcolors = {
+#			G = { 86 172 91 }
+#			R = { 222 86 70 }
+#			Y = { 238 201 35 }
+#			H = { 238 201 35 }
+#			T = { 255 255 255 }
+#		}
+
+#		language_override = {
+#			languages = { "l_korean" }
+#			size = 14
+#		}
+#	}
+
+#	truetypefont = {
+#		name = "hoi_22chat"
+#		fontfiles = "GyeonggiTitle_Bold"
+#		size = 17
+#		hinting = native
+#		line_height = 21
+#		baseline = 17
+#		border_color = 0xf5000000
+#		outline = { blur = 0.57 spread = 3.84 }
+#		gradient = { top = 0.77 bottom = 0.77 }
+#		color = 0x4ffffffff
+
+#		language_override = {
+#			languages = { "l_korean" }
+#			size = 14
+#		}
+#	}
+
+#	truetypefont = {
+#		name = "hoi_33"
+#		fontfiles = "GyeonggiTitle_Bold"
+#		size = 26
+#		hinting = native
+#		line_height = 33
+#		baseline = 27
+#		border_color = 0xfa000000
+#		outline = { blur = 0.7 spread = 4.06 }
+#		gradient = { top = 0.59 start = 0.15 bottom = 0.52 }
+#		color = 0x44ffffff
+
+#		textcolors = {
+#			G = { 86 172 91 }
+#			R = { 222 86 70 }
+#			Y = { 238 201 35 }
+#			H = { 238 201 35 }
+#			T = { 255 255 255 }
+#		}
+
+#		language_override = {
+#			languages = { "l_korean" }
+#			size = 22
+#		}
+#	}
+
+#	truetypefont = {
+#		name = "hoi_arrow_font"
+#		fontfiles = "GyeonggiTitle_Medium"
+#		size = 31.5
+#		line_height = 40
+#		baseline = 32
+#		color_pages = yes
+#		color = 0x44ffffff
+#		border_color = 0xf8000000
+#		outline = { blur = 1.3 spread = 2.0 }
+
+#		textcolors = {
+#			G = { 86 172 91 }
+#			R = { 222 86 70 }
+#			Y = { 238 201 35 }
+#			H = { 238 201 35 }
+#			T = { 255 255 255 }
+#		}
+#	}
+
+#	truetypefont = {
+#		name = "tahoma_60"
+#		fontfiles = "GyeonggiTitle_Medium"
+#		size = 69
+#		line_height = 84
+#		baseline = 70
+#		color_pages = yes
+#		color = 0xffffffff
+#		border_color = 0x4cffffff
+#		opacity = 0.5
+#		gradient = { top = 0.0 bottom = 0.0 }
+#		outline = { blur = 1.35 spread = 4.1 }
+
+#		textcolors = {
+#			G = { 86 172 91 }
+#			R = { 222 86 70 }
+#			Y = { 238 201 35 }
+#			H = { 238 203 35 }
+#			T = { 255 255 255 }
+#		}
+
+#		language_override = {
+#			languages = { "l_korean" }
+#			size = 58
+#			hinting = none
+#			effects = {
+#				opacity = 0.5
+#				gradient = { top = 0.0 bottom = 0.0 }
+#				outline = { blur = 2.0 spread = 8.0 }
+#			}
+#		}
+#	}
+
+#	truetypefont = {
+#		name = "hoi_30"
+#		fontfiles = "GyeonggiTitle_Bold"
+#		size = 30
+#		hinting = native
+#		line_height = 38
+#		baseline = 31
+#		border_color = 0x6e000000
+#		outline = { blur = 0.37 spread = 3.84 }
+#		color = 0xffffffff
+
+#		textcolors = {
+#			G = { 86 172 91 }
+#			R = { 222 86 70 }
+#			Y = { 238 201 35 }
+#			H = { 238 201 35 }
+#			T = { 255 255 255 }
+#		}
+
+#		language_override = {
+#			languages = { "l_korean" }
+#			size = 25
+#		}
+#	}
+
+#	truetypefont = {
+#		name = "Arial12"
+#		fontfiles = "NanumBarunGothic"
+#		size = 11
+#		line_height = 14
+#		baseline = 11
+#		color = 0xffffffff
+
+#		textcolors = {
+#			G = { 44 171 50 }
+#			R = { 181 61 61 }
+#			Y = { 219 203 71 }
+#			H = { 219 203 71 }
+#			T = { 255 255 255 }
+#		}
+#	}
+
+#	truetypefont = {
+#		name = "cg_16b"				####### GENERAL TOOLTIP FONT ########
+#		fontfiles = "KoPubWorldDotum_Bold"
+#		size = 12.5
+#		hinting = none
+#		line_height = 16
+#		baseline = 13
+#		border_color = 0xcc000000
+#		outline = { blur = 0.52 spread = 1.3 }
+#		shadow = { offset = { 0.4 0.75 } blur = 2.28 spread = 2.0 }
+#		gradient = { top = 1.0 start = 0.4 bottom = 0.87 }
+#		color = 0xffffffff
+#	}
+#}

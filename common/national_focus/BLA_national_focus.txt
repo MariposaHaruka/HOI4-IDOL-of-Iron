@@ -424,7 +424,7 @@ focus_tree = {
 
 
 		available_if_capitulated = yes
-		search_filters = { FOCUS_FILTER_AIR_XP }
+		search_filters = { FOCUS_FILTER_AIR_XP FOCUS_FILTER_AIR_FORCE }
 		completion_reward = {
 			log = "[GetDateText]: [Root.GetName]: Focus completed: BLA_11001"
 			air_experience = 50
@@ -442,7 +442,7 @@ focus_tree = {
 		cost = 5
 
 		relative_position_id = BLA_11001
-		x = -9
+		x = -5
 		y = 1
 
 		ai_will_do = { factor = 50 }
@@ -450,7 +450,7 @@ focus_tree = {
 
 
 		available_if_capitulated = yes
-		search_filters = { FOCUS_FILTER_AIR_XP }
+		search_filters = { FOCUS_FILTER_AIR_XP FOCUS_FILTER_AIR_FORCE }
 		completion_reward = {
 			log = "[GetDateText]: [Root.GetName]: Focus completed: BLA_11002"
 			air_experience = 50
@@ -481,14 +481,14 @@ focus_tree = {
 		cost = 5
 
 		relative_position_id = BLA_11001
-		x = -7
+		x = -3
 		y = 1
 
 		ai_will_do = { factor = 50 }
 		prerequisite = { focus = BLA_11001 }
 
 		available_if_capitulated = yes
-		search_filters = { FOCUS_FILTER_AIR_XP }
+		search_filters = { FOCUS_FILTER_AIR_XP FOCUS_FILTER_AIR_FORCE }
 		completion_reward = {
 			log = "[GetDateText]: [Root.GetName]: Focus completed: BLA_11003"
 			air_experience = 50
@@ -509,56 +509,12 @@ focus_tree = {
 	}
 
 	focus = {
-		id = BLA_11004 #영공을 감시하는 눈
-		icon = GFX_goal_generic_radar
-		cost = 5
-
-		relative_position_id = BLA_11003
-		x = 0
-		y = 1
-
-		ai_will_do = { factor = 50 }
-		prerequisite = { focus = BLA_11003 }
-
-		available_if_capitulated = yes
-		search_filters = { FOCUS_FILTER_AIR_XP }
-		completion_reward = {
-			log = "[GetDateText]: [Root.GetName]: Focus completed: BLA_11004"
-			if = {
-				limit = { NOT = { is_special_project_completed = sp:sp_air_radar } }
-				complete_special_project = sp:sp_air_radar
-			}
-			else = {
-				add_breakthrough_progress = {
-					specialization = specialization_air
-					value = 0.5
-				}
-			}
-			add_tech_bonus = {
-				name = BLA_11004
-				bonus = 1
-				uses = 1
-				category = radar_tech
-			}
-			custom_effect_tooltip = generic_line_break_tt
-			custom_effect_tooltip = {
-				localization_key = dynmod_modifiy_tt
-				DYNMOD = BLA_air_force
-			}
-			add_to_variable = {
-				BLA_air_force_air_detection = 0.2
-				tooltip = air_superiority_efficiency_tt
-			}
-		}
-	}
-
-	focus = {
 		id = BLA_11005 #독립된 공군
 		icon = GFX_goal_generic_build_airforce
 		cost = 5
 
 		relative_position_id = BLA_11001
-		x = -5
+		x = -9
 		y = 1
 
 		ai_will_do = { factor = 50 }
@@ -588,7 +544,7 @@ focus_tree = {
 		cost = 5
 
 		relative_position_id = BLA_11001
-		x = -3
+		x = -7
 		y = 1
 
 		ai_will_do = { factor = 50 }
@@ -596,7 +552,7 @@ focus_tree = {
 		mutually_exclusive = { focus = BLA_11005 }
 
 		available_if_capitulated = yes
-		search_filters = { FOCUS_FILTER_AIR_XP }
+		search_filters = { FOCUS_FILTER_AIR_FORCE }
 		completion_reward = {
 			log = "[GetDateText]: [Root.GetName]: Focus completed: BLA_11006"
 			custom_effect_tooltip = {
@@ -627,7 +583,7 @@ focus_tree = {
 		prerequisite = { focus = BLA_11005 focus = BLA_11006 }
 
 		available_if_capitulated = yes
-		search_filters = { FOCUS_FILTER_AIR_XP }
+		search_filters = { FOCUS_FILTER_AIR_FORCE }
 		completion_reward = {
 			log = "[GetDateText]: [Root.GetName]: Focus completed: BLA_11024"
 			custom_effect_tooltip = {
@@ -651,6 +607,50 @@ focus_tree = {
 	}
 
 	focus = {
+		id = BLA_11004 #영공을 감시하는 눈
+		icon = GFX_goal_generic_radar
+		cost = 5
+
+		relative_position_id = BLA_11024
+		x = 1
+		y = 1
+
+		ai_will_do = { factor = 50 }
+		prerequisite = { focus = BLA_11024 }
+
+		available_if_capitulated = yes
+		search_filters = { FOCUS_FILTER_AIR_FORCE }
+		completion_reward = {
+			log = "[GetDateText]: [Root.GetName]: Focus completed: BLA_11004"
+			if = {
+				limit = { NOT = { is_special_project_completed = sp:sp_air_radar } }
+				complete_special_project = sp:sp_air_radar
+			}
+			else = {
+				add_breakthrough_progress = {
+					specialization = specialization_air
+					value = 0.5
+				}
+			}
+			add_tech_bonus = {
+				name = BLA_11004
+				bonus = 1
+				uses = 1
+				category = radar_tech
+			}
+			custom_effect_tooltip = generic_line_break_tt
+			custom_effect_tooltip = {
+				localization_key = dynmod_modifiy_tt
+				DYNMOD = BLA_air_force
+			}
+			add_to_variable = {
+				BLA_air_force_air_detection = 0.2
+				tooltip = air_detection_tt
+			}
+		}
+	}
+
+	focus = {
 		id = BLA_11007 #해외 라이센스 수입
 		icon = GFX_focus_SMB_purchase_aircraft
 		cost = 5
@@ -664,7 +664,7 @@ focus_tree = {
 		mutually_exclusive = { focus = BLA_11008 }
 
 		available_if_capitulated = yes
-		search_filters = { FOCUS_FILTER_AIR_XP }
+		search_filters = { FOCUS_FILTER_AIR_FORCE }
 		completion_reward = {
 			log = "[GetDateText]: [Root.GetName]: Focus completed: BLA_11007"
 			add_political_power = 50
@@ -696,7 +696,7 @@ focus_tree = {
 		mutually_exclusive = { focus = BLA_11007 }
 
 		available_if_capitulated = yes
-		search_filters = { FOCUS_FILTER_AIR_XP }
+		search_filters = { FOCUS_FILTER_AIR_FORCE }
 		completion_reward = {
 			log = "[GetDateText]: [Root.GetName]: Focus completed: BLA_11008"
 			air_experience = 20
@@ -770,7 +770,7 @@ focus_tree = {
 		mutually_exclusive = { focus = BLA_11010 focus = BLA_11011 }
 
 		available_if_capitulated = yes
-		search_filters = { FOCUS_FILTER_AIR_XP }
+		search_filters = { FOCUS_FILTER_AIR_FORCE }
 		completion_reward = {
 			log = "[GetDateText]: [Root.GetName]: Focus completed: BLA_11009"
 		}
@@ -790,7 +790,7 @@ focus_tree = {
 		mutually_exclusive = { focus = BLA_11009 focus = BLA_11011 }
 
 		available_if_capitulated = yes
-		search_filters = { FOCUS_FILTER_AIR_XP }
+		search_filters = { FOCUS_FILTER_AIR_FORCE }
 		completion_reward = {
 			log = "[GetDateText]: [Root.GetName]: Focus completed: BLA_11010"
 		}
@@ -810,7 +810,7 @@ focus_tree = {
 		mutually_exclusive = { focus = BLA_11009 focus = BLA_11010 }
 
 		available_if_capitulated = yes
-		search_filters = { FOCUS_FILTER_AIR_XP }
+		search_filters = { FOCUS_FILTER_AIR_FORCE }
 		completion_reward = {
 			log = "[GetDateText]: [Root.GetName]: Focus completed: BLA_11011"
 		}
@@ -830,7 +830,7 @@ focus_tree = {
 		available = { NOT = { has_completed_focus = BLA_11201 } }
 
 		available_if_capitulated = yes
-		search_filters = { FOCUS_FILTER_AIR_XP }
+		search_filters = { FOCUS_FILTER_AIR_XP FOCUS_FILTER_AIR_FORCE }
 		completion_reward = {
 			log = "[GetDateText]: [Root.GetName]: Focus completed: BLA_11101"
 			air_experience = 25
@@ -874,7 +874,7 @@ focus_tree = {
 		mutually_exclusive = { focus = BLA_11103 }
 
 		available_if_capitulated = yes
-		search_filters = { FOCUS_FILTER_AIR_XP }
+		search_filters = { FOCUS_FILTER_AIR_FORCE }
 		completion_reward = {
 			log = "[GetDateText]: [Root.GetName]: Focus completed: BLA_11102"
 			add_doctrine_cost_reduction = {
@@ -899,7 +899,7 @@ focus_tree = {
 		mutually_exclusive = { focus = BLA_11102 }
 
 		available_if_capitulated = yes
-		search_filters = { FOCUS_FILTER_AIR_XP }
+		search_filters = { FOCUS_FILTER_AIR_FORCE }
 		completion_reward = {
 			log = "[GetDateText]: [Root.GetName]: Focus completed: BLA_11103"
 			add_doctrine_cost_reduction = {
@@ -924,7 +924,7 @@ focus_tree = {
 		available = { has_improved_large_airframe = yes }
 
 		available_if_capitulated = yes
-		search_filters = { FOCUS_FILTER_AIR_XP }
+		search_filters = { FOCUS_FILTER_AIR_XP FOCUS_FILTER_AIR_FORCE }
 		completion_reward = {
 			log = "[GetDateText]: [Root.GetName]: Focus completed: BLA_11104"
 			air_experience = 25
@@ -932,7 +932,7 @@ focus_tree = {
 				name = BLA_11102
 				bonus = 1.0
 				uses = 1
-				category = strategic_bomber
+				category = cat_strategic_bomber
 			}
 			BLA_design_track_crasher = yes
 
@@ -953,7 +953,7 @@ focus_tree = {
 		available = { has_improved_medium_airframe = yes }
 
 		available_if_capitulated = yes
-		search_filters = { FOCUS_FILTER_AIR_XP }
+		search_filters = { FOCUS_FILTER_AIR_XP FOCUS_FILTER_AIR_FORCE }
 		completion_reward = {
 			log = "[GetDateText]: [Root.GetName]: Focus completed: BLA_11105"
 			air_experience = 25
@@ -980,7 +980,7 @@ focus_tree = {
 		prerequisite = { focus = BLA_11104 }
 
 		available_if_capitulated = yes
-		search_filters = { FOCUS_FILTER_AIR_XP }
+		search_filters = { FOCUS_FILTER_AIR_FORCE }
 		completion_reward = {
 			log = "[GetDateText]: [Root.GetName]: Focus completed: BLA_11106"
 			custom_effect_tooltip = {
@@ -1019,7 +1019,7 @@ focus_tree = {
 		prerequisite = { focus = BLA_11104 focus = BLA_11105 }
 
 		available_if_capitulated = yes
-		search_filters = { FOCUS_FILTER_AIR_XP }
+		search_filters = { FOCUS_FILTER_AIR_FORCE }
 		completion_reward = {
 			log = "[GetDateText]: [Root.GetName]: Focus completed: BLA_11107"
 			custom_effect_tooltip = {
@@ -1072,7 +1072,7 @@ focus_tree = {
 		prerequisite = { focus = BLA_11105 }
 
 		available_if_capitulated = yes
-		search_filters = { FOCUS_FILTER_AIR_XP }
+		search_filters = { FOCUS_FILTER_AIR_FORCE }
 		completion_reward = {
 			log = "[GetDateText]: [Root.GetName]: Focus completed: BLA_11108"
 			custom_effect_tooltip = {
@@ -1103,7 +1103,7 @@ focus_tree = {
 		prerequisite = { focus = BLA_11107 }
 
 		available_if_capitulated = yes
-		search_filters = { FOCUS_FILTER_AIR_XP }
+		search_filters = { FOCUS_FILTER_AIR_FORCE }
 		completion_reward = {
 			log = "[GetDateText]: [Root.GetName]: Focus completed: BLA_11109"
 			custom_effect_tooltip = {
@@ -1131,13 +1131,21 @@ focus_tree = {
 				tooltip = tactical_bomber_build_cost_ic_tt
 			}
 			custom_effect_tooltip = generic_line_break_tt
-			custom_effect_tooltip = BLA_11109_tt
-			#unlock_decision_tooltip = BLA_military_committee_better_frame_strategic_bomber
-			#unlock_decision_tooltip = BLA_military_committee_more_bomb_strategic_bomber
-			#unlock_decision_tooltip = BLA_military_committee_faster_strategic_bomber
-			#unlock_decision_tooltip = BLA_military_committee_better_frame_tactical_bomber
-			#unlock_decision_tooltip = BLA_military_committee_more_bomb_tactical_bomber
-			#unlock_decision_tooltip = BLA_military_committee_faster_tactical_bomber
+			if = {
+				limit = { has_completed_focus = BLA_11102 }
+				unlock_decision_tooltip = BLA_military_committee_better_frame_strategic_bomber
+				unlock_decision_tooltip = BLA_military_committee_more_bomb_strategic_bomber
+				unlock_decision_tooltip = BLA_military_committee_faster_strategic_bomber
+			}
+			else_if = {
+				limit = { has_completed_focus = BLA_11103 }
+				unlock_decision_tooltip = BLA_military_committee_better_frame_tactical_bomber
+				unlock_decision_tooltip = BLA_military_committee_more_bomb_tactical_bomber
+				unlock_decision_tooltip = BLA_military_committee_faster_tactical_bomber
+			}
+			else = {
+				custom_effect_tooltip = BLA_11109_tt
+			}
 			hidden_effect = {
 				add_ideas = BLA_11109_hidden_idea
 			}
@@ -1158,7 +1166,7 @@ focus_tree = {
 		available = { NOT = { has_completed_focus = BLA_11101 } }
 
 		available_if_capitulated = yes
-		search_filters = { FOCUS_FILTER_AIR_XP }
+		search_filters = { FOCUS_FILTER_AIR_XP FOCUS_FILTER_AIR_FORCE }
 		completion_reward = {
 			log = "[GetDateText]: [Root.GetName]: Focus completed: BLA_11201"
 			air_experience = 25
@@ -1201,7 +1209,7 @@ focus_tree = {
 		mutually_exclusive = { focus = BLA_11203 }
 
 		available_if_capitulated = yes
-		search_filters = { FOCUS_FILTER_AIR_XP }
+		search_filters = { FOCUS_FILTER_AIR_FORCE }
 		completion_reward = {
 			log = "[GetDateText]: [Root.GetName]: Focus completed: BLA_11202"
 			add_doctrine_cost_reduction = {
@@ -1227,7 +1235,7 @@ focus_tree = {
 		available = { BLA_arisu_in_millenium = yes }
 
 		available_if_capitulated = yes
-		search_filters = { FOCUS_FILTER_AIR_XP }
+		search_filters = { FOCUS_FILTER_AIR_FORCE }
 		completion_reward = {
 			log = "[GetDateText]: [Root.GetName]: Focus completed: BLA_11203"
 			add_doctrine_cost_reduction = {
@@ -1252,7 +1260,7 @@ focus_tree = {
 		available = { has_improved_medium_airframe = yes }
 
 		available_if_capitulated = yes
-		search_filters = { FOCUS_FILTER_AIR_XP }
+		search_filters = { FOCUS_FILTER_AIR_XP FOCUS_FILTER_AIR_FORCE }
 		completion_reward = {
 			log = "[GetDateText]: [Root.GetName]: Focus completed: BLA_11204"
 			air_experience = 25
@@ -1280,7 +1288,7 @@ focus_tree = {
 		available = { has_improved_small_airframe = yes }
 
 		available_if_capitulated = yes
-		search_filters = { FOCUS_FILTER_AIR_XP }
+		search_filters = { FOCUS_FILTER_AIR_XP FOCUS_FILTER_AIR_FORCE }
 		completion_reward = {
 			log = "[GetDateText]: [Root.GetName]: Focus completed: BLA_11205"
 			air_experience = 25
@@ -1307,7 +1315,7 @@ focus_tree = {
 		prerequisite = { focus = BLA_11204 }
 
 		available_if_capitulated = yes
-		search_filters = { FOCUS_FILTER_AIR_XP }
+		search_filters = { FOCUS_FILTER_AIR_FORCE }
 		completion_reward = {
 			log = "[GetDateText]: [Root.GetName]: Focus completed: BLA_11206"
 			custom_effect_tooltip = {
@@ -1346,7 +1354,7 @@ focus_tree = {
 		prerequisite = { focus = BLA_11204 focus = BLA_11205 }
 
 		available_if_capitulated = yes
-		search_filters = { FOCUS_FILTER_AIR_XP }
+		search_filters = { FOCUS_FILTER_AIR_FORCE }
 		completion_reward = {
 			log = "[GetDateText]: [Root.GetName]: Focus completed: BLA_11206"
 			add_to_variable = {
@@ -1395,7 +1403,7 @@ focus_tree = {
 		prerequisite = { focus = BLA_11205 }
 
 		available_if_capitulated = yes
-		search_filters = { FOCUS_FILTER_AIR_XP }
+		search_filters = { FOCUS_FILTER_AIR_FORCE }
 		completion_reward = {
 			log = "[GetDateText]: [Root.GetName]: Focus completed: BLA_11208"
 			custom_effect_tooltip = {
@@ -1434,7 +1442,7 @@ focus_tree = {
 		prerequisite = { focus = BLA_11207 }
 
 		available_if_capitulated = yes
-		search_filters = { FOCUS_FILTER_AIR_XP }
+		search_filters = { FOCUS_FILTER_AIR_FORCE }
 		completion_reward = {
 			log = "[GetDateText]: [Root.GetName]: Focus completed: BLA_11209"
 			custom_effect_tooltip = {
@@ -1462,13 +1470,21 @@ focus_tree = {
 				tooltip = heavy_fighter_build_cost_ic_tt
 			}
 			custom_effect_tooltip = generic_line_break_tt
-			custom_effect_tooltip = BLA_11209_tt
-			#unlock_decision_tooltip = BLA_military_committee_better_frame_fighter
-			#unlock_decision_tooltip = BLA_military_committee_better_guns_fighter
-			#unlock_decision_tooltip = BLA_military_committee_faster_fighter
-			#unlock_decision_tooltip = BLA_military_committee_better_frame_heavy_fighter
-			#unlock_decision_tooltip = BLA_military_committee_better_guns_heavy_fighter
-			#unlock_decision_tooltip = BLA_military_committee_faster_heavy_fighter
+			if = {
+				limit = { has_completed_focus = BLA_11202 }
+				unlock_decision_tooltip = BLA_military_committee_better_frame_heavy_fighter
+				unlock_decision_tooltip = BLA_military_committee_better_guns_heavy_fighter
+				unlock_decision_tooltip = BLA_military_committee_faster_heavy_fighter
+			}
+			else_if = {
+				limit = { has_completed_focus = BLA_11203 }
+				unlock_decision_tooltip = BLA_military_committee_better_frame_fighter
+				unlock_decision_tooltip = BLA_military_committee_better_guns_fighter
+				unlock_decision_tooltip = BLA_military_committee_faster_fighter
+			}
+			else = {
+				custom_effect_tooltip = BLA_11209_tt
+			}
 			hidden_effect = {
 				add_ideas = BLA_11209_hidden_idea
 			}
@@ -1489,9 +1505,24 @@ focus_tree = {
 		mutually_exclusive = { focus = BLA_11013 }
 
 		available_if_capitulated = yes
-		search_filters = { FOCUS_FILTER_AIR_XP }
+		search_filters = { FOCUS_FILTER_AIR_FORCE }
 		completion_reward = {
 			log = "[GetDateText]: [Root.GetName]: Focus completed: BLA_11012"
+			custom_effect_tooltip = {
+				localization_key = dynmod_modifiy_tt
+				DYNMOD = BLA_air_force
+			}
+			add_to_variable = {
+				BLA_air_force_tactical_bomber_air_attack = 0.1
+				tooltip = tactical_bomber_air_attack_tt
+			}
+			add_to_variable = {
+				BLA_air_force_heavy_fighter_air_attack = 0.1
+				tooltip = heavy_fighter_air_attack_tt
+			}
+			hidden_effect = {
+				add_ideas = BLA_11012_hidden_idea
+			}
 		}
 	}
 
@@ -1509,9 +1540,24 @@ focus_tree = {
 		mutually_exclusive = { focus = BLA_11012 }
 
 		available_if_capitulated = yes
-		search_filters = { FOCUS_FILTER_AIR_XP }
+		search_filters = { FOCUS_FILTER_AIR_FORCE }
 		completion_reward = {
-			log = "[GetDateText]: [Root.GetName]: Focus completed: BLA_11013 "
+			log = "[GetDateText]: [Root.GetName]: Focus completed: BLA_11013"
+			custom_effect_tooltip = {
+				localization_key = dynmod_modifiy_tt
+				DYNMOD = BLA_air_force
+			}
+			add_to_variable = {
+				BLA_air_force_cas_air_ground_attack = 0.1
+				tooltip = cas_air_ground_attack_tt
+			}
+			add_to_variable = {
+				BLA_air_force_tactical_bomber_air_ground_attack = 0.1
+				tooltip = tactical_bomber_air_ground_attack_tt
+			}
+			hidden_effect = {
+				add_ideas = BLA_11013_hidden_idea
+			}
 		}
 	}
 
@@ -1520,15 +1566,16 @@ focus_tree = {
 		icon = GFX_focus_ioi_generic_pilot_training
 		cost = 5
 
-		relative_position_id = BLA_11012
-		x = -1
+		relative_position_id = BLA_11002
+		x = 1
 		y = 1
 
 		ai_will_do = { factor = 50 }
-		prerequisite = { focus = BLA_11012 focus = BLA_11013 }
+		prerequisite = { focus = BLA_11002 }
+		prerequisite = { focus = BLA_11003 }
 
 		available_if_capitulated = yes
-		search_filters = { FOCUS_FILTER_AIR_XP }
+		search_filters = { FOCUS_FILTER_AIR_FORCE }
 		completion_reward = {
 			log = "[GetDateText]: [Root.GetName]: Focus completed: BLA_11014"
 			add_doctrine_cost_reduction = {
@@ -1561,7 +1608,7 @@ focus_tree = {
 		prerequisite = { focus = BLA_11012 focus = BLA_11013 }
 
 		available_if_capitulated = yes
-		search_filters = { FOCUS_FILTER_AIR_XP }
+		search_filters = { FOCUS_FILTER_AIR_FORCE }
 		completion_reward = {
 			log = "[GetDateText]: [Root.GetName]: Focus completed: BLA_11015"
 			if = {
@@ -1597,30 +1644,30 @@ focus_tree = {
 		icon = GFX_focus_ioi_generic_parachute_tank
 		cost = 5
 
-		relative_position_id = BLA_11012
-		x = 3
+		relative_position_id = BLA_11024
+		x = -1
 		y = 1
 
-		ai_will_do = { factor = 50 }
-		prerequisite = { focus = BLA_11012 focus = BLA_11013 }
+		ai_will_do = { factor = 0 } # 공수 AI 이슈 해결 전에는 임시로 봉인
+		prerequisite = { focus = BLA_11024 }
 
 		available = {
 			BLA_gehenna_participate = yes
-			has_improved_light_tank = yes
+			has_improved_light_tank_frame = yes
 			OR = { # 이게 있어야 공수 경전차 사용 가능
 				has_doctrine = paratroopers_1
 				has_doctrine = paratroopers_2
 			}
 		}
 		available_if_capitulated = yes
-		search_filters = { FOCUS_FILTER_AIR_XP }
+		search_filters = { FOCUS_FILTER_AIR_FORCE }
 		completion_reward = {
 			log = "[GetDateText]: [Root.GetName]: Focus completed: BLA_11016"
 			add_tech_bonus = {
 				name = BLA_11016
 				bonus = 1.0
 				uses = 1
-				category = cat_paratroopers_doctrine
+				category = para_tech
 			}
 			#unlock_subunit = improved_airborne_light_armor
 			division_template = {
@@ -1637,7 +1684,9 @@ focus_tree = {
 			}
 			429 = {
 				create_unit = {
-					division = "division_template = \"Toramaru Paratrooper Division\" start_experience_factor = 0.2 start_equipment_factor = 1.0" owner = ROOT count = 2
+					division = "division_template = \"Toramaru Paratrooper Division\" start_experience_factor = 0.2 start_equipment_factor = 1.0"
+					owner = ROOT
+					count = 2
 				}
 			}
 		}
@@ -1657,7 +1706,7 @@ focus_tree = {
 		available = { has_improved_medium_airframe = yes }
 
 		available_if_capitulated = yes
-		search_filters = { FOCUS_FILTER_AIR_XP }
+		search_filters = { FOCUS_FILTER_AIR_XP FOCUS_FILTER_AIR_FORCE }
 		completion_reward = {
 			log = "[GetDateText]: [Root.GetName]: Focus completed: BLA_11017"
 			air_experience = 25
@@ -1679,7 +1728,7 @@ focus_tree = {
 		available = { has_improved_medium_airframe = yes }
 
 		available_if_capitulated = yes
-		search_filters = { FOCUS_FILTER_AIR_XP }
+		search_filters = { FOCUS_FILTER_AIR_XP FOCUS_FILTER_AIR_FORCE }
 		completion_reward = {
 			log = "[GetDateText]: [Root.GetName]: Focus completed: BLA_11018"
 			air_experience = 25
@@ -1701,7 +1750,7 @@ focus_tree = {
 		mutually_exclusive = { focus = BLA_11020 }
 
 		available_if_capitulated = yes
-		search_filters = { FOCUS_FILTER_AIR_XP }
+		search_filters = { FOCUS_FILTER_AIR_FORCE }
 		completion_reward = {
 			log = "[GetDateText]: [Root.GetName]: Focus completed: BLA_11019"
 		}
@@ -1721,7 +1770,7 @@ focus_tree = {
 		mutually_exclusive = { focus = BLA_11019 }
 
 		available_if_capitulated = yes
-		search_filters = { FOCUS_FILTER_AIR_XP }
+		search_filters = { FOCUS_FILTER_AIR_FORCE }
 		completion_reward = {
 			log = "[GetDateText]: [Root.GetName]: Focus completed: BLA_11019"
 		}
@@ -1740,7 +1789,7 @@ focus_tree = {
 		prerequisite = { focus = BLA_11019 focus = BLA_11020 }
 
 		available_if_capitulated = yes
-		search_filters = { FOCUS_FILTER_AIR_XP }
+		search_filters = { FOCUS_FILTER_AIR_FORCE }
 		completion_reward = {
 			log = "[GetDateText]: [Root.GetName]: Focus completed: BLA_11021"
 			add_timed_idea = {
