@@ -1,4 +1,4 @@
-version="1.0.0"
+version="0.0.1"
 replace_path="common/abilities"
 replace_path="common/ai_equipment"
 replace_path="common/ai_focuses"
@@ -134,5 +134,6 @@ tags={
 	"National Focuses"
 	"Utilities"
 }
-name="Idol of Iron TEST BUILD"
+name="Idol of Iron"
 supported_version="1.20.*"
+remote_file_id="3856288720"
