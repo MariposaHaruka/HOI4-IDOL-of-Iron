@@ -432,6 +432,8 @@ focus_tree = {
 			hidden_effect = {
 				clr_country_flag = no_air_academy
 			}
+			custom_effect_tooltip = available_theorist
+			show_ideas_tooltip = BLA_hanaoka_yuzu
 			add_dynamic_modifier = { modifier = BLA_air_force }
 		}
 	}
@@ -505,6 +507,10 @@ focus_tree = {
 				BLA_air_force_experience_gain_air_factor = 0.1
 				tooltip = experience_gain_air_factor_tt
 			}
+			add_to_variable = {
+				BLA_air_force_air_training_xp_gain_factor = 0.1
+				tooltip = air_ace_generation_chance_factor_tt
+			}
 		}
 	}
 
@@ -560,12 +566,12 @@ focus_tree = {
 				DYNMOD = BLA_air_force
 			}
 			add_to_variable = {
-				BLA_air_force_air_intercept_efficiency = 0.1
-				tooltip = air_intercept_efficiency_tt
+				BLA_air_force_air_cas_efficiency = 0.1
+				tooltip = air_cas_efficiency_tt
 			}
 			add_to_variable = {
-				BLA_air_force_air_ace_generation_chance_factor = 0.05
-				tooltip = air_ace_generation_chance_factor_tt
+				BLA_air_force_ground_attack_factor = 0.05
+				tooltip = ground_attack_factor_tt
 			}
 		}
 	}
@@ -700,6 +706,21 @@ focus_tree = {
 		completion_reward = {
 			log = "[GetDateText]: [Root.GetName]: Focus completed: BLA_11008"
 			air_experience = 20
+			if = {
+				limit = { BLA_millenium_participate = yes }
+				if = {
+					limit = { has_AAT = yes }
+					unlock_military_industrial_organization_tooltip = mio:BLA_millenium_engineer_aircraft_development
+					else = {
+						custom_effect_tooltip = available_designer
+						show_ideas_tooltip = BLA_millenium_engineer_aircraft_development
+					}
+				}
+			}
+			else = {
+				custom_effect_tooltip = BLA_11008_not_ready_tt
+			}
+			custom_effect_tooltip = generic_line_break_tt
 			custom_effect_tooltip = {
 				localization_key = dynmod_modifiy_tt
 				DYNMOD = BLA_industry_modifier
@@ -708,51 +729,58 @@ focus_tree = {
 				BLA_industry_airforce_intel_to_others = -10
 				tooltip = airforce_intel_to_others_tt
 			}
+			custom_effect_tooltip = generic_line_break_tt
 			custom_effect_tooltip = {
 				localization_key = dynmod_modifiy_tt
 				DYNMOD = BLA_air_force
 			}
 			add_to_variable = {
-				BLA_air_force_air_transport_build_cost_ic = 0.05
-				tooltip = air_transport_build_cost_ic_tt
+				BLA_air_force_small_plane_airframe_design_cost_factor = 0.25
+				tooltip = small_plane_airframe_design_cost_factor_tt
 			}
 			add_to_variable = {
-				BLA_air_force_cas_build_cost_ic = 0.05
-				tooltip = cas_build_cost_ic_tt
+				BLA_air_force_small_plane_cas_airframe_design_cost_factor = 0.25
+				tooltip = small_plane_cas_airframe_design_cost_factor_tt
 			}
 			add_to_variable = {
-				BLA_air_force_fighter_build_cost_ic = 0.05
-				tooltip = fighter_build_cost_ic_tt
+				BLA_air_force_small_plane_naval_bomber_airframe_design_cost_factor = 0.25
+				tooltip = small_plane_naval_bomber_airframe_design_cost_factor_tt
 			}
 			add_to_variable = {
-				BLA_air_force_interceptor_build_cost_ic = 0.05
-				tooltip = interceptor_build_cost_ic_tt
+				BLA_air_force_small_plane_suicide_airframe_design_cost_factor = 0.25
+				tooltip = small_plane_suicide_airframe_design_cost_factor_tt
 			}
 			add_to_variable = {
-				BLA_air_force_heavy_fighter_build_cost_ic = 0.05
-				tooltip = heavy_fighter_build_cost_ic_tt
+				BLA_air_force_medium_plane_airframe_design_cost_factor = 0.25
+				tooltip = medium_plane_airframe_design_cost_factor_tt
 			}
 			add_to_variable = {
-				BLA_air_force_tactical_bomber_build_cost_ic = 0.05
-				tooltip = tactical_bomber_build_cost_ic_tt
+				BLA_air_force_medium_plane_fighter_airframe_design_cost_factor = 0.25
+				tooltip = medium_plane_fighter_airframe_design_cost_factor_tt
 			}
 			add_to_variable = {
-				BLA_air_force_missile_build_cost_ic = 0.05
-				tooltip = missile_build_cost_ic_tt
+				BLA_air_force_medium_plane_scout_plane_airframe_design_cost_factor = 0.25
+				tooltip = medium_plane_scout_plane_airframe_design_cost_factor_tt
 			}
 			add_to_variable = {
-				BLA_air_force_naval_bomber_build_cost_ic = 0.05
-				tooltip = naval_bomber_build_cost_ic_tt
+				BLA_air_force_large_plane_airframe_design_cost_factor = 0.25
+				tooltip = large_plane_airframe_design_cost_factor_tt
 			}
-			add_to_variable = {
-				BLA_air_force_strategic_bomber_build_cost_ic = 0.05
-				tooltip = strategic_bomber_build_cost_ic_tt
-			}
-			add_to_variable = {
-				BLA_air_force_suicide_build_cost_ic = 0.05
-				tooltip = suicide_build_cost_ic_tt
+			if = {
+				limit = { has_BBA = yes }
+				add_to_variable = {
+					BLA_air_force_large_plane_maritime_patrol_plane_airframe_design_cost_factor = 0.25
+					tooltip = large_plane_maritime_patrol_plane_airframe_design_cost_factor_tt
+				}
 			}
 			custom_effect_tooltip = BLA_11008_tt
+			hidden_effect = {
+				country_event = {
+					id = BLA_engineer_air.1
+					days = 30
+					random_days = 3
+				}
+			}
 		}
 	}
 
@@ -773,6 +801,27 @@ focus_tree = {
 		search_filters = { FOCUS_FILTER_AIR_FORCE }
 		completion_reward = {
 			log = "[GetDateText]: [Root.GetName]: Focus completed: BLA_11009"
+			add_tech_bonus = {
+				name = BLA_11009
+				bonus = 1.0
+				uses = 2
+				category = cat_strategic_bomber
+				category = tactical_bomber
+			}
+			custom_effect_tooltip = generic_line_break_tt
+			custom_effect_tooltip = {
+				localization_key = dynmod_modifiy_tt
+				DYNMOD = BLA_air_force
+			}
+			add_to_variable = {
+				BLA_air_force_strategic_bomber_build_cost_ic = -0.15
+				tooltip = strategic_bomber_build_cost_ic_tt
+			}
+			add_to_variable = {
+				BLA_air_force_tactical_bomber_build_cost_ic = -0.15
+				tooltip = strategic_bomber_build_cost_ic_tt
+			}
+			hidden_effect = { add_ideas = BLA_11009_hidden_idea }
 		}
 	}
 
@@ -793,6 +842,32 @@ focus_tree = {
 		search_filters = { FOCUS_FILTER_AIR_FORCE }
 		completion_reward = {
 			log = "[GetDateText]: [Root.GetName]: Focus completed: BLA_11010"
+			add_tech_bonus = {
+				name = BLA_11010
+				bonus = 1.0
+				uses = 2
+				category = cas_bomber
+				category = tactical_bomber
+				category = cat_heavy_fighter
+			}
+			custom_effect_tooltip = generic_line_break_tt
+			custom_effect_tooltip = {
+				localization_key = dynmod_modifiy_tt
+				DYNMOD = BLA_air_force
+			}
+			add_to_variable = {
+				BLA_air_force_cas_build_cost_ic = -0.05
+				tooltip = cas_build_cost_ic_tt
+			}
+			add_to_variable = {
+				BLA_air_force_tactical_bomber_build_cost_ic = -0.1
+				tooltip = strategic_bomber_build_cost_ic_tt
+			}
+			add_to_variable = {
+				BLA_air_force_heavy_fighter_build_cost_ic = -0.05
+				tooltip = heavy_fighter_build_cost_ic_tt
+			}
+			hidden_effect = { add_ideas = BLA_11010_hidden_idea }
 		}
 	}
 
@@ -813,6 +888,27 @@ focus_tree = {
 		search_filters = { FOCUS_FILTER_AIR_FORCE }
 		completion_reward = {
 			log = "[GetDateText]: [Root.GetName]: Focus completed: BLA_11011"
+			add_tech_bonus = {
+				name = BLA_11010
+				bonus = 1.0
+				uses = 2
+				category = light_fighter
+				category = cat_heavy_fighter
+			}
+			custom_effect_tooltip = generic_line_break_tt
+			custom_effect_tooltip = {
+				localization_key = dynmod_modifiy_tt
+				DYNMOD = BLA_air_force
+			}
+			add_to_variable = {
+				BLA_air_force_fighter_build_cost_ic = -0.15
+				tooltip = fighter_build_cost_ic_tt
+			}
+			add_to_variable = {
+				BLA_air_force_heavy_fighter_build_cost_ic = -0.15
+				tooltip = heavy_fighter_build_cost_ic_tt
+			}
+			hidden_effect = { add_ideas = BLA_11011_hidden_idea }
 		}
 	}
 
@@ -882,6 +978,12 @@ focus_tree = {
 				cost_reduction = 0.5
 				category = air_doctrine
 			}
+			add_daily_mastery = {
+				amount = 0.2
+				days = 365
+				name = BLA_11102
+				track = heavy_aircraft
+			}
 		}
 	}
 
@@ -906,6 +1008,12 @@ focus_tree = {
 				name = BLA_11103
 				cost_reduction = 0.5
 				category = air_doctrine
+			}
+			add_daily_mastery = {
+				amount = 0.2
+				days = 365
+				name = BLA_11103
+				track = medium_aircraft
 			}
 		}
 	}
@@ -935,7 +1043,6 @@ focus_tree = {
 				category = cat_strategic_bomber
 			}
 			BLA_design_track_crasher = yes
-
 		}
 	}
 
@@ -1023,6 +1130,14 @@ focus_tree = {
 		completion_reward = {
 			log = "[GetDateText]: [Root.GetName]: Focus completed: BLA_11107"
 			custom_effect_tooltip = {
+				localization_key = swap_trait
+				CHARACTER = BLA_hanaoka_yuzu
+				ADVISOR = theorist
+				BEFORETRAIT = air_warfare_theorist
+				AFTERTRAIT = air_strategic_destruction_theorist
+			}
+			custom_effect_tooltip = generic_line_break_tt
+			custom_effect_tooltip = {
 				localization_key = dynmod_modifiy_tt
 				DYNMOD = BLA_air_force
 			}
@@ -1048,13 +1163,41 @@ focus_tree = {
 			else_if = {
 				limit = { has_completed_focus = BLA_11103 }
 				add_to_variable = {
-					BLA_air_force_air_cas_efficiency = -0.15
+					BLA_air_force_air_cas_efficiency = 0.15
 					tooltip = air_cas_efficiency_tt
 				}
 			}
 			else = {
 				custom_effect_tooltip = generic_line_break_tt
 				custom_effect_tooltip = BLA_11107_tt
+			}
+			hidden_effect = {
+				if = {
+					limit = { has_idea = BLA_hanaoka_yuzu }
+					remove_trait = {
+						character = BLA_hanaoka_yuzu
+						slot = theorist
+						trait = air_warfare_theorist
+					}
+					add_trait = {
+						character = BLA_hanaoka_yuzu
+						slot = theorist
+						trait = air_strategic_destruction_theorist
+					}
+					add_ideas = BLA_hanaoka_yuzu
+				}
+				else = {
+					remove_trait = {
+						character = BLA_hanaoka_yuzu
+						slot = theorist
+						trait = air_warfare_theorist
+					}
+					add_trait = {
+						character = BLA_hanaoka_yuzu
+						slot = theorist
+						trait = air_strategic_destruction_theorist
+					}
+				}
 			}
 		}
 	}
@@ -1188,7 +1331,8 @@ focus_tree = {
 			add_to_variable = {
 				BLA_air_force_experience_gain_fighter_training_factor = 0.1
 				tooltip = experience_gain_fighter_training_factor_tt
-			}o_variable = {
+			}
+			add_to_variable = {
 				BLA_air_force_experience_gain_heavy_fighter_training_factor = 0.1
 				tooltip = experience_gain_heavy_fighter_training_factor_tt
 			}
@@ -1217,6 +1361,12 @@ focus_tree = {
 				cost_reduction = 0.5
 				category = air_doctrine
 			}
+			add_daily_mastery = {
+				amount = 0.2
+				days = 365
+				name = BLA_11202
+				track = medium_aircraft
+			}
 		}
 	}
 
@@ -1242,6 +1392,12 @@ focus_tree = {
 				name = BLA_11203
 				cost_reduction = 0.5
 				category = air_doctrine
+			}
+			add_daily_mastery = {
+				amount = 0.2
+				days = 365
+				name = BLA_11203
+				track = fighter_aircraft
 			}
 		}
 	}
@@ -1357,6 +1513,18 @@ focus_tree = {
 		search_filters = { FOCUS_FILTER_AIR_FORCE }
 		completion_reward = {
 			log = "[GetDateText]: [Root.GetName]: Focus completed: BLA_11206"
+			custom_effect_tooltip = {
+				localization_key = swap_trait
+				CHARACTER = BLA_hanaoka_yuzu
+				ADVISOR = theorist
+				BEFORETRAIT = air_warfare_theorist
+				AFTERTRAIT = air_operational_integrity_theorist
+			}
+			custom_effect_tooltip = generic_line_break_tt
+			custom_effect_tooltip = {
+				localization_key = dynmod_modifiy_tt
+				DYNMOD = BLA_air_force
+			}
 			add_to_variable = {
 				BLA_air_force_air_mastery_gain_factor = 0.1
 				tooltip = air_mastery_gain_factor_tt
@@ -1379,7 +1547,7 @@ focus_tree = {
 			else_if = {
 				limit = { has_completed_focus = BLA_11203 }
 				add_to_variable = {
-					BLA_air_force_air_superiority_efficiency= 0.15
+					BLA_air_force_air_superiority_efficiency = 0.15
 					tooltip = air_superiority_efficiency_tt
 				}
 			}
@@ -1387,6 +1555,35 @@ focus_tree = {
 				custom_effect_tooltip = generic_line_break_tt
 				custom_effect_tooltip = BLA_11207_tt
 			}
+			hidden_effect = {
+				if = {
+					limit = { has_idea = BLA_hanaoka_yuzu }
+					remove_trait = {
+						character = BLA_hanaoka_yuzu
+						slot = theorist
+						trait = air_warfare_theorist
+					}
+					add_trait = {
+						character = BLA_hanaoka_yuzu
+						slot = theorist
+						trait = air_operational_integrity_theorist
+					}
+					add_ideas = BLA_hanaoka_yuzu
+				}
+				else = {
+					remove_trait = {
+						character = BLA_hanaoka_yuzu
+						slot = theorist
+						trait = air_warfare_theorist
+					}
+					add_trait = {
+						character = BLA_hanaoka_yuzu
+						slot = theorist
+						trait = air_operational_integrity_theorist
+					}
+				}
+			}
+
 		}
 	}
 
@@ -1580,10 +1777,17 @@ focus_tree = {
 			log = "[GetDateText]: [Root.GetName]: Focus completed: BLA_11014"
 			add_doctrine_cost_reduction = {
 				cost_reduction = 0.5
-				name = BLA_11002
-				uses = 2
+				name = BLA_11014
+				uses = 1
 				category = air_doctrine
 			}
+			add_mastery_bonus = {
+				name = BLA_11014
+				bonus = 0.1
+				days = 365
+				folder = air
+			}
+			custom_effect_tooltip = generic_line_break_tt
 			custom_effect_tooltip = {
 				localization_key = dynmod_modifiy_tt
 				DYNMOD = BLA_air_force
@@ -1591,6 +1795,14 @@ focus_tree = {
 			add_to_variable = {
 				BLA_air_force_air_ace_generation_chance_factor = 0.1
 				tooltip = air_ace_generation_chance_factor_tt
+			}
+			add_to_variable = {
+				BLA_air_force_air_training_xp_gain_factor = 0.1
+				tooltip = air_training_xp_gain_factor_tt
+			}
+			add_to_variable = {
+				BLA_air_force_air_mastery_gain_factor = 0.1
+				tooltip = air_mastery_gain_factor_tt
 			}
 		}
 	}
@@ -1612,25 +1824,53 @@ focus_tree = {
 		completion_reward = {
 			log = "[GetDateText]: [Root.GetName]: Focus completed: BLA_11015"
 			if = {
-				limit = { has_completed_focus = BLA_11012 }
+				limit = { has_completed_focus = BLA_11007 }
 				custom_effect_tooltip = {
 					localization_key = dynmod_modifiy_tt
 					DYNMOD = BLA_air_force
 				}
 				add_to_variable = {
-					BLA_air_force_fighter_build_cost_ic = -0.05
-					tooltip = fighter_build_cost_ic_tt
+					BLA_air_force_medium_plane_airframe_design_cost_factor = -0.1
+					tooltip = medium_plane_airframe_design_cost_factor_tt
+				}
+				if = {
+					limit = { has_completed_focus = BLA_11012 }
+					add_to_variable = {
+						BLA_air_force_medium_plane_fighter_airframe_design_cost_factor = -0.1
+						tooltip = medium_plane_fighter_airframe_design_cost_factor_tt
+					}
+				}
+				else_if = {
+					limit = { has_completed_focus = BLA_11013 }
+					add_to_variable = {
+						BLA_air_force_small_plane_airframe_design_cost_factor = -0.1
+						tooltip = small_plane_airframe_design_cost_factor_tt
+					}
 				}
 			}
 			else_if = {
-				limit = { has_completed_focus = BLA_11013 }
+				limit = { has_completed_focus = BLA_11008 }
 				custom_effect_tooltip = {
 					localization_key = dynmod_modifiy_tt
 					DYNMOD = BLA_air_force
 				}
 				add_to_variable = {
-					BLA_air_force_cas_build_cost_ic = -0.05
-					tooltip = cas_build_cost_ic_tt
+					BLA_air_force_medium_plane_airframe_design_cost_factor = -0.5
+					tooltip = medium_plane_airframe_design_cost_factor_tt
+				}
+				if = {
+					limit = { has_completed_focus = BLA_11012 }
+					add_to_variable = {
+						BLA_air_force_medium_plane_fighter_airframe_design_cost_factor = -0.5
+						tooltip = medium_plane_fighter_airframe_design_cost_factor_tt
+					}
+				}
+				else_if = {
+					limit = { has_completed_focus = BLA_11013 }
+					add_to_variable = {
+						BLA_air_force_small_plane_cas_airframe_design_cost_factor = -0.5
+						tooltip = small_plane_cas_airframe_design_cost_factor_tt
+					}
 				}
 			}
 			else = {
@@ -1652,7 +1892,10 @@ focus_tree = {
 		prerequisite = { focus = BLA_11024 }
 
 		available = {
-			BLA_gehenna_participate = yes
+		    OR = {
+				BLA_gehenna_participate = yes
+				BLA_gehenna_integrate = yes
+			}
 			has_improved_light_tank_frame = yes
 			OR = { # 이게 있어야 공수 경전차 사용 가능
 				has_doctrine = paratroopers_1
@@ -1753,6 +1996,29 @@ focus_tree = {
 		search_filters = { FOCUS_FILTER_AIR_FORCE }
 		completion_reward = {
 			log = "[GetDateText]: [Root.GetName]: Focus completed: BLA_11019"
+			add_tech_bonus = {
+				name = BLA_11019
+				bonus = 1.0
+				uses = 1
+				category = cat_strategic_bomber
+			}
+			custom_effect_tooltip = generic_line_break_tt
+			custom_effect_tooltip = {
+				localization_key = dynmod_modifiy_tt
+				DYNMOD = BLA_air_force
+			}
+			add_to_variable = {
+				BLA_air_force_air_attack_factor = 0.1
+				tooltip = air_attack_factor_tt
+			}
+			add_to_variable = {
+				BLA_air_force_air_superiority_efficiency = 0.1
+				tooltip = air_superiority_efficiency_tt
+			}
+			add_to_variable = {
+				BLA_air_force_air_bombing_targetting = 0.1
+				tooltip = air_bombing_targetting_tt
+			}
 		}
 	}
 
@@ -1772,7 +2038,30 @@ focus_tree = {
 		available_if_capitulated = yes
 		search_filters = { FOCUS_FILTER_AIR_FORCE }
 		completion_reward = {
-			log = "[GetDateText]: [Root.GetName]: Focus completed: BLA_11019"
+			log = "[GetDateText]: [Root.GetName]: Focus completed: BLA_11020"
+			add_tech_bonus = {
+				name = BLA_11020
+				bonus = 1.0
+				uses = 1
+				category = cas_bomber
+			}
+			custom_effect_tooltip = generic_line_break_tt
+			custom_effect_tooltip = {
+				localization_key = dynmod_modifiy_tt
+				DYNMOD = BLA_air_force
+			}
+			add_to_variable = {
+				BLA_air_force_air_cas_efficiency = 0.1
+				tooltip = air_cas_efficiency_tt
+			}
+			add_to_variable = {
+				BLA_air_force_ground_attack_factor = 0.1
+				tooltip = air_superiority_efficiency_tt
+			}
+			add_to_variable = {
+				BLA_air_force_air_bombing_targetting = 0.1
+				tooltip = air_bombing_targetting_tt
+			}
 		}
 	}
 
@@ -1793,9 +2082,16 @@ focus_tree = {
 		completion_reward = {
 			log = "[GetDateText]: [Root.GetName]: Focus completed: BLA_11021"
 			add_timed_idea = {
-				idea = BLA_aircraft_production_committee
+				idea = BLA_11021_timed_idea
 				days = 365
 			}
+			unlock_decision_tooltip = BLA_military_committee_strategic_bomber_production
+			unlock_decision_tooltip = BLA_military_committee_heavy_fighter_production
+			unlock_decision_tooltip = BLA_military_committee_tactical_bomber_production
+			unlock_decision_tooltip = BLA_military_committee_fighter_production
+			unlock_decision_tooltip = BLA_military_committee_cas_production
+			unlock_decision_tooltip = BLA_military_committee_oil_use_problem
+			unlock_decision_tooltip = BLA_military_committee_material_use_problem
 		}
 	}
 
@@ -1857,7 +2153,48 @@ focus_tree = {
 		}
 	}
 
-	#군사 중점 - 해군
+	#군사 중점 - 해군/오디세이아 중점
+	focus = {
+		id = BLA_ODY_10001 #오디세이아 해양학원
+		icon = GFX_focus_BLA_ODY_10001
+		cost = 5
+
+		relative_position_id = BLA_10001
+		x = 13
+		y = 0
+
+		ai_will_do = { factor = 50 }
+		available = {
+			custom_trigger_tooltip = {
+				tooltip = {
+					localization_key = BLA_available_school_tt
+					PARTICIPATE = BLA_odyssey_participate_tt
+					INTEGRATION = BLA_odyssey_integrate_tt
+				}
+				OR = {
+					BLA_odyssey_participate = yes
+					BLA_odyssey_integrate = yes
+				}
+			}
+		}
+
+		available_if_capitulated = yes
+		search_filters = { FOCUS_FILTER_NAVY_XP }
+		completion_reward = {
+			log = "[GetDateText]: [Root.GetName]: Focus completed: BLA_ODY_10001"
+			navy_experience = 20
+			add_political_power = 50
+			custom_effect_tooltip = {
+				localization_key = dynmod_modifiy_tt
+				DYNMOD = BLA_bad_administrative
+			}
+			add_to_variable = {
+				BLA_bad_administrative_political_power_gain = 0.08
+				tooltip = political_power_gain_tt
+			}
+		}
+	}
+
 	focus = {
 		id = BLA_12001 #해군 문제 논의
 		icon = GFX_focus_ioi_generic_naval_command
@@ -1868,14 +2205,15 @@ focus_tree = {
 		y = 1
 
 		ai_will_do = { factor = 50 }
-		prerequisite = { focus = BLA_10001 }
+		prerequisite = { focus = BLA_10001 focus = BLA_ODY_10001 }
+		mutually_exclusive = { focus = BLA_ODY_10002 }
 
 
 		available_if_capitulated = yes
-		search_filters = { FOCUS_FILTER_NAVY }
+		search_filters = { FOCUS_FILTER_NAVY FOCUS_FILTER_NAVY_XP }
 		completion_reward = {
 			log = "[GetDateText]: [Root.GetName]: Focus completed: BLA_12001"
-			navy_experience = 50
+			navy_experience = 30
 			429 = {
 				add_extra_state_shared_building_slots = 3
 				add_building_construction = {
@@ -1884,10 +2222,761 @@ focus_tree = {
 					instant_build = yes
 				}
 			}
-			custom_effect_tooltip = generic_line_break_tt
-			add_dynamic_modifier = { modifier = BLA_navy }
 		}
 	}
+
+	focus = {
+		id = BLA_12002 #해병대 창설
+		icon = GFX_goal_generic_navy_doctrines_tactics
+		cost = 5
+
+		relative_position_id = BLA_12001
+		x = -1
+		y = 1
+
+		ai_will_do = { factor = 50 }
+		prerequisite = { focus = BLA_12001 }
+
+
+		available_if_capitulated = yes
+		search_filters = { FOCUS_FILTER_RESEARCH FOCUS_FILTER_NAVY }
+		completion_reward = {
+			log = "[GetDateText]: [Root.GetName]: Focus completed: BLA_12002"
+			if = {
+			    limit = { NOT = { has_tech = marines }}
+				set_technology = { marines = 1 }
+			}
+			else_if = {
+			    limit = { NOT = { has_tech = marines2 }}
+				set_technology = { marines2 = 1 }
+			}
+			else_if = {
+			    limit = { NOT = { has_tech = marines3 }}
+				set_technology = { marines3 = 1 }
+			}
+    		if = {
+    			limit = { has_AAT = yes }
+    			add_doctrine_cost_reduction = {
+    				name = BLA_12002
+    				cost_reduction = 0.5
+    				uses = 1
+    				category = special_forces_doctrine
+    			}
+    		}
+			custom_effect_tooltip = generic_line_break_tt
+			custom_effect_tooltip = {
+				localization_key = dynmod_modifiy_tt
+				DYNMOD = BLA_navy
+			}
+			add_to_variable = {
+				BLA_navy_extra_marine_supply_grace = 0.10
+				tooltip = extra_marine_supply_grace_tt
+			}
+		}
+	}
+
+	focus = {
+		id = BLA_12003 #다이빙부 지원
+		icon = GFX_focus_BLA_12003
+		cost = 5
+
+		relative_position_id = BLA_12001
+		x = 1
+		y = 1
+
+		ai_will_do = { factor = 50 }
+		prerequisite = { focus = focus = BLA_12001 focus = BLA_ODY_10002 }
+
+		available = {
+			custom_trigger_tooltip = {
+				tooltip = {
+					localization_key = BLA_available_school_tt
+					PARTICIPATE = BLA_odyssey_participate_tt
+					INTEGRATION = BLA_odyssey_integrate_tt
+				}
+				OR = {
+					BLA_odyssey_participate = yes
+					BLA_odyssey_integrate = yes
+					has_cosmetic_tag = BLA_ODY #여기 한정용
+				}
+			}
+			custom_trigger_tooltip = { #다이빙 부가 파견된 SRT 팀이라는 가설하에 존재하는 트리거
+				tooltip = {
+					localization_key = BLA_available_school_tt
+					PARTICIPATE = BLA_srt_participate_tt
+					INTEGRATION = BLA_srt_integrate_tt
+				}
+				OR = {
+					BLA_srt_participate = yes
+					BLA_srt_integrate = yes
+				}
+			}
+		}
+		available_if_capitulated = yes
+		search_filters = { FOCUS_FILTER_NAVY }
+		completion_reward = {
+			log = "[GetDateText]: [Root.GetName]: Focus completed: BLA_12003"
+			custom_effect_tooltip = {
+				localization_key = dynmod_modifiy_tt
+				DYNMOD = BLA_navy
+			}
+			add_to_variable = {
+				BLA_navy_marines_special_forces_contribution_factor = -0.2
+				tooltip = marines_special_forces_contribution_factor_tt
+			}
+			add_to_variable = {
+				BLA_navy_modifier_army_sub_unit_marine_max_org_factor = 0.05
+				tooltip = modifier_army_sub_unit_marine_max_org_factor_tt
+			}
+		}
+	}
+
+	focus = {
+		id = BLA_12004 #캘커타 상륙 훈련
+		icon = GFX_goal_generic_navy_doctrines_tactics
+		cost = 5
+
+		relative_position_id = BLA_12002
+		x = 0
+		y = 1
+
+		ai_will_do = { factor = 50 }
+		prerequisite = { focus = BLA_12002 }
+
+		available_if_capitulated = yes
+		search_filters = { FOCUS_FILTER_RESEARCH FOCUS_FILTER_NAVY FOCUS_FILTER_NAVY_XP FOCUS_FILTER_ARMY_XP }
+		completion_reward = {
+			log = "[GetDateText]: [Root.GetName]: Focus completed: BLA_12004"
+    		navy_experience = 15
+    		army_experience = 15
+			if = {
+				limit = { NOT = { has_tech = mtg_transport } }
+				set_technology = { mtg_transport = 1 }
+			}
+			else_if = {
+				limit = { NOT = { has_tech = mtg_landing_craft } }
+				set_technology = { mtg_landing_craft = 1 }
+			}
+			else_if = {
+				limit = { NOT = { has_tech = mtg_tank_landing_craft } }
+				set_technology = { mtg_tank_landing_craft = 1 }
+			}
+
+			custom_effect_tooltip = generic_line_break_tt
+			custom_effect_tooltip = {
+				localization_key = dynmod_modifiy_tt
+				DYNMOD = BLA_navy
+			}
+			add_to_variable = {
+				BLA_navy_extra_marine_supply_grace = 0.48
+				tooltip = extra_marine_supply_grace_tt
+			}
+		}
+	}
+
+	focus = {
+		id = BLA_12005 #UDT 창설
+		icon = GFX_goal_generic_special_forces
+		cost = 5
+		text_icon = BLA_ODY_style
+
+		relative_position_id = BLA_12003
+		x = 0
+		y = 1
+
+		ai_will_do = { factor = 50 }
+		prerequisite = { focus = BLA_12003 }
+
+		#available = { } #여기 주석처리한 이유는 UDT 창설은 중앙 주도하에 진행하는 중점이라 그럼
+		available_if_capitulated = yes
+		search_filters = { FOCUS_FILTER_RESEARCH FOCUS_FILTER_NAVY FOCUS_FILTER_NAVY_XP FOCUS_FILTER_ARMY_XP }
+		completion_reward = {
+			log = "[GetDateText]: [Root.GetName]: Focus completed: BLA_12005"
+			custom_effect_tooltip = available_military_high_command
+			show_ideas_tooltip = BLA_toumi_kokoro
+			custom_effect_tooltip = generic_line_break_tt
+			custom_effect_tooltip = {
+				localization_key = dynmod_modifiy_tt
+				DYNMOD = BLA_navy
+			}
+			add_to_variable = {
+				BLA_navy_marines_special_forces_contribution_factor = -0.2
+				tooltip = marines_special_forces_contribution_factor_tt
+			}
+			add_to_variable = {
+				BLA_navy_modifier_army_sub_unit_marine_max_org_factor = 0.05
+				tooltip = modifier_army_sub_unit_marine_max_org_factor_tt
+			}
+		}
+	}
+
+	focus = {
+		id = BLA_12006 #제1 해병사단
+		icon = GFX_focus_generic_naval_invasion
+		cost = 5
+
+		relative_position_id = BLA_12004
+		x = -1
+		y = 1
+
+		ai_will_do = { factor = 50 }
+		prerequisite = { focus = BLA_12004 }
+
+		available_if_capitulated = yes
+		search_filters = { FOCUS_FILTER_NAVY }
+		completion_reward = {
+			log = "[GetDateText]: [Root.GetName]: Focus completed: BLA_12006"
+			add_tech_bonus = {
+				name = BLA_12006
+				bonus = 1.0
+				uses = 1
+				category = marine_tech
+			}
+			division_template = {
+				name = "Odyssey Marine Division"
+				division_names_group = BLA_MAR_01
+				regiments = {
+					marine = { x = 0 y = 0 }
+					marine = { x = 0 y = 1 }
+					marine = { x = 0 y = 2 }
+					marine = { x = 1 y = 0 }
+					marine = { x = 1 y = 1 }
+					marine = { x = 1 y = 2 }
+				}
+			}
+			429 = {
+				create_unit = {
+					division = "division_template = \"Odyssey Marine Division\" start_experience_factor = 0.2 start_equipment_factor = 1.0"
+					owner = ROOT
+					count = 2
+				}
+			}
+		}
+	}
+
+	focus = {
+		id = BLA_12007 #상륙지원함대
+		icon = GFX_focus_ARG_study_the_battle_of_the_river_plate
+		cost = 5
+
+		relative_position_id = BLA_12004
+		x = 1
+		y = 1
+
+		ai_will_do = { factor = 50 }
+		prerequisite = { focus = BLA_12004 }
+
+		available_if_capitulated = yes
+		search_filters = { FOCUS_FILTER_NAVY }
+		completion_reward = {
+			log = "[GetDateText]: [Root.GetName]: Focus completed: BLA_12007"
+			custom_effect_tooltip = {
+				localization_key = dynmod_modifiy_tt
+				DYNMOD = BLA_navy
+			}
+			add_to_variable = {
+				BLA_navy_amphibious_invasion = 0.15
+				tooltip = amphibious_invasion_tt
+			}
+			add_to_variable = {
+				BLA_navy_naval_invasion_penalty = -0.15
+				tooltip = amphibious_invasion_tt
+			}
+			add_to_variable = {
+				BLA_navy_modifier_army_sub_unit_marine_attack_factor = 0.05
+				tooltip = modifier_army_sub_unit_marine_attack_factor_tt
+			}
+			add_to_variable = {
+				BLA_navy_modifier_army_sub_unit_marine_defence_factor = 0.05
+				tooltip = modifier_army_sub_unit_marine_defence_factor_tt
+			}
+		}
+	}
+
+	focus = {
+		id = BLA_12008 #해상 특수 작전
+		icon = GFX_focus_PRC_raid_weapon_depots
+		cost = 5
+		text_icon = BLA_ODY_style
+
+		relative_position_id = BLA_12005
+		x = 1
+		y = 1
+
+		ai_will_do = { factor = 50 }
+		prerequisite = { focus = BLA_12005 }
+
+		available_if_capitulated = yes
+		search_filters = { FOCUS_FILTER_NAVY }
+		completion_reward = {
+			log = "[GetDateText]: [Root.GetName]: Focus completed: BLA_12008"
+			custom_effect_tooltip = {
+			    localization_key = unlock_raid_tt
+				RAID = UDT_generic_naval_commando_raid
+			}
+			custom_effect_tooltip = {
+			    localization_key = unlock_raid_tt
+				RAID = UDT_human_torpedo_raid
+			}
+			custom_effect_tooltip = generic_line_break_tt
+			custom_effect_tooltip = {
+				localization_key = dynmod_modifiy_tt
+				DYNMOD = BLA_navy
+			}
+			add_to_variable = {
+				BLA_navy_convoy_raiding_efficiency_factor = 0.02
+				tooltip = convoy_raiding_efficiency_factor_tt
+			}
+			add_to_variable = {
+				BLA_navy_naval_critical_score_chance_factor = 0.02
+				tooltip = naval_critical_score_chance_factor_tt
+			}
+			add_to_variable = {
+				BLA_navy_sub_retreat_speed = 0.05
+				tooltip = sub_retreat_speed_tt
+			}
+		}
+	}
+
+	focus = {
+		id = BLA_12009 #함대 계획
+		icon = GFX_focus_BLA_12009
+		cost = 5
+
+		relative_position_id = BLA_12008
+		x = 1
+		y = 1
+
+		ai_will_do = { factor = 50 }
+		prerequisite = { focus = BLA_12001 focus = BLA_ODY_10002 }
+
+		available_if_capitulated = yes
+		search_filters = { FOCUS_FILTER_NAVY }
+		completion_reward = {
+			log = "[GetDateText]: [Root.GetName]: Focus completed: BLA_12009"
+			423 = {
+				add_extra_state_shared_building_slots = 3
+				add_building_construction = {
+					type = dockyard
+					level = 3
+					instant_build = yes
+				}
+			}
+			custom_effect_tooltip = generic_line_break_tt
+			add_timed_idea = {
+        		idea = BLA_12009_timed_idea
+        		days = 365
+            }
+		}
+	}
+
+	focus = {
+		id = BLA_12010 #수리창 확충
+		icon = GFX_focus_ioi_generic_naval_shipyard
+		cost = 5
+
+		relative_position_id = BLA_12009
+		x = -5
+		y = 1
+
+		ai_will_do = { factor = 50 }
+		prerequisite = { focus = BLA_12009 }
+
+		available_if_capitulated = yes
+		search_filters = { FOCUS_FILTER_NAVY }
+		completion_reward = {
+			log = "[GetDateText]: [Root.GetName]: Focus completed: BLA_12010"
+			430 = {
+				add_extra_state_shared_building_slots = 3
+				add_building_construction = {
+					type = dockyard
+					level = 3
+					instant_build = yes
+				}
+			}
+			custom_effect_tooltip = generic_line_break_tt
+			custom_effect_tooltip = {
+				localization_key = dynmod_modifiy_tt
+				DYNMOD = BLA_navy
+			}
+			add_to_variable = {
+				BLA_navy_amphibious_invasion = 0.15
+				tooltip = amphibious_invasion_tt
+			}
+		}
+	}
+
+	focus = {
+		id = BLA_12101 #츠카츠키 계획
+		icon = GFX_focus_BLA_12101
+		cost = 5
+
+		relative_position_id = BLA_12009
+		x = -3
+		y = 1
+
+		ai_will_do = { factor = 50 }
+		prerequisite = { focus = BLA_12001 }
+		mutually_exclusive = { focus = BLA_12201 focus = BLA_12301 }
+
+		available = {
+		    OR = {
+				BLA_millenium_participate = yes
+				BLA_millenium_integrate = yes
+			}
+		}
+		available_if_capitulated = yes
+		search_filters = { FOCUS_FILTER_NAVY_XP FOCUS_FILTER_NAVY }
+		completion_reward = {
+			log = "[GetDateText]: [Root.GetName]: Focus completed: BLA_12101"
+			add_doctrine_cost_reduction = {
+				name = BLA_12101
+				cost_reduction = 0.5
+				category = naval_doctrine
+			}
+			add_daily_mastery = {
+				amount = 0.1
+				days = 365
+				name =  BLA_12101
+				track = carriers
+				track = capital_ships
+        	}
+		}
+	}
+
+	focus = {
+		id = BLA_12102 #아비도스급 전함
+		icon = GFX_focus_generic_navy_battleship2
+		cost = 5
+
+		relative_position_id = BLA_12101
+		x = -1
+		y = 1
+
+		ai_will_do = { factor = 50 }
+		prerequisite = { focus = BLA_12101 }
+		available = { has_basic_ship_heavy = yes }
+		mutually_exclusive = { focus = BLA_12103 }
+
+
+		available_if_capitulated = yes
+		search_filters = { FOCUS_FILTER_NAVY }
+		completion_reward = {
+			log = "[GetDateText]: [Root.GetName]: Focus completed: BLA_12102"
+			navy_experience = 25
+			add_tech_bonus = {
+				name = BLA_12102
+				bonus = 1.0
+				uses = 1
+				category = bb_tech
+			}
+			BLA_design_abydos = yes
+		}
+	}
+
+	focus = {
+		id = BLA_12103 #키보토스급 항공모함
+		icon = GFX_goal_generic_navy_carrier
+		cost = 5
+
+		relative_position_id = BLA_12101
+		x = 1
+		y = 1
+
+		ai_will_do = { factor = 50 }
+		prerequisite = { focus = BLA_12101 }
+		available = { has_basic_ship_carrier = yes }
+		mutually_exclusive = { focus = BLA_12102 }
+
+
+		available_if_capitulated = yes
+		search_filters = { FOCUS_FILTER_NAVY }
+		completion_reward = {
+			log = "[GetDateText]: [Root.GetName]: Focus completed: BLA_12103"
+			navy_experience = 25
+			add_tech_bonus = {
+				name = BLA_12103
+				bonus = 1.0
+				uses = 1
+				category = cv_tech
+			}
+			BLA_design_kivotos = yes
+		}
+	}
+
+	focus = {
+		id = BLA_12104 #전투함대
+		icon = GFX_focus_generic_navy_battleship2
+		cost = 5
+
+		relative_position_id = BLA_12102
+		x = 0
+		y = 1
+
+		ai_will_do = { factor = 50 }
+		prerequisite = { focus = BLA_12102 }
+
+
+		available_if_capitulated = yes
+		search_filters = { FOCUS_FILTER_NAVY }
+		completion_reward = {
+			log = "[GetDateText]: [Root.GetName]: Focus completed: BLA_12104"
+			custom_effect_tooltip = {
+				localization_key = swap_trait
+				CHARACTER = BLA_tsukatsuki_rio
+				ADVISOR = theorist
+				BEFORETRAIT = naval_theorist
+				AFTERTRAIT = naval_fleet_being_theorist
+			}
+			hidden_effect = {
+				if = {
+					limit = { has_idea = BLA_tsukatsuki_rio }
+					remove_trait = {
+						character = BLA_tsukatsuki_rio
+						slot = theorist
+						trait = naval_theorist
+					}
+					add_trait = {
+						character = BLA_tsukatsuki_rio
+						slot = theorist
+						trait = naval_fleet_being_theorist
+					}
+					add_ideas = BLA_tsukatsuki_rio
+				}
+				else = {
+					remove_trait = {
+						character = BLA_tsukatsuki_rio
+						slot = theorist
+						trait = naval_theorist
+					}
+					add_trait = {
+						character = BLA_tsukatsuki_rio
+						slot = theorist
+						trait = naval_fleet_being_theorist
+					}
+				}
+			}
+			custom_effect_tooltip = generic_line_break_tt
+			custom_effect_tooltip = {
+				localization_key = dynmod_modifiy_tt
+				DYNMOD = BLA_navy
+			}
+			add_to_variable = {
+				BLA_navy_naval_critical_score_chance_factor = 0.15
+				tooltip = naval_critical_score_chance_factor_tt
+			}
+			add_to_variable = {
+				BLA_navy_naval_heavy_gun_hit_chance_factor = 0.15
+				tooltip = naval_heavy_gun_hit_chance_factor_tt
+			}
+			add_to_variable = {
+				BLA_navy_navy_capital_ship_defence_factor = 0.1
+				tooltip = navy_capital_ship_defence_factor_tt
+			}
+			add_to_variable = {
+				BLA_navy_navy_org_factor = 0.1
+				tooltip = navy_org_factor_tt
+			}
+		}
+	}
+
+	focus = {
+		id = BLA_12105 #항공함대
+		icon = GFX_goal_generic_navy_carrier
+		cost = 5
+
+		relative_position_id = BLA_12103
+		x = 0
+		y = 1
+
+		ai_will_do = { factor = 50 }
+		prerequisite = { focus = BLA_12103 }
+
+
+		available_if_capitulated = yes
+		search_filters = { FOCUS_FILTER_NAVY }
+		completion_reward = {
+			log = "[GetDateText]: [Root.GetName]: Focus completed: BLA_12105"
+			custom_effect_tooltip = {
+				localization_key = swap_trait
+				CHARACTER = BLA_tsukatsuki_rio
+				ADVISOR = theorist
+				BEFORETRAIT = naval_theorist
+				AFTERTRAIT = naval_base_strike_theorist
+			}
+			hidden_effect = {
+				if = {
+					limit = { has_idea = BLA_tsukatsuki_rio }
+					remove_trait = {
+						character = BLA_tsukatsuki_rio
+						slot = theorist
+						trait = naval_theorist
+					}
+					add_trait = {
+						character = BLA_tsukatsuki_rio
+						slot = theorist
+						trait = naval_base_strike_theorist
+					}
+					add_ideas = BLA_tsukatsuki_rio
+				}
+				else = {
+					remove_trait = {
+						character = BLA_tsukatsuki_rio
+						slot = theorist
+						trait = naval_theorist
+					}
+					add_trait = {
+						character = BLA_tsukatsuki_rio
+						slot = theorist
+						trait = naval_base_strike_theorist
+					}
+				}
+			}
+			custom_effect_tooltip = generic_line_break_tt
+			custom_effect_tooltip = {
+				localization_key = dynmod_modifiy_tt
+				DYNMOD = BLA_navy
+			}
+			add_to_variable = {
+				BLA_navy_naval_speed_factor = 0.15
+				tooltip = naval_speed_factor_tt
+			}
+			add_to_variable = {
+				BLA_navy_navy_max_range_factor = 0.15
+				tooltip = navy_max_range_factor_tt
+			}
+			add_to_variable = {
+				BLA_navy_carrier_traffic = 0.1
+				tooltip = carrier_traffic_tt
+			}
+			add_to_variable = {
+				BLA_navy_navy_org_factor = 0.1
+				tooltip = navy_org_factor_tt
+			}
+		}
+	}
+
+	focus = {
+		id = BLA_12106 #고속전함
+		icon = GFX_focus_generic_navy_battleship2
+		cost = 5
+
+		relative_position_id = BLA_12104
+		x = 0
+		y = 1
+
+		ai_will_do = { factor = 50 }
+		prerequisite = { focus = BLA_12104 }
+		available = { has_improved_ship_heavy = yes }
+
+
+		available_if_capitulated = yes
+		search_filters = { FOCUS_FILTER_NAVY }
+		completion_reward = {
+			log = "[GetDateText]: [Root.GetName]: Focus completed: BLA_12106"
+		}
+	}
+
+	focus = {
+		id = BLA_12107 #대형 항공모함
+		icon = GFX_goal_generic_navy_carrier
+		cost = 5
+
+		relative_position_id = BLA_12105
+		x = 0
+		y = 1
+
+		ai_will_do = { factor = 50 }
+		prerequisite = { focus = BLA_12105 }
+		available = { has_improved_ship_carrier = yes }
+
+
+		available_if_capitulated = yes
+		search_filters = { FOCUS_FILTER_NAVY }
+		completion_reward = {
+			log = "[GetDateText]: [Root.GetName]: Focus completed: BLA_12107"
+		}
+	}
+
+	focus = {
+		id = BLA_12201 #아지타니 계획
+		icon = GFX_focus_BLA_12201
+		cost = 5
+
+		relative_position_id = BLA_12009
+		x = 3
+		y = 1
+
+		ai_will_do = { factor = 50 }
+		prerequisite = { focus = BLA_12009 }
+		mutually_exclusive = { focus = BLA_12101 focus = BLA_12301 }
+
+		available = {
+		    OR = {
+				BLA_trinity_participate = yes
+				BLA_trinity_integrate = yes
+			}
+		}
+		available_if_capitulated = yes
+		search_filters = { FOCUS_FILTER_NAVY }
+		completion_reward = {
+			log = "[GetDateText]: [Root.GetName]: Focus completed: BLA_12201"
+			add_doctrine_cost_reduction = {
+				name = BLA_12201
+				cost_reduction = 0.5
+				category = naval_doctrine
+			}
+			add_daily_mastery = {
+				amount = 0.2
+				days = 365
+				name = BLA_12201
+				track = screens
+        	}
+		}
+	}
+
+	focus = {
+		id = BLA_12301 #후치가미 계획
+		icon = GFX_focus_BLA_12301
+		cost = 5
+
+		relative_position_id = BLA_12009
+		x = 7
+		y = 1
+
+		ai_will_do = { factor = 50 }
+		prerequisite = { focus = BLA_12009 }
+		mutually_exclusive = { focus = BLA_12101 focus = BLA_12201 }
+
+		available = {
+		    OR = {
+				BLA_odyssey_participate = yes
+				BLA_odyssey_integrate = yes
+			}
+		    OR = {
+				BLA_srt_participate = yes
+				BLA_srt_integrate = yes
+			}
+		}
+		available_if_capitulated = yes
+		search_filters = { FOCUS_FILTER_NAVY }
+		completion_reward = {
+			log = "[GetDateText]: [Root.GetName]: Focus completed: BLA_12201"
+			add_doctrine_cost_reduction = {
+				name = BLA_12301
+				cost_reduction = 0.5
+				category = naval_doctrine
+			}
+			add_daily_mastery = {
+				amount = 0.2
+				days = 365
+				name = BLA_12301
+				track = submarines
+        	}
+		}
+	}
+
+
 
 	focus = {
 		id = BLA_12002 #우트나피쉬팀 해군 훈련
@@ -1921,7 +3010,7 @@ focus_tree = {
 
 	focus = {
 		id = BLA_12003 #오디세이아 해상 학교
-		icon = GFX_focus_BLA_12003
+		icon = GFX_focus_BLA_ODY_10502
 		cost = 5
 
 		relative_position_id = BLA_12001
@@ -2141,142 +3230,6 @@ focus_tree = {
 			add_to_variable = {
 				BLA_navy_transport_capacity = -0.10
 				tooltip = transport_capacity_tt
-			}
-		}
-	}
-
-	focus = {
-		id = BLA_12101 #우트나피쉬팀 계획
-		icon = GFX_focus_BLA_12101
-		cost = 5
-
-		relative_position_id = BLA_12004
-		x = -3
-		y = 1
-
-		ai_will_do = { factor = 50 }
-		prerequisite = { focus = BLA_12001 }
-		mutually_exclusive = { focus = BLA_12201 }
-
-
-		available_if_capitulated = yes
-		search_filters = { FOCUS_FILTER_NAVY_XP FOCUS_FILTER_NAVY }
-		completion_reward = {
-			log = "[GetDateText]: [Root.GetName]: Focus completed: BLA_12101"
-			add_tech_bonus = {
-				name = BLA_12101
-				bonus = 1.0
-				uses = 1
-				category = bb_tech
-				category = cv_tech
-			}
-			custom_effect_tooltip = generic_line_break_tt
-			custom_effect_tooltip = {
-				localization_key = dynmod_modifiy_tt
-				DYNMOD = BLA_navy
-			}
-			add_to_variable = {
-				BLA_navy_transport_capacity = -0.10
-				tooltip = transport_capacity_tt
-			}
-		}
-	}
-
-	focus = {
-		id = BLA_12201 #히후미 계획
-		icon = GFX_focus_BLA_12201
-		cost = 5
-
-		relative_position_id = BLA_12004
-		x = 3
-		y = 1
-
-		ai_will_do = { factor = 50 }
-		prerequisite = { focus = BLA_12001 }
-		mutually_exclusive = { focus = BLA_12101 }
-
-
-		available_if_capitulated = yes
-		search_filters = { FOCUS_FILTER_NAVY_XP FOCUS_FILTER_NAVY }
-		completion_reward = {
-			log = "[GetDateText]: [Root.GetName]: Focus completed: BLA_12101"
-			add_tech_bonus = {
-				name = BLA_12201
-				bonus = 1.0
-				uses = 1
-				category = dd_tech
-				category = ss_tech
-			}
-			custom_effect_tooltip = generic_line_break_tt
-			custom_effect_tooltip = {
-				localization_key = dynmod_modifiy_tt
-				DYNMOD = BLA_navy
-			}
-			add_to_variable = {
-				BLA_navy_transport_capacity = -0.10
-				tooltip = transport_capacity_tt
-			}
-		}
-	}
-
-	focus = {
-		id = BLA_12102 #아비도스급 전함
-		icon = GFX_focus_generic_navy_battleship2
-		cost = 5
-
-		relative_position_id = BLA_12101
-		x = -1
-		y = 1
-
-		ai_will_do = { factor = 50 }
-		prerequisite = { focus = BLA_12101 }
-		available = { has_basic_ship_heavy = yes }
-		mutually_exclusive = { focus = BLA_12103 }
-
-
-		available_if_capitulated = yes
-		search_filters = { FOCUS_FILTER_NAVY }
-		completion_reward = {
-			log = "[GetDateText]: [Root.GetName]: Focus completed: BLA_12102"
-			BLA_design_abydos = yes
-			custom_effect_tooltip = {
-				localization_key = dynmod_modifiy_tt
-				DYNMOD = BLA_navy
-			}
-			add_to_variable = {
-				BLA_navy_unit_battleship_design_cost_factor = -0.10
-				tooltip = unit_battleship_design_cost_factor_tt
-			}
-		}
-	}
-
-	focus = {
-		id = BLA_12103 #키보토스급 항공모함
-		icon = GFX_goal_generic_navy_carrier
-		cost = 5
-
-		relative_position_id = BLA_12101
-		x = 1
-		y = 1
-
-		ai_will_do = { factor = 50 }
-		prerequisite = { focus = BLA_12101 }
-		available = { has_basic_ship_carrier = yes }
-		mutually_exclusive = { focus = BLA_12102 }
-
-
-		available_if_capitulated = yes
-		search_filters = { FOCUS_FILTER_NAVY }
-		completion_reward = {
-			log = "[GetDateText]: [Root.GetName]: Focus completed: BLA_12102"
-			BLA_design_kivotos = yes
-			custom_effect_tooltip = {
-				localization_key = dynmod_modifiy_tt
-				DYNMOD = BLA_navy
-			}
-			add_to_variable = {
-				BLA_navy_unit_carrier_design_cost_factor = -0.10
-				tooltip = unit_carrier_design_cost_factor_tt
 			}
 		}
 	}

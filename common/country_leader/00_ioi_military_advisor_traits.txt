@@ -38,7 +38,7 @@
 @air_command_factor_2 = 0.60
 @air_command_factor_3 = 0.80
 
-leader_traits = { 
+leader_traits = {
 	# 1 is worst, 3 is best
 	army_chief_defensive_1 = { # +5 Defensive efficiency
 		sprite = 9
@@ -1067,7 +1067,7 @@ leader_traits = {
 		civilian_intel_factor = 0.03
 		army_intel_factor = 0.03
 		navy_intel_factor = 0.03
-		airforce_intel_factor = 0.03		
+		airforce_intel_factor = 0.03
 		initiative_factor = 0.02
 
 		#experience_gain_army = @experience_gain_low
@@ -1090,7 +1090,7 @@ leader_traits = {
 		civilian_intel_factor = 0.06
 		army_intel_factor = 0.06
 		navy_intel_factor = 0.06
-		airforce_intel_factor = 0.06		
+		airforce_intel_factor = 0.06
 		initiative_factor = 0.04
 
 		#experience_gain_army = @experience_gain_medium
@@ -1113,7 +1113,7 @@ leader_traits = {
 		civilian_intel_factor = 0.09
 		army_intel_factor = 0.09
 		navy_intel_factor = 0.09
-		airforce_intel_factor = 0.09		
+		airforce_intel_factor = 0.09
 		initiative_factor = 0.06
 
 		#experience_gain_army = @experience_gain_high
@@ -2616,6 +2616,25 @@ leader_traits = {
 				factor = 0
 				command_power < @tier3_cp_cost
 			}
+		}
+	}
+
+	#이론가 트레잇
+	air_warfare_theorist = { #공중전 이론가
+		sprite = 14
+		air_doctrine_cost_factor = -0.1
+
+		ai_will_do = {
+			factor = 1
+		}
+	}
+
+	naval_theorist = { #해군 이론가
+		sprite = 14
+		naval_doctrine_cost_factor = -0.1
+
+		ai_will_do = {
+			factor = 1
 		}
 	}
 }

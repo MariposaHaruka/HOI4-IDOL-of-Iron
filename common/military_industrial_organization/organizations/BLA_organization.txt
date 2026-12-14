@@ -1,22 +1,22 @@
 #####################
 
-###  ##  #  # # #  ## 
- #  #  # ## # # # #   
- #  #### # ## ##   #  
- #  #  # #  # # #   # 
- #  #  # #  # # # ## 
+###  ##  #  # # #  ##
+ #  #  # ## # # # #
+ #  #### # ## ##   #
+ #  #  # #  # # #   #
+ #  #  # #  # # # ##
 
- #################### 
+ ####################
 BLA_millenium_engineer_tank_development = {
 	include = generic_mobile_tank_organization
 	icon = GFX_idea_BLA_engineer
 
-	allowed = {	
+	allowed = {
 		original_tag = BLA
 	}
 
 	available = {
-		FROM = { 
+		FROM = {
 			OR = {
 				AND = {
 					original_tag = BLA
@@ -30,12 +30,12 @@ BLA_gehenna_toramaru_factory = {
 	include = generic_heavy_tank_organization
 	icon = GFX_idea_BLA_gehenna
 
-	allowed = {	
+	allowed = {
 		original_tag = BLA
 	}
 
 	available = {
-		FROM = { 
+		FROM = {
 			OR = {
 				AND = {
 					original_tag = BLA
@@ -49,12 +49,12 @@ BLA_trinity_crusader_factory = {
 	include = generic_medium_tank_organization
 	icon = GFX_idea_BLA_trinity
 
-	allowed = {	
+	allowed = {
 		original_tag = BLA
 	}
 
 	available = {
-		FROM = { 
+		FROM = {
 			OR = {
 				AND = {
 					original_tag = BLA
@@ -68,26 +68,26 @@ BLA_saint_nephthys_heavy_industry = {
 	include = generic_medium_tank_organization
 	icon = GFX_idea_BLA_saint_nephthys
 
-	allowed = {	
+	allowed = {
 		original_tag = BLA
 	}
 
 	available = {
-		FROM = { 
+		FROM = {
 			OR = {
 				AND = {
 					original_tag = BLA
 					has_completed_focus = BLA_ABY_11004
 				}
 			}
-		}	
+		}
 	}
 }
 BLA_kaiser_industry_heavy_industry = {
 	include = generic_tank_organization
 	icon = GFX_idea_BLA_kaiser_industry
 
-	allowed = {	
+	allowed = {
 		original_tag = BLA
 	}
 
@@ -97,23 +97,23 @@ BLA_kaiser_industry_heavy_industry = {
 
 #####################
 
- ## #  # ### ###   ## 
-#   #  #  #  #  # #   
- #  ####  #  ###   #  
-  # #  #  #  #      # 
-##  #  # ### #    ##  
- 
+ ## #  # ### ###   ##
+#   #  #  #  #  # #
+ #  ####  #  ###   #
+  # #  #  #  #      #
+##  #  # ### #    ##
+
 #####################
 BLA_millenium_engineer_battleship_development = {
 	include = generic_battle_line_ship_organization
 	icon = GFX_idea_BLA_engineer
 
-	allowed = {	
+	allowed = {
 		original_tag = BLA
 	}
 
 	available = {
-		FROM = { 
+		FROM = {
 			OR = {
 				AND = {
 					original_tag = BLA
@@ -128,19 +128,19 @@ BLA_saint_nephthys_shipyard = {
 	include = generic_escort_ship_organization
 	icon = GFX_idea_BLA_saint_nephthys
 
-	allowed = {	
+	allowed = {
 		original_tag = BLA
 	}
 
 	available = {
-		FROM = { 
+		FROM = {
 			OR = {
 				AND = {
 					original_tag = BLA
 					has_completed_focus = BLA_ABY_11004
 				}
 			}
-		}	
+		}
 	}
 }
 
@@ -148,7 +148,7 @@ BLA_kaiser_industry_shipyard = {
 	include = generic_task_force_ship_organization
 	icon = GFX_idea_BLA_kaiser_industry
 
-	allowed = {	
+	allowed = {
 		original_tag = BLA
 	}
 
@@ -185,27 +185,28 @@ BLA_scindia_shipyard_organization = {
 
 ###########################
 
-###  #    ##  #  # ###  ## 
-#  # #   #  # ## # #   #   
-###  #   #### # ## ##   #  
-#    #   #  # #  # #     # 
-#    ### #  # #  # ### ##  
+###  #    ##  #  # ###  ##
+#  # #   #  # ## # #   #
+###  #   #### # ## ##   #
+#    #   #  # #  # #     #
+#    ### #  # #  # ### ##
 
 ###########################
 BLA_millenium_engineer_aircraft_development = {
 	include = ioi_generic_heavy_aircraft_organization
 	icon = GFX_idea_BLA_engineer
 
-	allowed = {	
+	allowed = {
 		original_tag = BLA
 	}
 
 	available = {
-		FROM = { 
+		FROM = {
 			OR = {
 				AND = {
 					original_tag = BLA
 					BLA_millenium_participate = yes
+					has_completed_focus = BLA_11008
 				}
 			}
 		}
@@ -216,19 +217,19 @@ BLA_saint_nephthys_air = {
 	include = generic_multi_role_aircraft_organization
 	icon = GFX_idea_BLA_saint_nephthys
 
-	allowed = {	
+	allowed = {
 		original_tag = BLA
 	}
 
 	available = {
-		FROM = { 
+		FROM = {
 			OR = {
 				AND = {
 					original_tag = BLA
 					has_completed_focus = BLA_ABY_11004
 				}
 			}
-		}	
+		}
 	}
 }
 
@@ -236,7 +237,7 @@ BLA_kaiser_industry_aerodynamics = {
 	include = generic_general_aircraft_organization
 	icon = GFX_idea_BLA_kaiser_industry
 
-	allowed = {	
+	allowed = {
 		original_tag = BLA
 	}
 
@@ -253,13 +254,13 @@ BLA_hindustan_aircraft_organization = {
 }
 
 
-################################### 
+###################################
 
-#   #  ##  ### ### ###  ### ### #   
-## ## #  #  #  #   #  #  #  #   #   
-# # # ####  #  ##  ###   #  ##  #   
-#   # #  #  #  #   #  #  #  #   #   
-#   # #  #  #  ### #  # ### ### ### 
+#   #  ##  ### ### ###  ### ### #
+## ## #  #  #  #   #  #  #  #   #
+# # # ####  #  ##  ###   #  ##  #
+#   # #  #  #  #   #  #  #  #   #
+#   # #  #  #  ### #  # ### ### ###
 
 
 ###################################
@@ -268,7 +269,7 @@ BLA_kazeyama = {
 	include = generic_infantry_equipment_organization
 	icon = GFX_idea_BLA_kazeyama
 
-	allowed = {	
+	allowed = {
 		original_tag = BLA
 	}
 
@@ -280,30 +281,30 @@ BLA_saint_nephthys_arsenal = {
 	include = generic_artillery_organization
 	icon = GFX_idea_BLA_saint_nephthys
 
-	allowed = {	
+	allowed = {
 		original_tag = BLA
 	}
 
 	available = {
-		FROM = { 
+		FROM = {
 			OR = {
 				AND = {
 					original_tag = BLA
 					has_completed_focus = BLA_ABY_11004
 				}
 			}
-		}	
+		}
 	}
 }
 BLA_trinity_arsenal = {
 	include = generic_artillery_organization
 	icon = GFX_idea_BLA_trinity
-	allowed = {	
+	allowed = {
 		original_tag = BLA
 	}
 
 	available = {
-		FROM = { 
+		FROM = {
 			OR = {
 				AND = {
 					original_tag = BLA
@@ -317,7 +318,7 @@ BLA_trinity_arsenal = {
 RAJ_ammunition_factory_khadki_organization = {
 	include = generic_infantry_equipment_organization
 	icon = GFX_idea_raj_rifle_factory_ishapore
-	allowed = {	
+	allowed = {
 		has_dlc = "Graveyard of Empires"
 		OR = {
 			ROOT = { original_tag = BAN }
@@ -335,7 +336,7 @@ RAJ_ammunition_factory_khadki_organization = {
 		name = RAJ_gun_and_shell_factory_cossipore
 		icon = GFX_generic_mio_trait_icon_efficiency_gain
 		relative_position_id = generic_mio_trait_drum_pattern_sights
-		
+
 		special_trait_background  = yes
 		position = { x=-1 y=0 }
 		available = { RAJ = { has_completed_focus = RAJ_gun_and_shell_factory_cossipore } }
@@ -345,7 +346,7 @@ RAJ_ammunition_factory_khadki_organization = {
 
 		organization_modifier = {
 			military_industrial_organization_research_bonus = 0.02
-		
+
 		}
 	}
 
@@ -354,7 +355,7 @@ RAJ_ammunition_factory_khadki_organization = {
 		name = RAJ_ordnance_factory_khamaria_jabalpur
 		icon = GFX_generic_mio_trait_icon_soft_attack
 		relative_position_id = RAJ_mio_trait_gun_and_shell_facatory_cassiopore
-		
+
 		special_trait_background  = yes
 		position = { x=0 y=1 }
 		available = { RAJ = { has_completed_focus = RAJ_ordnance_factory_khamaria_jabalpur } }
@@ -368,12 +369,12 @@ RAJ_ammunition_factory_khadki_organization = {
 		}
 	}
 
-	trait = { 
+	trait = {
 		token = RAJ_mio_trait_rifle_factory_ishapore
 		name = RAJ_rifle_factory_ishapore_west_bengal
 		icon = GFX_generic_mio_department_icon_infantry_quality
 		relative_position_id = RAJ_mio_trait_ordnance_factory_khamaria_jabalpur
-		
+
 		special_trait_background  = yes
 		position = { x=0 y=1 }
 		available = { RAJ = { has_completed_focus = RAJ_rifle_factory_ishapore_west_bengal } }
@@ -386,7 +387,7 @@ RAJ_ammunition_factory_khadki_organization = {
 
 		organization_modifier = {
 			military_industrial_organization_research_bonus = 0.02
-		
+
 		}
 	}
 
@@ -395,7 +396,7 @@ RAJ_ammunition_factory_khadki_organization = {
 		name = RAJ_ordnance_factory_kanpur_uttar_pradesh
 		icon = GFX_generic_mio_department_icon_facilities
 		relative_position_id = generic_mio_trait_drum_pattern_sights
-			
+
 
 		special_trait_background  = yes
 		position = { x=1 y=0 }
@@ -406,13 +407,13 @@ RAJ_ammunition_factory_khadki_organization = {
 		}
 	}
 
-	
+
 }
 
 RAJ_ordnance_factory_kanpur_organization = {
 	include = generic_artillery_organization
 	icon = GFX_idea_raj_ammunition_factory_khadki
-	allowed = {	
+	allowed = {
 
 		has_dlc = "Graveyard of Empires"
 		OR = {
@@ -462,13 +463,13 @@ RAJ_ordnance_factory_kanpur_organization = {
 		}
 	}
 
-	
+
 }
 # Heavy Vehicles Factory, Avadi generic_infantry_tank_organization
 RAJ_ordnance_factory_medak_organization = {
 	include = generic_motorized_mechanized_organization
 	icon = GFX_idea_raj_ordnance_factory_medak
-	allowed = {	
+	allowed = {
 
 		has_dlc = "Graveyard of Empires"
 		OR = {
@@ -480,7 +481,7 @@ RAJ_ordnance_factory_medak_organization = {
 
 	available = {
 		hidden_trigger = {
-			always = yes	
+			always = yes
 		}
 	}
 	trait = {
@@ -504,7 +505,7 @@ RAJ_ordnance_factory_medak_organization = {
 		relative_position_id = RAJ_mio_trait_apc_research_effort
 		limit_to_equipment_type = { mechanized_equipment }
 		special_trait_background  = yes
-		position = { x=0 y=1 }	
+		position = { x=0 y=1 }
 		available = { RAJ = { has_completed_focus = RAJ_chariot_of_victory } }
 
 		equipment_bonus = {
@@ -512,7 +513,7 @@ RAJ_ordnance_factory_medak_organization = {
 			armor_value = 0.08
 		}
 	}
-	
+
 }
 
 

@@ -166,7 +166,7 @@
 	air_carrier_night_penalty_reduction_factor	#항공모함 야간 불이익 감소	#+4%
 	air_cas_efficiency	#공군 지원 임무 효율	#+2%	#tt
 	air_cas_present_factor	#지상 지원	#+4%	#tt
-	air_close_air_support_org_damage_factor	#근접항공지원 조직력 피해	#+2%
+	air_close_air_support_org_damage_factor	#근접항공지원 조직력 피해	#+2%	#tt
 	air_defence_factor	#대공 방어	#+2%	#tt
 	air_detection	#항공 탐지력	#+3%
 	air_escort_efficiency	#호위 효율	#+2%	#tt
@@ -669,7 +669,7 @@
 	attrition_for_controller	#사단 손실	#-3%
 	cannot_retreat_while_defending  #방어 중 퇴각 불가	#B
 	cavalry_defence_factor	#기병 방어	#+3%	#tt
-	combat_entrenchment #참호 전투 혜택   #   #tt
+	combat_entrenchment #참호 전투 혜택   #+3%   #tt
 	convoy_escort_efficiency	#호위 효율 #+3%	#tt
 	convoy_retreat_speed	#후퇴 시 수송선의 속도 #+2%	#tt
 	defence	#방어	#+4%
@@ -696,7 +696,7 @@
 	navy_screen_defence_factor	#보조함 방어	#tt
 	navy_submarine_defence_factor	#잠수함 방어
 	navy_submarine_detection_factor	#잠수함 탐지	#+4%	#tt
-	org_damage_multiplier   #받은 조직력 피해  #   #tt
+	org_damage_multiplier   #받은 조직력 피해  #-3%  #tt
 	puppet_cost_factor	#괴뢰국 생성 비용	#-4%	#tt
 	recon_factor	#수색	#+3%	#tt
 	recon_factor_while_entrenched	#참호 시 수색 혜택	#+3%	#tt
@@ -704,11 +704,11 @@
 	special_forces_defence_factor	#특수부대 방어	#+3%	#tt
 	static_anti_air_damage_factor	#고정 대공포 피해량 변동치	#+4%
 	static_anti_air_hit_chance_factor	#고정 대공포 타격 확률 변동치	#+4%	#tt
-	str_damage_multiplier   #받은 내구도 피해	#   #tt
+	str_damage_multiplier   #받은 내구도 피해	#-3%   #tt
 	sub_retreat_speed	#후퇴 시 잠수함 속도	#+2%	#tt
 	supply_consumption_factor	#보급 소비량	#-3%	#tt
 	terrain_penalty_reduction	#지형 불이익 감소	#+3%
-	war_support_reduction_on_damage #사상자로 인한 전쟁 지지도 손실  #   #tt
+	war_support_reduction_on_damage #사상자로 인한 전쟁 지지도 손실  #-3%   #tt
 
 ### FACTION modifiers
 	faction_influence_contribution_factor	#기여 영향력 획득량	#+4%	#tt
@@ -922,7 +922,7 @@
 	local_non_core_manpower	#현지 비핵심 인력	#+4%
 	local_non_core_supply_impact_factor	#현지 비핵심 보급 영향	#-2%
 	local_factory_energy_consumption_per_infrastructure	#기반시설당 공장 에너지 필요량	#-4%
-	local_resource_gain_efficiency_per_infrastructure	#기반시설당 자원 획득량	#+4%
+	local_resource_gain_efficiency_per_infrastructure	#기반시설당 자원 획득량	#+4%	#tt
 	local_resources	#현지 자원	#+2%
 	local_resources_factor	#자원 획득 효율	#+4%	#tt
 	local_supplies	#현지 보급	#+2%	#tt

@@ -5,7 +5,7 @@
 defined_text = {
 	name = BLAGehennaSchoolCommitteeMember
 	text = {
-		trigger = { 
+		trigger = {
 			BLA = { BLA_gehenna_participate = yes }
 		}
 		localization_key = TRIGGER_FULLFILLED_PREFIX
@@ -17,7 +17,7 @@ defined_text = {
 defined_text = {
 	name = BLATrinitySchoolCommitteeMember
 	text = {
-		trigger = { 
+		trigger = {
 			BLA = { BLA_trinity_participate = yes }
 		}
 		localization_key = TRIGGER_FULLFILLED_PREFIX
@@ -29,7 +29,7 @@ defined_text = {
 defined_text = {
 	name = BLAMilleniumSchoolCommitteeMember
 	text = {
-		trigger = { 
+		trigger = {
 			BLA = { BLA_millenium_participate = yes }
 		}
 		localization_key = TRIGGER_FULLFILLED_PREFIX
@@ -41,7 +41,7 @@ defined_text = {
 defined_text = {
 	name = BLAHyakkiyakoSchoolCommitteeMember
 	text = {
-		trigger = { 
+		trigger = {
 			BLA = { BLA_hyakkiyako_participate = yes }
 		}
 		localization_key = TRIGGER_FULLFILLED_PREFIX
@@ -53,7 +53,7 @@ defined_text = {
 defined_text = {
 	name = BLAAbydosSchoolCommitteeMember
 	text = {
-		trigger = { 
+		trigger = {
 			BLA = { BLA_abydos_participate = yes }
 		}
 		localization_key = TRIGGER_FULLFILLED_PREFIX
@@ -65,7 +65,7 @@ defined_text = {
 defined_text = {
 	name = BLAShanhaijingSchoolCommitteeMember
 	text = {
-		trigger = { 
+		trigger = {
 			BLA = { BLA_shanhaijing_participate = yes }
 		}
 		localization_key = TRIGGER_FULLFILLED_PREFIX
@@ -77,7 +77,7 @@ defined_text = {
 defined_text = {
 	name = BLARedwinterSchoolCommitteeMember
 	text = {
-		trigger = { 
+		trigger = {
 			BLA = { BLA_redwinter_participate = yes }
 		}
 		localization_key = TRIGGER_FULLFILLED_PREFIX
@@ -89,7 +89,7 @@ defined_text = {
 defined_text = {
 	name = BLAAriusSchoolCommitteeMember
 	text = {
-		trigger = { 
+		trigger = {
 			BLA = { BLA_arius_participate = yes }
 		}
 		localization_key = TRIGGER_FULLFILLED_PREFIX
@@ -101,7 +101,7 @@ defined_text = {
 defined_text = {
 	name = BLAValkyrieSchoolCommitteeMember
 	text = {
-		trigger = { 
+		trigger = {
 			BLA = { BLA_valkyrie_participate = yes }
 		}
 		localization_key = TRIGGER_FULLFILLED_PREFIX
@@ -113,7 +113,7 @@ defined_text = {
 defined_text = {
 	name = BLASRTSchoolCommitteeMember
 	text = {
-		trigger = { 
+		trigger = {
 			BLA = { BLA_srt_participate = yes }
 		}
 		localization_key = TRIGGER_FULLFILLED_PREFIX
@@ -122,6 +122,1109 @@ defined_text = {
 		localization_key = TRIGGER_UNFULLFILLED_PREFIX
 	}
 }
+defined_text = {
+	name = BLAHighlanderSchoolCommitteeMember
+	text = {
+		trigger = {
+			BLA = { BLA_highlander_participate = yes }
+		}
+		localization_key = TRIGGER_FULLFILLED_PREFIX
+	}
+	text = {
+		localization_key = TRIGGER_UNFULLFILLED_PREFIX
+	}
+}
+defined_text = {
+	name = BLAWildhuntSchoolCommitteeMember
+	text = {
+		trigger = {
+			BLA = { BLA_wildhunt_participate = yes }
+		}
+		localization_key = TRIGGER_FULLFILLED_PREFIX
+	}
+	text = {
+		localization_key = TRIGGER_UNFULLFILLED_PREFIX
+	}
+}
+defined_text = {
+	name = BLAOdysseySchoolCommitteeMember
+	text = {
+		trigger = {
+			BLA = { BLA_odyssey_participate = yes }
+		}
+		localization_key = TRIGGER_FULLFILLED_PREFIX
+	}
+	text = {
+		localization_key = TRIGGER_UNFULLFILLED_PREFIX
+	}
+}
+defined_text = {
+	name = GehennaLeader
+	text = {
+		trigger = { BLA = { check_variable = { BLA_GEH_leader = 1 } } }
+		localization_key = BLA_empty_leader_tt
+	}
+	text = {
+		trigger = { BLA = { check_variable = { BLA_GEH_leader = 2 } } }
+		localization_key = BLA_hanuma_makoto
+	}
+	text = {
+		trigger = { BLA = { check_variable = { BLA_GEH_leader = 3 } } }
+		localization_key = BLA_natsume_iroha
+	}
+	text = {
+		trigger = { BLA = { check_variable = { BLA_GEH_leader = 4 } } }
+		localization_key = BLA_tanga_ibuki
+	}
+	text = {
+		trigger = { BLA = { check_variable = { BLA_GEH_leader = 5 } } }
+		localization_key = BLA_kyougoku_satsuki
+	}
+	text = {
+		trigger = { BLA = { check_variable = { BLA_GEH_leader = 6 } } }
+		localization_key = BLA_motomiya_chiaki
+	}
+	text = {
+		trigger = { BLA = { check_variable = { BLA_GEH_leader = 7 } } }
+		localization_key = BLA_sorasaki_hina
+	}
+	text = {
+		trigger = { BLA = { check_variable = { BLA_GEH_leader = 8 } } }
+		localization_key = BLA_amau_ako
+	}
+	text = {
+		trigger = { BLA = { check_variable = { BLA_GEH_leader = 9 } } }
+		localization_key = BLA_shiromi_iori
+	}
+	text = {
+		trigger = { BLA = { check_variable = { BLA_GEH_leader = 10 } } }
+		localization_key = BLA_hinomiya_chinatsu
+	}
+	text = {
+		trigger = { BLA = { check_variable = { BLA_GEH_leader = 11 } } }
+		localization_key = BLA_rikuhachima_aru
+	}
+	text = {
+		trigger = { BLA = { check_variable = { BLA_GEH_leader = 12 } } }
+		localization_key = BLA_asagi_mutsuki
+	}
+	text = {
+		trigger = { BLA = { check_variable = { BLA_GEH_leader = 13 } } }
+		localization_key = BLA_onikata_kayoko
+	}
+	text = {
+		trigger = { BLA = { check_variable = { BLA_GEH_leader = 14 } } }
+		localization_key = BLA_igusa_haruka
+	}
+	text = {
+		trigger = { BLA = { check_variable = { BLA_GEH_leader = 15 } } }
+		localization_key = BLA_kurodate_haruna
+	}
+	text = {
+		trigger = { BLA = { check_variable = { BLA_GEH_leader = 16 } } }
+		localization_key = BLA_wanibuchi_akari
+	}
+	text = {
+		trigger = { BLA = { check_variable = { BLA_GEH_leader = 17 } } }
+		localization_key = BLA_shishido_izumi
+	}
+	text = {
+		trigger = { BLA = { check_variable = { BLA_GEH_leader = 18 } } }
+		localization_key = BLA_akashi_zunko
+	}
+	text = {
+		trigger = { BLA = { check_variable = { BLA_GEH_leader = 19 } } }
+		localization_key = BLA_aikiyo_fuuka
+	}
+	text = {
+		trigger = { BLA = { check_variable = { BLA_GEH_leader = 20 } } }
+		localization_key = BLA_ushimaki_juuri
+	}
+	text = {
+		trigger = { BLA = { check_variable = { BLA_GEH_leader = 21 } } }
+		localization_key = BLA_himuro_sena
+	}
+	text = {
+		trigger = { BLA = { check_variable = { BLA_GEH_leader = 22 } } }
+		localization_key = BLA_kinugawa_kasumi
+	}
+	text = {
+		trigger = { BLA = { check_variable = { BLA_GEH_leader = 23 } } }
+		localization_key = BLA_shimokura_megu
+	}
+	text = {
+		trigger = { BLA = { check_variable = { BLA_GEH_leader = 24 } } }
+		localization_key = BLA_hatami_erika
+	}
+	text = {
+		trigger = { BLA = { check_variable = { BLA_GEH_leader = 25 } } }
+		localization_key = BLA_yozakura_kirara
+	}
+	text = {
+		trigger = { BLA = { check_variable = { BLA_GEH_leader = 26 } } }
+		localization_key = BLA_furihata_mayumi
+	}
+	text = {
+		trigger = { BLA = { check_variable = { BLA_GEH_leader = 27 } } }
+		localization_key = BLA_myouraku_caren
+	}
+	text = {
+		trigger = { BLA = { check_variable = { BLA_GEH_leader = 28 } } }
+		localization_key = BLA_myouraku_caren
+	}
+	text = {
+		localization_key = BLA_gehenna_participate_tt_NOT
+	}
+}
+defined_text = {
+	name = TrinityLeader
+	text = {
+		trigger = { BLA = { check_variable = { BLA_TRN_leader = 1 } } }
+		localization_key = BLA_empty_leader_tt
+	}
+	text = {
+		trigger = { BLA = { check_variable = { BLA_TRN_leader = 2 } } }
+		localization_key = BLA_kirifuji_nagisa
+	}
+	text = {
+		trigger = { BLA = { check_variable = { BLA_TRN_leader = 3 } } }
+		localization_key = BLA_misono_mika
+	}
+	text = {
+		trigger = { BLA = { check_variable = { BLA_TRN_leader = 4 } } }
+		localization_key = BLA_yurizono_seia
+	}
+	text = {
+		trigger = { BLA = { check_variable = { BLA_TRN_leader = 5 } } }
+		localization_key = BLA_ajitani_hifumi
+	}
+	text = {
+		trigger = { BLA = { check_variable = { BLA_TRN_leader = 6 } } }
+		localization_key = BLA_urawa_hanako
+	}
+	text = {
+		trigger = { BLA = { check_variable = { BLA_TRN_leader = 7 } } }
+		localization_key = BLA_shirasu_azusa
+	}
+	text = {
+		trigger = { BLA = { check_variable = { BLA_TRN_leader = 8 } } }
+		localization_key = BLA_shimoe_koharu
+	}
+	text = {
+		trigger = { BLA = { check_variable = { BLA_TRN_leader = 9 } } }
+		localization_key = BLA_morizuki_suzumi
+	}
+	text = {
+		trigger = { BLA = { check_variable = { BLA_TRN_leader = 10 } } }
+		localization_key = BLA_uzawa_reisa
+	}
+	text = {
+		trigger = { BLA = { check_variable = { BLA_TRN_leader = 11 } } }
+		localization_key = BLA_kozeki_ui
+	}
+	text = {
+		trigger = { BLA = { check_variable = { BLA_TRN_leader = 12 } } }
+		localization_key = BLA_endo_shimiko
+	}
+	text = {
+		trigger = { BLA = { check_variable = { BLA_TRN_leader = 13 } } }
+		localization_key = BLA_ibaragi_yoshimi
+	}
+	text = {
+		trigger = { BLA = { check_variable = { BLA_TRN_leader = 14 } } }
+		localization_key = BLA_kurimura_airi
+	}
+	text = {
+		trigger = { BLA = { check_variable = { BLA_TRN_leader = 15 } } }
+		localization_key = BLA_kyouyama_kazusa
+	}
+	text = {
+		trigger = { BLA = { check_variable = { BLA_TRN_leader = 16 } } }
+		localization_key = BLA_yutori_natsu
+	}
+	text = {
+		trigger = { BLA = { check_variable = { BLA_TRN_leader = 17 } } }
+		localization_key = BLA_aomori_mine
+	}
+	text = {
+		trigger = { BLA = { check_variable = { BLA_TRN_leader = 18 } } }
+		localization_key = BLA_sumi_serina
+	}
+	text = {
+		trigger = { BLA = { check_variable = { BLA_TRN_leader = 19 } } }
+		localization_key = BLA_asagao_hanae
+	}
+	text = {
+		trigger = { BLA = { check_variable = { BLA_TRN_leader = 20 } } }
+		localization_key = BLA_kenzaki_tsurugi
+	}
+	text = {
+		trigger = { BLA = { check_variable = { BLA_TRN_leader = 21 } } }
+		localization_key = BLA_hanekawa_hasumi
+	}
+	text = {
+		trigger = { BLA = { check_variable = { BLA_TRN_leader = 22 } } }
+		localization_key = BLA_shizuyama_mashiro
+	}
+	text = {
+		trigger = { BLA = { check_variable = { BLA_TRN_leader = 23 } } }
+		localization_key = BLA_nakamasa_ichika
+	}
+	text = {
+		trigger = { BLA = { check_variable = { BLA_TRN_leader = 24 } } }
+		localization_key = BLA_utazumi_sakurako
+	}
+	text = {
+		trigger = { BLA = { check_variable = { BLA_TRN_leader = 25 } } }
+		localization_key = BLA_wakaba_hinata
+	}
+	text = {
+		trigger = { BLA = { check_variable = { BLA_TRN_leader = 26 } } }
+		localization_key = BLA_iochi_mari
+	}
+	text = {
+		trigger = { BLA = { check_variable = { BLA_TRN_leader = 27 } } }
+		localization_key = BLA_komakaze_rabu
+	}
+	text = {
+		localization_key = BLA_trinity_participate_tt_NOT
+	}
+}
+defined_text = {
+	name = MilleniumLeader
+	text = {
+		trigger = { BLA = { check_variable = { BLA_MIL_leader = 1 } } }
+		localization_key = BLA_empty_leader_tt
+	}
+	text = {
+		trigger = { BLA = { check_variable = { BLA_MIL_leader = 2 } } }
+		localization_key = BLA_tsukatsuki_rio
+	}
+	text = {
+		trigger = { BLA = { check_variable = { BLA_MIL_leader = 3 } } }
+		localization_key = BLA_ushio_noa
+	}
+	text = {
+		trigger = { BLA = { check_variable = { BLA_MIL_leader = 4 } } }
+		localization_key = BLA_hayase_yuuka
+	}
+	text = {
+		trigger = { BLA = { check_variable = { BLA_MIL_leader = 5 } } }
+		localization_key = BLA_kurosaki_koyuki
+	}
+	text = {
+		trigger = { BLA = { check_variable = { BLA_MIL_leader = 6 } } }
+		localization_key = BLA_hanaoka_yuzu
+	}
+	text = {
+		trigger = { BLA = { check_variable = { BLA_MIL_leader = 7 } } }
+		localization_key = BLA_saiba_momoi
+	}
+	text = {
+		trigger = { BLA = { check_variable = { BLA_MIL_leader = 8 } } }
+		localization_key = BLA_saiba_midori
+	}
+	text = {
+		trigger = { BLA = { check_variable = { BLA_MIL_leader = 9 } } }
+		localization_key = BLA_tendou_aris
+	}
+	text = {
+		trigger = { BLA = { check_variable = { BLA_MIL_leader = 10 } } }
+		localization_key = BLA_tendou_kei
+	}
+	text = {
+		trigger = { BLA = { check_variable = { BLA_MIL_leader = 11 } } }
+		localization_key = BLA_mikamo_neru
+	}
+	text = {
+		trigger = { BLA = { check_variable = { BLA_MIL_leader = 12 } } }
+		localization_key = BLA_ichinose_asuna
+	}
+	text = {
+		trigger = { BLA = { check_variable = { BLA_MIL_leader = 13 } } }
+		localization_key = BLA_kakudate_karin
+	}
+	text = {
+		trigger = { BLA = { check_variable = { BLA_MIL_leader = 14 } } }
+		localization_key = BLA_murokasa_akane
+	}
+	text = {
+		trigger = { BLA = { check_variable = { BLA_MIL_leader = 15 } } }
+		localization_key = BLA_asuma_toki
+	}
+	text = {
+		trigger = { BLA = { check_variable = { BLA_MIL_leader = 16 } } }
+		localization_key = BLA_akeboshi_himari
+	}
+	text = {
+		trigger = { BLA = { check_variable = { BLA_MIL_leader = 17 } } }
+		localization_key = BLA_kagami_chihiro
+	}
+	text = {
+		trigger = { BLA = { check_variable = { BLA_MIL_leader = 18 } } }
+		localization_key = BLA_omagari_hare
+	}
+	text = {
+		trigger = { BLA = { check_variable = { BLA_MIL_leader = 19 } } }
+		localization_key = BLA_konuri_maki
+	}
+	text = {
+		trigger = { BLA = { check_variable = { BLA_MIL_leader = 20 } } }
+		localization_key = BLA_otose_kotama
+	}
+	text = {
+		trigger = { BLA = { check_variable = { BLA_MIL_leader = 21 } } }
+		localization_key = BLA_shiraishi_utaha
+	}
+	text = {
+		trigger = { BLA = { check_variable = { BLA_MIL_leader = 22 } } }
+		localization_key = BLA_nekozuka_hibiki
+	}
+	text = {
+		trigger = { BLA = { check_variable = { BLA_MIL_leader = 23 } } }
+		localization_key = BLA_toyomi_kotori
+	}
+	text = {
+		trigger = { BLA = { check_variable = { BLA_MIL_leader = 24 } } }
+		localization_key = BLA_otohana_sumire
+	}
+	text = {
+		trigger = { BLA = { check_variable = { BLA_MIL_leader = 25 } } }
+		localization_key = BLA_izumimoto_eimi
+	}
+	text = {
+		trigger = { BLA = { check_variable = { BLA_MIL_leader = 26 } } }
+		localization_key = BLA_nomasa_rei
+	}
+	text = {
+		trigger = { BLA = { check_variable = { BLA_MIL_leader = 27 } } }
+		localization_key = BLA_azuma_mirai
+	}
+	text = {
+		trigger = { BLA = { check_variable = { BLA_MIL_leader = 28 } } }
+		localization_key = BLA_hanemoto_tsubasa
+	}
+	text = {
+		localization_key = BLA_millenium_participate_tt_NOT
+	}
+}
+defined_text = {
+	name = HyakkiyakoLeader
+	text = {
+		trigger = { BLA = { check_variable = { BLA_HYA_leader = 1 } } }
+		localization_key = BLA_empty_leader_tt
+	}
+	text = {
+		trigger = { BLA = { check_variable = { BLA_HYA_leader = 2 } } }
+		localization_key = BLA_amachi_niya
+	}
+	text = {
+		trigger = { BLA = { check_variable = { BLA_HYA_leader = 3 } } }
+		localization_key = BLA_kuwakami_kaho
+	}
+	text = {
+		trigger = { BLA = { check_variable = { BLA_HYA_leader = 4 } } }
+		localization_key = BLA_waraku_chise
+	}
+	text = {
+		trigger = { BLA = { check_variable = { BLA_HYA_leader = 5 } } }
+		localization_key = BLA_kawawa_shizuko
+	}
+	text = {
+		trigger = { BLA = { check_variable = { BLA_HYA_leader = 6 } } }
+		localization_key = BLA_asahina_pina
+	}
+	text = {
+		trigger = { BLA = { check_variable = { BLA_HYA_leader = 7 } } }
+		localization_key = BLA_satohama_umika
+	}
+	text = {
+		trigger = { BLA = { check_variable = { BLA_HYA_leader = 8 } } }
+		localization_key = BLA_kasuga_tsubaki
+	}
+	text = {
+		trigger = { BLA = { check_variable = { BLA_HYA_leader = 9 } } }
+		localization_key = BLA_mizuha_mimori
+	}
+	text = {
+		trigger = { BLA = { check_variable = { BLA_HYA_leader = 10 } } }
+		localization_key = BLA_isami_kaede
+	}
+	text = {
+		trigger = { BLA = { check_variable = { BLA_HYA_leader = 11 } } }
+		localization_key = BLA_chidori_michiru
+	}
+	text = {
+		trigger = { BLA = { check_variable = { BLA_HYA_leader = 12 } } }
+		localization_key = BLA_kuda_izuna
+	}
+	text = {
+		trigger = { BLA = { check_variable = { BLA_HYA_leader = 13 } } }
+		localization_key = BLA_ono_tsukuyo
+	}
+	text = {
+		trigger = { BLA = { check_variable = { BLA_HYA_leader = 14 } } }
+		localization_key = BLA_kuzunoha
+	}
+	text = {
+		trigger = { BLA = { check_variable = { BLA_HYA_leader = 15 } } }
+		localization_key = BLA_goryo_nagusa
+	}
+	text = {
+		trigger = { BLA = { check_variable = { BLA_HYA_leader = 16 } } }
+		localization_key = BLA_fuwa_renge
+	}
+	text = {
+		trigger = { BLA = { check_variable = { BLA_HYA_leader = 17 } } }
+		localization_key = BLA_kiryu_kikyou
+	}
+	text = {
+		trigger = { BLA = { check_variable = { BLA_HYA_leader = 18 } } }
+		localization_key = BLA_kadenokouji_yukari
+	}
+	text = {
+		trigger = { BLA = { check_variable = { BLA_HYA_leader = 19 } } }
+		localization_key = BLA_nanakado_ayame
+	}
+	text = {
+		trigger = { BLA = { check_variable = { BLA_HYA_leader = 20 } } }
+		localization_key = BLA_kokuriko
+	}
+	text = {
+		trigger = { BLA = { check_variable = { BLA_HYA_leader = 21 } } }
+		localization_key = BLA_yabuki_shuro
+	}
+	text = {
+		trigger = { BLA = { check_variable = { BLA_HYA_leader = 22 } } }
+		localization_key = BLA_habu_azami
+	}
+	text = {
+		trigger = { BLA = { check_variable = { BLA_HYA_leader = 23 } } }
+		localization_key = BLA_arata
+	}
+	text = {
+		trigger = { BLA = { check_variable = { BLA_HYA_leader = 24 } } }
+		localization_key = BLA_asakusa_natsuki
+	}
+	text = {
+		trigger = { BLA = { check_variable = { BLA_HYA_leader = 25 } } }
+		localization_key = BLA_kosaka_wakamo
+	}
+	text = {
+		localization_key = BLA_hyakkiyako_participate_tt_NOT
+	}
+}
+defined_text = {
+	name = AbydosLeader
+	text = {
+		trigger = { BLA = { check_variable = { BLA_ABY_leader = 1 } } }
+		localization_key = BLA_empty_leader_tt
+	}
+	text = {
+		trigger = { BLA = { check_variable = { BLA_ABY_leader = 2 } } }
+		localization_key = BLA_kuchinashi_yume
+	}
+	text = {
+		trigger = { BLA = { check_variable = { BLA_ABY_leader = 3 } } }
+		localization_key = BLA_takanashi_hoshino
+	}
+	text = {
+		trigger = { BLA = { check_variable = { BLA_ABY_leader = 4 } } }
+		localization_key = BLA_sunaookami_shiroko
+	}
+	text = {
+		trigger = { BLA = { check_variable = { BLA_ABY_leader = 5 } } }
+		localization_key = BLA_izayoi_nonomi
+	}
+	text = {
+		trigger = { BLA = { check_variable = { BLA_ABY_leader = 6 } } }
+		localization_key = BLA_kuromi_serika
+	}
+	text = {
+		trigger = { BLA = { check_variable = { BLA_ABY_leader = 7 } } }
+		localization_key = BLA_okusora_ayane
+	}
+	text = {
+		trigger = { BLA = { check_variable = { BLA_ABY_leader = 8 } } }
+		localization_key = BLA_shiroko_terror
+	}
+	text = {
+		localization_key = BLA_abydos_participate_tt_NOT
+	}
+}
+defined_text = {
+	name = ShanhaijingLeader
+	text = {
+		trigger = { BLA = { check_variable = { BLA_SHA_leader = 1 } } }
+		localization_key = BLA_empty_leader_tt
+	}
+	text = {
+		trigger = { BLA = { check_variable = { BLA_SHA_leader = 2 } } }
+		localization_key = BLA_ryuuge_kisaki
+	}
+	text = {
+		trigger = { BLA = { check_variable = { BLA_SHA_leader = 3 } } }
+		localization_key = BLA_konoe_mina
+	}
+	text = {
+		trigger = { BLA = { check_variable = { BLA_SHA_leader = 4 } } }
+		localization_key = BLA_miyauchi_kanae
+	}
+	text = {
+		trigger = { BLA = { check_variable = { BLA_SHA_leader = 5 } } }
+		localization_key = BLA_yakushi_saya
+	}
+	text = {
+		trigger = { BLA = { check_variable = { BLA_SHA_leader = 6 } } }
+		localization_key = BLA_sunohara_shun
+	}
+	text = {
+		trigger = { BLA = { check_variable = { BLA_SHA_leader = 7 } } }
+		localization_key = BLA_sunohara_kokona
+	}
+	text = {
+		trigger = { BLA = { check_variable = { BLA_SHA_leader = 8 } } }
+		localization_key = BLA_akeshiro_rumi
+	}
+	text = {
+		trigger = { BLA = { check_variable = { BLA_SHA_leader = 9 } } }
+		localization_key = BLA_kayama_reizyo
+	}
+	text = {
+		trigger = { BLA = { check_variable = { BLA_SHA_leader = 10 } } }
+		localization_key = BLA_urushibara_kaguya
+	}
+	text = {
+		trigger = { BLA = { check_variable = { BLA_SHA_leader = 11 } } }
+		localization_key = BLA_shintani_kai
+	}
+	text = {
+		localization_key = BLA_shanhaijing_participate_tt_NOT
+	}
+}
+defined_text = {
+	name = RedwinterLeader
+	text = {
+		trigger = { BLA = { check_variable = { BLA_RED_leader = 1 } } }
+		localization_key = BLA_empty_leader_tt
+	}
+	text = {
+		trigger = { BLA = { check_variable = { BLA_RED_leader = 2 } } }
+		localization_key = BLA_renkawa_cherino
+	}
+	text = {
+		trigger = { BLA = { check_variable = { BLA_RED_leader = 3 } } }
+		localization_key = BLA_sashiro_tomoe
+	}
+	text = {
+		trigger = { BLA = { check_variable = { BLA_RED_leader = 4 } } }
+		localization_key = BLA_ikekura_marina
+	}
+	text = {
+		trigger = { BLA = { check_variable = { BLA_RED_leader = 5 } } }
+		localization_key = BLA_amami_nodoka
+	}
+	text = {
+		trigger = { BLA = { check_variable = { BLA_RED_leader = 6 } } }
+		localization_key = BLA_mayoi_shigure
+	}
+	text = {
+		trigger = { BLA = { check_variable = { BLA_RED_leader = 7 } } }
+		localization_key = BLA_himeki_meru
+	}
+	text = {
+		trigger = { BLA = { check_variable = { BLA_RED_leader = 8 } } }
+		localization_key = BLA_akiizumi_momiji
+	}
+	text = {
+		trigger = { BLA = { check_variable = { BLA_RED_leader = 9 } } }
+		localization_key = BLA_yasumori_minori
+	}
+	text = {
+		trigger = { BLA = { check_variable = { BLA_RED_leader = 10 } } }
+		localization_key = BLA_aramaki_yakumo
+	}
+	text = {
+		trigger = { BLA = { check_variable = { BLA_RED_leader = 11 } } }
+		localization_key = BLA_miyoshi_takane
+	}
+	text = {
+		trigger = { BLA = { check_variable = { BLA_RED_leader = 12 } } }
+		localization_key = BLA_niki_anna
+	}
+	text = {
+		trigger = { BLA = { check_variable = { BLA_RED_leader = 13 } } }
+		localization_key = BLA_niki_erina
+	}
+	text = {
+		trigger = { BLA = { check_variable = { BLA_RED_leader = 14 } } }
+		localization_key = BLA_furuhata_rana
+	}
+	text = {
+		localization_key = BLA_redwinter_participate_tt_NOT
+	}
+}
+defined_text = {
+	name = AriusLeader
+	text = {
+		trigger = { BLA = { check_variable = { BLA_ARI_leader = 1 } } }
+		localization_key = BLA_empty_leader_tt
+	}
+	text = {
+		trigger = { BLA = { check_variable = { BLA_ARI_leader = 2 } } }
+		localization_key = BLA_joumae_saori
+	}
+	text = {
+		trigger = { BLA = { check_variable = { BLA_ARI_leader = 3 } } }
+		localization_key = BLA_hakari_atsuko
+	}
+	text = {
+		trigger = { BLA = { check_variable = { BLA_ARI_leader = 4 } } }
+		localization_key = BLA_imashino_misaki
+	}
+	text = {
+		trigger = { BLA = { check_variable = { BLA_ARI_leader = 5 } } }
+		localization_key = BLA_tsuchinaga_hiyori
+	}
+	text = {
+		trigger = { BLA = { check_variable = { BLA_ARI_leader = 6 } } }
+		localization_key = BLA_kakehashi_subaru
+	}
+	text = {
+		trigger = { BLA = { check_variable = { BLA_ARI_leader = 7 } } }
+		localization_key = BLA_tachigi_maia
+	}
+	text = {
+		localization_key = BLA_arius_participate_tt_NOT
+	}
+}
+defined_text = {
+	name = ValkyrieLeader
+	text = {
+		trigger = { BLA = { check_variable = { BLA_GEH_leader = 1 } } }
+		localization_key = BLA_empty_leader_tt
+	}
+	text = {
+		trigger = { BLA = { check_variable = { BLA_GEH_leader = 2 } } }
+		localization_key = BLA_ogata_kanna
+	}
+	text = {
+		trigger = { BLA = { check_variable = { BLA_GEH_leader = 3 } } }
+		localization_key = BLA_shima_konoka
+	}
+	text = {
+		trigger = { BLA = { check_variable = { BLA_GEH_leader = 4 } } }
+		localization_key = BLA_nakatsukasa_kirino
+	}
+	text = {
+		trigger = { BLA = { check_variable = { BLA_GEH_leader = 5 } } }
+		localization_key = BLA_nemugaki_fubuki
+	}
+	text = {
+		trigger = { BLA = { check_variable = { BLA_GEH_leader = 6 } } }
+		localization_key = BLA_kanbara_misuzu
+	}
+	text = {
+		localization_key = BLA_gehenna_participate_tt_NOT
+	}
+}
+defined_text = {
+	name = SRTLeader
+	text = {
+		trigger = { BLA = { check_variable = { BLA_GEH_leader = 1 } } }
+		localization_key = BLA_empty_leader_tt
+	}
+	text = {
+		trigger = { BLA = { check_variable = { BLA_GEH_leader = 2 } } }
+		localization_key = BLA_hanuma_makoto
+	}
+	text = {
+		trigger = { BLA = { check_variable = { BLA_GEH_leader = 3 } } }
+		localization_key = BLA_natsume_iroha
+	}
+	text = {
+		trigger = { BLA = { check_variable = { BLA_GEH_leader = 4 } } }
+		localization_key = BLA_tanga_ibuki
+	}
+	text = {
+		trigger = { BLA = { check_variable = { BLA_GEH_leader = 5 } } }
+		localization_key = BLA_kyougoku_satsuki
+	}
+	text = {
+		trigger = { BLA = { check_variable = { BLA_GEH_leader = 6 } } }
+		localization_key = BLA_motomiya_chiaki
+	}
+	text = {
+		trigger = { BLA = { check_variable = { BLA_GEH_leader = 7 } } }
+		localization_key = BLA_sorasaki_hina
+	}
+	text = {
+		trigger = { BLA = { check_variable = { BLA_GEH_leader = 8 } } }
+		localization_key = BLA_amau_ako
+	}
+	text = {
+		trigger = { BLA = { check_variable = { BLA_GEH_leader = 9 } } }
+		localization_key = BLA_shiromi_iori
+	}
+	text = {
+		localization_key = BLA_srt_participate_tt_NOT
+	}
+}
+defined_text = {
+	name = GehennaLeader
+	text = {
+		trigger = { BLA = { check_variable = { BLA_GEH_leader = 1 } } }
+		localization_key = BLA_empty_leader_tt
+	}
+	text = {
+		trigger = { BLA = { check_variable = { BLA_GEH_leader = 2 } } }
+		localization_key = BLA_hanuma_makoto
+	}
+	text = {
+		trigger = { BLA = { check_variable = { BLA_GEH_leader = 3 } } }
+		localization_key = BLA_natsume_iroha
+	}
+	text = {
+		trigger = { BLA = { check_variable = { BLA_GEH_leader = 4 } } }
+		localization_key = BLA_tanga_ibuki
+	}
+	text = {
+		trigger = { BLA = { check_variable = { BLA_GEH_leader = 5 } } }
+		localization_key = BLA_kyougoku_satsuki
+	}
+	text = {
+		trigger = { BLA = { check_variable = { BLA_GEH_leader = 6 } } }
+		localization_key = BLA_motomiya_chiaki
+	}
+	text = {
+		trigger = { BLA = { check_variable = { BLA_GEH_leader = 7 } } }
+		localization_key = BLA_sorasaki_hina
+	}
+	text = {
+		trigger = { BLA = { check_variable = { BLA_GEH_leader = 8 } } }
+		localization_key = BLA_amau_ako
+	}
+	text = {
+		trigger = { BLA = { check_variable = { BLA_GEH_leader = 9 } } }
+		localization_key = BLA_shiromi_iori
+	}
+	text = {
+		trigger = { BLA = { check_variable = { BLA_GEH_leader = 10 } } }
+		localization_key = BLA_hinomiya_chinatsu
+	}
+	text = {
+		trigger = { BLA = { check_variable = { BLA_GEH_leader = 11 } } }
+		localization_key = BLA_rikuhachima_aru
+	}
+	text = {
+		trigger = { BLA = { check_variable = { BLA_GEH_leader = 12 } } }
+		localization_key = BLA_asagi_mutsuki
+	}
+	text = {
+		trigger = { BLA = { check_variable = { BLA_GEH_leader = 13 } } }
+		localization_key = BLA_onikata_kayoko
+	}
+	text = {
+		trigger = { BLA = { check_variable = { BLA_GEH_leader = 14 } } }
+		localization_key = BLA_igusa_haruka
+	}
+	text = {
+		trigger = { BLA = { check_variable = { BLA_GEH_leader = 15 } } }
+		localization_key = BLA_kurodate_haruna
+	}
+	text = {
+		trigger = { BLA = { check_variable = { BLA_GEH_leader = 16 } } }
+		localization_key = BLA_wanibuchi_akari
+	}
+	text = {
+		trigger = { BLA = { check_variable = { BLA_GEH_leader = 17 } } }
+		localization_key = BLA_shishido_izumi
+	}
+	text = {
+		trigger = { BLA = { check_variable = { BLA_GEH_leader = 18 } } }
+		localization_key = BLA_akashi_zunko
+	}
+	text = {
+		trigger = { BLA = { check_variable = { BLA_GEH_leader = 19 } } }
+		localization_key = BLA_aikiyo_fuuka
+	}
+	text = {
+		trigger = { BLA = { check_variable = { BLA_GEH_leader = 20 } } }
+		localization_key = BLA_ushimaki_juuri
+	}
+	text = {
+		trigger = { BLA = { check_variable = { BLA_GEH_leader = 21 } } }
+		localization_key = BLA_himuro_sena
+	}
+	text = {
+		trigger = { BLA = { check_variable = { BLA_GEH_leader = 22 } } }
+		localization_key = BLA_kinugawa_kasumi
+	}
+	text = {
+		trigger = { BLA = { check_variable = { BLA_GEH_leader = 23 } } }
+		localization_key = BLA_shimokura_megu
+	}
+	text = {
+		trigger = { BLA = { check_variable = { BLA_GEH_leader = 24 } } }
+		localization_key = BLA_hatami_erika
+	}
+	text = {
+		trigger = { BLA = { check_variable = { BLA_GEH_leader = 25 } } }
+		localization_key = BLA_yozakura_kirara
+	}
+	text = {
+		trigger = { BLA = { check_variable = { BLA_GEH_leader = 26 } } }
+		localization_key = BLA_furihata_mayumi
+	}
+	text = {
+		trigger = { BLA = { check_variable = { BLA_GEH_leader = 27 } } }
+		localization_key = BLA_myouraku_caren
+	}
+	text = {
+		trigger = { BLA = { check_variable = { BLA_GEH_leader = 28 } } }
+		localization_key = BLA_myouraku_caren
+	}
+	text = {
+		localization_key = BLA_gehenna_participate_tt_NOT
+	}
+}
+defined_text = {
+	name = GehennaLeader
+	text = {
+		trigger = { BLA = { check_variable = { BLA_GEH_leader = 1 } } }
+		localization_key = BLA_empty_leader_tt
+	}
+	text = {
+		trigger = { BLA = { check_variable = { BLA_GEH_leader = 2 } } }
+		localization_key = BLA_hanuma_makoto
+	}
+	text = {
+		trigger = { BLA = { check_variable = { BLA_GEH_leader = 3 } } }
+		localization_key = BLA_natsume_iroha
+	}
+	text = {
+		trigger = { BLA = { check_variable = { BLA_GEH_leader = 4 } } }
+		localization_key = BLA_tanga_ibuki
+	}
+	text = {
+		trigger = { BLA = { check_variable = { BLA_GEH_leader = 5 } } }
+		localization_key = BLA_kyougoku_satsuki
+	}
+	text = {
+		trigger = { BLA = { check_variable = { BLA_GEH_leader = 6 } } }
+		localization_key = BLA_motomiya_chiaki
+	}
+	text = {
+		trigger = { BLA = { check_variable = { BLA_GEH_leader = 7 } } }
+		localization_key = BLA_sorasaki_hina
+	}
+	text = {
+		trigger = { BLA = { check_variable = { BLA_GEH_leader = 8 } } }
+		localization_key = BLA_amau_ako
+	}
+	text = {
+		trigger = { BLA = { check_variable = { BLA_GEH_leader = 9 } } }
+		localization_key = BLA_shiromi_iori
+	}
+	text = {
+		trigger = { BLA = { check_variable = { BLA_GEH_leader = 10 } } }
+		localization_key = BLA_hinomiya_chinatsu
+	}
+	text = {
+		trigger = { BLA = { check_variable = { BLA_GEH_leader = 11 } } }
+		localization_key = BLA_rikuhachima_aru
+	}
+	text = {
+		trigger = { BLA = { check_variable = { BLA_GEH_leader = 12 } } }
+		localization_key = BLA_asagi_mutsuki
+	}
+	text = {
+		trigger = { BLA = { check_variable = { BLA_GEH_leader = 13 } } }
+		localization_key = BLA_onikata_kayoko
+	}
+	text = {
+		trigger = { BLA = { check_variable = { BLA_GEH_leader = 14 } } }
+		localization_key = BLA_igusa_haruka
+	}
+	text = {
+		trigger = { BLA = { check_variable = { BLA_GEH_leader = 15 } } }
+		localization_key = BLA_kurodate_haruna
+	}
+	text = {
+		trigger = { BLA = { check_variable = { BLA_GEH_leader = 16 } } }
+		localization_key = BLA_wanibuchi_akari
+	}
+	text = {
+		trigger = { BLA = { check_variable = { BLA_GEH_leader = 17 } } }
+		localization_key = BLA_shishido_izumi
+	}
+	text = {
+		trigger = { BLA = { check_variable = { BLA_GEH_leader = 18 } } }
+		localization_key = BLA_akashi_zunko
+	}
+	text = {
+		trigger = { BLA = { check_variable = { BLA_GEH_leader = 19 } } }
+		localization_key = BLA_aikiyo_fuuka
+	}
+	text = {
+		trigger = { BLA = { check_variable = { BLA_GEH_leader = 20 } } }
+		localization_key = BLA_ushimaki_juuri
+	}
+	text = {
+		trigger = { BLA = { check_variable = { BLA_GEH_leader = 21 } } }
+		localization_key = BLA_himuro_sena
+	}
+	text = {
+		trigger = { BLA = { check_variable = { BLA_GEH_leader = 22 } } }
+		localization_key = BLA_kinugawa_kasumi
+	}
+	text = {
+		trigger = { BLA = { check_variable = { BLA_GEH_leader = 23 } } }
+		localization_key = BLA_shimokura_megu
+	}
+	text = {
+		trigger = { BLA = { check_variable = { BLA_GEH_leader = 24 } } }
+		localization_key = BLA_hatami_erika
+	}
+	text = {
+		trigger = { BLA = { check_variable = { BLA_GEH_leader = 25 } } }
+		localization_key = BLA_yozakura_kirara
+	}
+	text = {
+		trigger = { BLA = { check_variable = { BLA_GEH_leader = 26 } } }
+		localization_key = BLA_furihata_mayumi
+	}
+	text = {
+		trigger = { BLA = { check_variable = { BLA_GEH_leader = 27 } } }
+		localization_key = BLA_myouraku_caren
+	}
+	text = {
+		trigger = { BLA = { check_variable = { BLA_GEH_leader = 28 } } }
+		localization_key = BLA_myouraku_caren
+	}
+	text = {
+		localization_key = BLA_gehenna_participate_tt_NOT
+	}
+}
+defined_text = {
+	name = GehennaLeader
+	text = {
+		trigger = { BLA = { check_variable = { BLA_GEH_leader = 1 } } }
+		localization_key = BLA_empty_leader_tt
+	}
+	text = {
+		trigger = { BLA = { check_variable = { BLA_GEH_leader = 2 } } }
+		localization_key = BLA_hanuma_makoto
+	}
+	text = {
+		trigger = { BLA = { check_variable = { BLA_GEH_leader = 3 } } }
+		localization_key = BLA_natsume_iroha
+	}
+	text = {
+		trigger = { BLA = { check_variable = { BLA_GEH_leader = 4 } } }
+		localization_key = BLA_tanga_ibuki
+	}
+	text = {
+		trigger = { BLA = { check_variable = { BLA_GEH_leader = 5 } } }
+		localization_key = BLA_kyougoku_satsuki
+	}
+	text = {
+		trigger = { BLA = { check_variable = { BLA_GEH_leader = 6 } } }
+		localization_key = BLA_motomiya_chiaki
+	}
+	text = {
+		trigger = { BLA = { check_variable = { BLA_GEH_leader = 7 } } }
+		localization_key = BLA_sorasaki_hina
+	}
+	text = {
+		trigger = { BLA = { check_variable = { BLA_GEH_leader = 8 } } }
+		localization_key = BLA_amau_ako
+	}
+	text = {
+		trigger = { BLA = { check_variable = { BLA_GEH_leader = 9 } } }
+		localization_key = BLA_shiromi_iori
+	}
+	text = {
+		trigger = { BLA = { check_variable = { BLA_GEH_leader = 10 } } }
+		localization_key = BLA_hinomiya_chinatsu
+	}
+	text = {
+		trigger = { BLA = { check_variable = { BLA_GEH_leader = 11 } } }
+		localization_key = BLA_rikuhachima_aru
+	}
+	text = {
+		trigger = { BLA = { check_variable = { BLA_GEH_leader = 12 } } }
+		localization_key = BLA_asagi_mutsuki
+	}
+	text = {
+		trigger = { BLA = { check_variable = { BLA_GEH_leader = 13 } } }
+		localization_key = BLA_onikata_kayoko
+	}
+	text = {
+		trigger = { BLA = { check_variable = { BLA_GEH_leader = 14 } } }
+		localization_key = BLA_igusa_haruka
+	}
+	text = {
+		trigger = { BLA = { check_variable = { BLA_GEH_leader = 15 } } }
+		localization_key = BLA_kurodate_haruna
+	}
+	text = {
+		trigger = { BLA = { check_variable = { BLA_GEH_leader = 16 } } }
+		localization_key = BLA_wanibuchi_akari
+	}
+	text = {
+		trigger = { BLA = { check_variable = { BLA_GEH_leader = 17 } } }
+		localization_key = BLA_shishido_izumi
+	}
+	text = {
+		trigger = { BLA = { check_variable = { BLA_GEH_leader = 18 } } }
+		localization_key = BLA_akashi_zunko
+	}
+	text = {
+		trigger = { BLA = { check_variable = { BLA_GEH_leader = 19 } } }
+		localization_key = BLA_aikiyo_fuuka
+	}
+	text = {
+		trigger = { BLA = { check_variable = { BLA_GEH_leader = 20 } } }
+		localization_key = BLA_ushimaki_juuri
+	}
+	text = {
+		trigger = { BLA = { check_variable = { BLA_GEH_leader = 21 } } }
+		localization_key = BLA_himuro_sena
+	}
+	text = {
+		trigger = { BLA = { check_variable = { BLA_GEH_leader = 22 } } }
+		localization_key = BLA_kinugawa_kasumi
+	}
+	text = {
+		trigger = { BLA = { check_variable = { BLA_GEH_leader = 23 } } }
+		localization_key = BLA_shimokura_megu
+	}
+	text = {
+		trigger = { BLA = { check_variable = { BLA_GEH_leader = 24 } } }
+		localization_key = BLA_hatami_erika
+	}
+	text = {
+		trigger = { BLA = { check_variable = { BLA_GEH_leader = 25 } } }
+		localization_key = BLA_yozakura_kirara
+	}
+	text = {
+		trigger = { BLA = { check_variable = { BLA_GEH_leader = 26 } } }
+		localization_key = BLA_furihata_mayumi
+	}
+	text = {
+		trigger = { BLA = { check_variable = { BLA_GEH_leader = 27 } } }
+		localization_key = BLA_myouraku_caren
+	}
+	text = {
+		trigger = { BLA = { check_variable = { BLA_GEH_leader = 28 } } }
+		localization_key = BLA_myouraku_caren
+	}
+	text = {
+		localization_key = BLA_gehenna_participate_tt_NOT
+	}
+}
+#state flag
 defined_text = {
 	name = GetBLASchoolName
 	text = {
@@ -179,12 +1282,205 @@ defined_text = {
 	text = {
 		trigger = { has_state_flag = BLA_cronos_state_flag }
 		localization_key = BLA_cronos_state
-	} 
+	}
 	text = {
 		trigger = { has_state_flag = BLA_odyssey_state_flag }
 		localization_key = BLA_odyssey_state
 	}
 	text = {
 		localization_key = BLA_kivotos_colony_state
+	}
+}
+#dynamic modifier
+defined_text = {
+	name = GetBLAAirForceDynModEquipCheckZero
+	text = {
+		trigger = {
+		    check_variable = { BLA_air_force_fighter_build_cost_ic = 0 }
+		    check_variable = { BLA_air_force_heavy_fighter_build_cost_ic = 0 }
+		    check_variable = { BLA_air_force_cas_build_cost_ic = 0 }
+		    check_variable = { BLA_air_force_tactical_bomber_build_cost_ic = 0 }
+		    check_variable = { BLA_air_force_strategic_bomber_build_cost_ic = 0 }
+		    check_variable = { BLA_air_force_tactical_bomber_air_attack = 0 }
+		    check_variable = { BLA_air_force_heavy_fighter_air_attack = 0 }
+		    check_variable = { BLA_air_force_cas_air_ground_attack = 0 }
+		    check_variable = { BLA_air_force_tactical_bomber_air_ground_attack = 0 }
+		}
+		localization_key = NULL_tt
+	}
+	text = {
+		localization_key = BLA_air_force_equipment_nonzero_tt
+	}
+}
+defined_text = {
+	name = GetBLAairforcefighter
+	text = {
+		trigger = {
+		    check_variable = { BLA_air_force_fighter_build_cost_ic = 0 }
+		}
+		localization_key = NULL_tt
+	}
+	text = {
+		localization_key = fighter_tt
+	}
+}
+defined_text = {
+	name = GetBLAairforcefighterbuildcostic
+	text = {
+		trigger = {
+		    check_variable = { BLA_air_force_fighter_build_cost_ic = 0 }
+		}
+		localization_key = NULL_tt
+	}
+	text = {
+		localization_key = BLAairforcefighterbuildcostic_tt
+	}
+}
+defined_text = {
+	name = GetBLAairforceheavyfighter
+	text = {
+		trigger = {
+		    check_variable = { BLA_air_force_heavy_fighter_air_attack = 0 }
+		    check_variable = { BLA_air_force_heavy_fighter_build_cost_ic = 0 }
+		}
+		localization_key = NULL_tt
+	}
+	text = {
+		localization_key = heavy_fighter_tt
+	}
+}
+defined_text = {
+	name = GetBLAairforceheavyfighterairattack
+	text = {
+		trigger = {
+		    check_variable = { BLA_air_force_heavy_fighter_air_attack = 0 }
+		}
+		localization_key = NULL_tt
+	}
+	text = {
+		localization_key = BLAairforceheavyfighterairattack_tt
+	}
+}
+defined_text = {
+	name = GetBLAairforceheavyfighterbuildcostic
+	text = {
+		trigger = {
+		    check_variable = { BLA_air_force_heavy_fighter_build_cost_ic = 0 }
+		}
+		localization_key = NULL_tt
+	}
+	text = {
+		localization_key = BLAairforceheavyfighterbuildcostic_tt
+	}
+}
+defined_text = {
+	name = GetBLAairforcecas
+	text = {
+		trigger = {
+		    check_variable = { BLA_air_force_cas_air_ground_attack = 0 }
+		    check_variable = { BLA_air_force_cas_build_cost_ic = 0 }
+		}
+		localization_key = NULL_tt
+	}
+	text = {
+		localization_key = cas_tt
+	}
+}
+defined_text = {
+	name = GetBLAairforcecasairgroundattack
+	text = {
+		trigger = {
+		    check_variable = { BLA_air_force_cas_air_ground_attack = 0 }
+		}
+		localization_key = NULL_tt
+	}
+	text = {
+		localization_key = BLAairforcecasairgroundattack_tt
+	}
+}
+defined_text = {
+	name = GetBLAairforcecasbuildcostic
+	text = {
+		trigger = {
+		    check_variable = { BLA_air_force_cas_build_cost_ic = 0 }
+		}
+		localization_key = NULL_tt
+	}
+	text = {
+		localization_key = BLAairforcecasbuildcostic_tt
+	}
+}
+defined_text = {
+	name = GetBLAairforcetacticalbomber
+	text = {
+		trigger = {
+		    check_variable = { BLA_air_force_tactical_bomber_air_attack = 0 }
+		    check_variable = { BLA_air_force_tactical_bomber_air_ground_attack = 0 }
+		    check_variable = { BLA_air_force_tactical_bomber_build_cost_ic = 0 }
+		}
+		localization_key = NULL_tt
+	}
+	text = {
+		localization_key = tactical_bomber_tt
+	}
+}
+defined_text = {
+	name = GetBLAairforcetacticalbomberairattack
+	text = {
+		trigger = {
+		    check_variable = { BLA_air_force_tactical_bomber_air_attack = 0 }
+		}
+		localization_key = NULL_tt
+	}
+	text = {
+		localization_key = BLAairforcetacticalbomberairattack_tt
+	}
+}
+defined_text = {
+	name = GetBLAairforcecasairgroundattack
+	text = {
+		trigger = {
+		    check_variable = { BLA_air_force_tactical_bomber_air_ground_attack = 0 }
+		}
+		localization_key = NULL_tt
+	}
+	text = {
+		localization_key = BLAairforcetacticalbomberairgroundattack_tt
+	}
+}
+defined_text = {
+	name = GetBLAairforcetacticalbomberbuildcostic
+	text = {
+		trigger = {
+		    check_variable = { BLA_air_force_tactical_bomber_build_cost_ic = 0 }
+		}
+		localization_key = NULL_tt
+	}
+	text = {
+		localization_key = BLAairforcetacticalbomberbuildcostic_tt
+	}
+}
+defined_text = {
+	name = GetBLAairforcestrategicbomber
+	text = {
+		trigger = {
+		    check_variable = { BLA_air_force_strategic_bomber_build_cost_ic = 0 }
+		}
+		localization_key = NULL_tt
+	}
+	text = {
+		localization_key = strategic_bomber_tt
+	}
+}
+defined_text = {
+	name = GetBLAairforcestrategicbomberbuildcostic
+	text = {
+		trigger = {
+		    check_variable = { BLA_air_force_strategic_bomber_build_cost_ic = 0 }
+		}
+		localization_key = NULL_tt
+	}
+	text = {
+		localization_key = BLAairforcestrategicbomberbuildcostic_tt
 	}
 }

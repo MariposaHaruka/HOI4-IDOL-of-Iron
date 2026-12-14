@@ -13,7 +13,6 @@ BLA_is_student_government = {
 BLA_shanhaijing_participate = {
 	custom_trigger_tooltip = {
 		tooltip = BLA_shanhaijing_participate_tt
-		has_completed_focus = BLA_32002B
 		NOT = { has_country_flag = BLA_shanhaijing_not_participated }
 		has_country_flag = BLA_shanhaijing_not_integrated
 		SHA = { exists = no }
@@ -23,7 +22,6 @@ BLA_shanhaijing_participate = {
 BLA_redwinter_participate = {
 	custom_trigger_tooltip = {
 		tooltip = BLA_redwinter_participate_tt
-		has_completed_focus = BLA_32002B
 		NOT = { has_country_flag = BLA_redwinter_not_participated }
 		has_country_flag = BLA_redwinter_not_integrated
 		RED = { exists = no }
@@ -33,7 +31,6 @@ BLA_redwinter_participate = {
 BLA_gehenna_participate = {
 	custom_trigger_tooltip = {
 		tooltip = BLA_gehenna_participate_tt
-		has_completed_focus = BLA_32002B
 		NOT = { has_country_flag = BLA_gehenna_not_participated }
 		has_country_flag = BLA_gehenna_not_integrated
 		GEH = { exists = no }
@@ -43,7 +40,6 @@ BLA_gehenna_participate = {
 BLA_hyakkiyako_participate = {
 	custom_trigger_tooltip = {
 		tooltip = BLA_hyakkiyako_participate_tt
-		has_completed_focus = BLA_32002B
 		NOT = { has_country_flag = BLA_hyakkiyako_not_participated }
 		has_country_flag = BLA_hyakkiyako_not_integrated
 		HYA = { exists = no }
@@ -53,7 +49,6 @@ BLA_hyakkiyako_participate = {
 BLA_millenium_participate = {
 	custom_trigger_tooltip = {
 		tooltip = BLA_millenium_participate_tt
-		has_completed_focus = BLA_32002B
 		NOT = { has_country_flag = BLA_millenium_not_participated }
 		has_country_flag = BLA_millenium_not_integrated
 		MIL = { exists = no }
@@ -63,7 +58,6 @@ BLA_millenium_participate = {
 BLA_trinity_participate = {
 	custom_trigger_tooltip = {
 		tooltip = BLA_trinity_participate_tt
-		has_completed_focus = BLA_32002B
 		NOT = { has_country_flag = BLA_trinity_not_participated }
 		has_country_flag = BLA_trinity_not_integrated
 		TRN = { exists = no }
@@ -73,7 +67,6 @@ BLA_trinity_participate = {
 BLA_abydos_participate = {
 	custom_trigger_tooltip = {
 		tooltip = BLA_abydos_participate_tt
-		has_completed_focus = BLA_32002B
 		NOT = { has_country_flag = BLA_abydos_not_participated }
 		has_country_flag = BLA_abydos_not_integrated
 		ABY = { exists = no }
@@ -83,7 +76,6 @@ BLA_abydos_participate = {
 BLA_arius_participate = {
 	custom_trigger_tooltip = {
 		tooltip = BLA_arius_participate_tt
-		has_completed_focus = BLA_32002B
 		NOT = { has_country_flag = BLA_arius_not_participated }
 		has_country_flag = BLA_arius_not_integrated
 		ARI = { exists = no }
@@ -120,10 +112,18 @@ BLA_highlander_participate = {
 BLA_wildhunt_participate = {
 	custom_trigger_tooltip = {
 		tooltip = BLA_wildhunt_participate_tt
-		has_completed_focus = BLA_32002B
 		NOT = { has_country_flag = BLA_wildhunt_not_participated }
 		has_country_flag = BLA_wildhunt_not_integrated
 		WIL = { exists = no }
+		BLA_is_student_government = yes
+	}
+}
+BLA_odyssey_participate = {
+	custom_trigger_tooltip = {
+		tooltip = BLA_odyssey_participate_tt
+		NOT = { has_country_flag = BLA_odyssey_not_participated }
+		has_country_flag = BLA_odyssey_not_integrated
+		ODY = { exists = no }
 		BLA_is_student_government = yes
 	}
 }
@@ -132,98 +132,170 @@ BLA_wildhunt_participate = {
 BLA_shanhaijing_integrate = {
 	custom_trigger_tooltip = {
 		tooltip = BLA_shanhaijing_integrate_tt
-		NOT = { has_country_flag = BLA_shanhaijing_not_integrated }
-		SHA = { exists = no }
-		BLA_is_student_government = yes
+		OR = {
+			AND = {
+				NOT = { has_country_flag = BLA_shanhaijing_not_integrated }
+				SHA = { exists = no }
+				BLA_is_student_government = yes
+			}
+			has_cosmetic_tag = BLA_SHA
+		}
 	}
 }
 BLA_redwinter_integrate = {
 	custom_trigger_tooltip = {
 		tooltip = BLA_redwinter_integrate_tt
-		NOT = { has_country_flag = BLA_redwinter_not_integrated }
-		RED = { exists = no }
-		BLA_is_student_government = yes
+		OR = {
+			AND = {
+				NOT = { has_country_flag = BLA_redwinter_not_integrated }
+				RED = { exists = no }
+				BLA_is_student_government = yes
+			}
+			has_cosmetic_tag = BLA_RED
+		}
 	}
 }
 BLA_gehenna_integrate = {
 	custom_trigger_tooltip = {
 		tooltip = BLA_gehenna_integrate_tt
-		NOT = { has_country_flag = BLA_gehenna_not_integrated }
-		GEH = { exists = no }
-		BLA_is_student_government = yes
+		OR = {
+			AND = {
+				NOT = { has_country_flag = BLA_gehenna_not_integrated }
+				GEH = { exists = no }
+				BLA_is_student_government = yes
+			}
+			has_cosmetic_tag = BLA_GEH
+		}
 	}
 }
 BLA_hyakkiyako_integrate = {
 	custom_trigger_tooltip = {
 		tooltip = BLA_hyakkiyako_integrate_tt
-		NOT = { has_country_flag = BLA_hyakkiyako_not_integrated }
-		HYA = { exists = no }
-		BLA_is_student_government = yes
+		OR = {
+			AND = {
+				NOT = { has_country_flag = BLA_hyakkiyako_not_integrated }
+				HYA = { exists = no }
+				BLA_is_student_government = yes
+			}
+			has_cosmetic_tag = BLA_HYA
+		}
 	}
 }
 BLA_millenium_integrate = {
 	custom_trigger_tooltip = {
 		tooltip = BLA_millenium_integrate_tt
-		NOT = { has_country_flag = BLA_millenium_not_integrated }
-		MIL = { exists = no }
-		BLA_is_student_government = yes
+		OR = {
+			AND = {
+				NOT = { has_country_flag = BLA_millenium_not_integrated }
+				MIL = { exists = no }
+				BLA_is_student_government = yes
+			}
+			has_cosmetic_tag = BLA_MIL
+		}
 	}
 }
 BLA_trinity_integrate = {
 	custom_trigger_tooltip = {
 		tooltip = BLA_trinity_integrate_tt
-		NOT = { has_country_flag = BLA_trinity_not_integrated }
-		TRN = { exists = no }
-		BLA_is_student_government = yes
+		OR = {
+			AND = {
+				NOT = { has_country_flag = BLA_trinity_not_integrated }
+				TRN = { exists = no }
+				BLA_is_student_government = yes
+			}
+			has_cosmetic_tag = BLA_TRN
+		}
 	}
 }
 BLA_abydos_integrate = {
 	custom_trigger_tooltip = {
 		tooltip = BLA_abydos_integrate_tt
-		NOT = { has_country_flag = BLA_abydos_not_integrated }
-		ABY = { exists = no }
-		BLA_is_student_government = yes
+		OR = {
+			AND = {
+				NOT = { has_country_flag = BLA_abydos_not_integrated }
+				ABY = { exists = no }
+				BLA_is_student_government = yes
+			}
+			has_cosmetic_tag = BLA_ABY
+		}
 	}
 }
 BLA_arius_integrate = {
 	custom_trigger_tooltip = {
 		tooltip = BLA_arius_integrate_tt
-		NOT = { has_country_flag = BLA_arius_not_integrated }
-		ARI = { exists = no }
-		BLA_is_student_government = yes
+		OR = {
+			AND = {
+				NOT = { has_country_flag = BLA_arius_not_integrated }
+				ARI = { exists = no }
+				BLA_is_student_government = yes
+			}
+			has_cosmetic_tag = BLA_ARI
+		}
 	}
 }
 BLA_valkyrie_integrate = {
 	custom_trigger_tooltip = {
 		tooltip = BLA_valkyrie_integrate_tt
-		NOT = { has_country_flag = BLA_valkyrie_not_integrated }
-		VAL = { exists = no }
-		BLA_is_student_government = yes
+		OR = {
+			AND = {
+				NOT = { has_country_flag = BLA_valkyrie_not_integrated }
+				VAL = { exists = no }
+				BLA_is_student_government = yes
+			}
+			has_cosmetic_tag = BLA_VAL
+		}
 	}
 }
 BLA_srt_integrate = {
 	custom_trigger_tooltip = {
 		tooltip = BLA_redwinter_integrate_tt
-		NOT = { has_country_flag = BLA_srt_not_integrated }
-		SRT = { exists = no }
-		BLA_is_student_government = yes
+		OR = {
+			AND = {
+				NOT = { has_country_flag = BLA_srt_not_integrated }
+				SRT = { exists = no }
+				BLA_is_student_government = yes
+			}
+			has_cosmetic_tag = BLA_SRT
+		}
 	}
 }
 BLA_highlander_integrate = {
 	custom_trigger_tooltip = {
 		tooltip = BLA_highlander_integrate_tt
-		NOT = { has_country_flag = BLA_highlander_not_integrated }
-		HIG = { exists = no }
-		BLA_is_student_government = yes
+		OR = {
+			AND = {
+				NOT = { has_country_flag = BLA_highlander_not_integrated }
+				HIG = { exists = no }
+				BLA_is_student_government = yes
+			}
+			has_cosmetic_tag = BLA_HIG
+		}
 	}
 }
 BLA_wildhunt_integrate = {
 	custom_trigger_tooltip = {
 		tooltip = BLA_wildhunt_integrate_tt
-		has_completed_focus = BLA_31233
-		NOT = { has_country_flag = BLA_wildhunt_not_integrated }
-		WIL = { exists = no }
-		BLA_is_student_government = yes
+		OR = {
+			AND = {
+				NOT = { has_country_flag = BLA_wildhunt_not_integrated }
+				WIL = { exists = no }
+				BLA_is_student_government = yes
+			}
+			has_cosmetic_tag = BLA_WIL
+		}
+	}
+}
+BLA_odyssey_integrate = {
+	custom_trigger_tooltip = {
+		tooltip = BLA_odyssey_integrate_tt
+		OR = {
+			AND = {
+				NOT = { has_country_flag = BLA_odyssey_not_integrated }
+				ODY = { exists = no }
+				BLA_is_student_government = yes
+			}
+			has_cosmetic_tag = BLA_ODY
+		}
 	}
 }
 
@@ -243,6 +315,7 @@ BLA_not_ruled_by_school = {
 		NOT = { has_cosmetic_tag = BLA_TRN }
 		NOT = { has_cosmetic_tag = BLA_VAL }
 		NOT = { has_cosmetic_tag = BLA_WIL }
+		NOT = { has_cosmetic_tag = BLA_ODY }
 	}
 }
 
@@ -354,6 +427,7 @@ BLA_army_united = {
 			BLA_srt_integrate = yes
 			BLA_highlander_integrate = yes
 			BLA_wildhunt_integrate = yes
+			BLA_odyssey_integrate = yes
 		}
 		check_variable = { BLA_integrated_army > 2 }
 	}

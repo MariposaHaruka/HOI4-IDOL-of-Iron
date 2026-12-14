@@ -121,6 +121,7 @@ add_ideas = {
 
 add_dynamic_modifier = { modifier = BLA_industry_modifier }
 add_dynamic_modifier = { modifier = BLA_army }
+add_dynamic_modifier = { modifier = BLA_navy }
 add_dynamic_modifier = { modifier = BLA_bad_administrative }
 
 ## BLA_industry
@@ -153,31 +154,21 @@ set_variable = { BLA_navy_screen_ship_build_cost_ic = 0.15 } ### 별도 국민�
 set_variable = { BLA_navy_submarine_build_cost_ic = 0.15 } ### 별도 국민정신 적용
 
 ## BLA_air_force
-set_variable = { BLA_air_force_experience_gain_air_factor = -0.50 }
-set_variable = { BLA_air_force_air_mastery_gain_factor = -0.30 }
-set_variable = { BLA_air_force_air_accidents_factor = 0.25 }
-set_variable = { BLA_air_force_air_mission_efficiency = -0.15 }
-set_variable = { BLA_air_force_air_training_xp_gain_factor = -0.30 }
-set_variable = { BLA_air_force_air_range_factor = -0.10 }
-set_variable = { BLA_air_force_air_ace_generation_chance_factor = -0.60 }
-set_variable = { BLA_air_force_air_superiority_efficiency = -0.20 }
-set_variable = { BLA_air_force_air_cas_efficiency = -0.25 }
-set_variable = { BLA_air_force_air_strategic_bomber_bombing_factor = -0.30 }
-set_variable = { BLA_air_force_air_intercept_efficiency = -0.15 }
-set_variable = { BLA_air_force_air_nav_efficiency = -0.20 }
-set_variable = { BLA_air_force_air_detection = -0.20 }
-set_variable = { BLA_air_force_air_agility_factor = -0.10 }
+set_variable = { BLA_air_force_air_mastery_gain_factor = -0.4 }
+set_variable = { BLA_air_force_air_ace_generation_chance_factor = -0.2 }
+set_variable = { BLA_air_force_experience_gain_air_factor = -0.2 }
+set_variable = { BLA_air_force_air_training_xp_gain_factor = -0.1 }
+set_variable = { BLA_air_force_air_superiority_efficiency = -0.3 }
+set_variable = { BLA_air_force_air_detection = -0.1 }
+set_variable = { BLA_air_force_air_mission_efficiency = -0.2 }
+set_variable = { BLA_air_force_air_accidents_factor = 0.1 }
+set_variable = { BLA_air_force_air_escort_efficiency = -0.3 }
 
-set_variable = { BLA_air_force_air_transport_build_cost_ic = 0.15 } ### 별도 국민정신 적용
-set_variable = { BLA_air_force_cas_build_cost_ic = 0.15 } ### 별도 국민정신 적용
 set_variable = { BLA_air_force_fighter_build_cost_ic = 0.15 } ### 별도 국민정신 적용
-set_variable = { BLA_air_force_interceptor_build_cost_ic = 0.15 } ### 별도 국민정신 적용
 set_variable = { BLA_air_force_heavy_fighter_build_cost_ic = 0.15 } ### 별도 국민정신 적용
+set_variable = { BLA_air_force_cas_build_cost_ic = 0.15 } ### 별도 국민정신 적용
 set_variable = { BLA_air_force_tactical_bomber_build_cost_ic = 0.15 } ### 별도 국민정신 적용
-set_variable = { BLA_air_force_missile_build_cost_ic = 0.15 } ### 별도 국민정신 적용
-set_variable = { BLA_air_force_naval_bomber_build_cost_ic = 0.15 } ### 별도 국민정신 적용
 set_variable = { BLA_air_force_strategic_bomber_build_cost_ic = 0.15 } ### 별도 국민정신 적용
-set_variable = { BLA_air_force_suicide_build_cost_ic = 0.15 } ### 별도 국민정신 적용
 
 ## BLA_bad_administrative
 set_variable = { BLA_bad_administrative_political_power_gain = -1.0 }
@@ -309,11 +300,17 @@ set_variable = { BLA_bad_administrative_research_cost_factor = 1.5 }
 }
 
 #와일드헌트 예술학원
-427 = { #ioi 임시조치 - 아직 와일드헌트 모디파이어 추가 안함
+427 = {
+	#ioi 임시조치 - 아직 와일드헌트 모디파이어 추가 안함
 	set_variable = { BLA_TRN_recruitable_population_factor = -0.25 }
 	set_variable = { BLA_TRN_local_building_slots_factor = -0.25 }
 	set_variable = { BLA_TRN_state_resources_factor = -0.25 }
 	set_variable = { BLA_TRN_state_production_speed_buildings_factor = -0.25 }
+	# 진짜는 이쪽
+	set_variable = { BLA_WIL_recruitable_population_factor = -0.05 }
+	set_variable = { BLA_WIL_local_building_slots_factor = -0.25 }
+	set_variable = { BLA_WIL_state_resources_factor = -0.25 }
+	set_variable = { BLA_WIL_state_production_speed_buildings_factor = -0.25 }
 }
 
 #트리니티 종합학원
@@ -536,15 +533,15 @@ every_owned_state = { # 아직 해당 주가 없음
 	set_variable = { BLA_VAL_state_resources_factor = -0.25 }
 	set_variable = { BLA_VAL_state_production_speed_buildings_factor = -0.25 }
 }
-every_owned_state = { #이 쪽은 아직 와일드헌트 시스템이 추가 안되서 작동안하는 코드
+every_owned_state = { # 아직 해당 주가 없음
 	limit = {
 		is_owned_by = BLA
-		has_state_flag = BLA_wildhunt_state_flag
+		has_state_flag = BLA_odyssey_state_flag
 	}
-	set_variable = { BLA_WIL_recruitable_population_factor = -0.05 }
-	set_variable = { BLA_WIL_local_building_slots_factor = -0.25 }
-	set_variable = { BLA_WIL_state_resources_factor = -0.25 }
-	set_variable = { BLA_WIL_state_production_speed_buildings_factor = -0.25 }
+	set_variable = { BLA_ODY_recruitable_population_factor = -0.05 }
+	set_variable = { BLA_ODY_local_building_slots_factor = 0 }
+	set_variable = { BLA_ODY_state_resources_factor = -0.65 }
+	set_variable = { BLA_ODY_state_production_speed_buildings_factor = -0.75 }
 }
 
 #외교
@@ -620,6 +617,7 @@ set_country_flag = BLA_valkyrie_not_economic_integrated
 set_country_flag = BLA_srt_not_economic_integrated
 set_country_flag = BLA_highlander_not_economic_integrated
 set_country_flag = BLA_wildhunt_not_economic_integrated
+set_country_flag = BLA_odyssey_not_economic_integrated
 
 set_country_flag = BLA_shanhaijing_not_integrated
 set_country_flag = BLA_redwinter_not_integrated
@@ -633,6 +631,7 @@ set_country_flag = BLA_valkyrie_not_integrated
 set_country_flag = BLA_srt_not_integrated
 set_country_flag = BLA_highlander_not_integrated
 set_country_flag = BLA_wildhunt_not_integrated
+set_country_flag = BLA_odyssey_not_integrated
 
 set_variable = { BLA_GEH_leader = 0 }
 set_variable = { BLA_TRN_leader = 0 }

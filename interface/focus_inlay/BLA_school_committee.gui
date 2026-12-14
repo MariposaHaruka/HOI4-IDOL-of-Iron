@@ -3,7 +3,7 @@ guiTypes = {
 		name = "BLA_school_committee_ui_window"
 		orientation = lower_left
 		position = { x = 0 y = 0 }
-		size = { width = 500 height = 1100 }
+		size = { width = 800 height = 1100 }
 		clipping = no
 
 		#BACKGROUND
@@ -16,7 +16,7 @@ guiTypes = {
 		instantTextBoxType = {
 			name = "BLA_school_committee_titlebox"
 			orientation = upper_left
-			position = { x = -50 y = 20 }
+			position = { x = 250 y = 20 }
 			font = "hoi_36header"
 			context_aware_text = BLA_school_committee_title
 			format = center
@@ -62,6 +62,7 @@ guiTypes = {
 			name = "gehenna_text"
 			orientation = upper_left
 			position = { x= 230 y = 105 }
+			maxWidth = 500
 			font = "hoi_18b"
 			context_aware_text = {
 				localization_key = BLA_school_committee_member_GEH
@@ -108,13 +109,14 @@ guiTypes = {
 			name = "trinity_text"
 			orientation = upper_left
 			position = { x= 230 y = 205 }
+			maxWidth = 500
 			font = "hoi_18b"
 			context_aware_text = {
 				localization_key = BLA_school_committee_member_TRN
 				JOIN_TRN = [BLA.BLATrinitySchoolCommitteeMember]
 			}
 		}
-		
+
 		#MIL
 		iconType = {
 			name = "millenium_flag_frame"
@@ -154,13 +156,14 @@ guiTypes = {
 			name = "millenium_text"
 			orientation = upper_left
 			position = { x= 230 y = 305 }
+			maxWidth = 500
 			font = "hoi_18b"
 			context_aware_text = {
 				localization_key = BLA_school_committee_member_MIL
 				JOIN_MIL = [BLA.BLAMilleniumSchoolCommitteeMember]
 			}
 		}
-		
+
 		#HYA
 		iconType = {
 			name = "hyakkiyako_flag_frame"
@@ -200,13 +203,14 @@ guiTypes = {
 			name = "hyakkiyako_text"
 			orientation = upper_left
 			position = { x= 230 y = 405 }
+			maxWidth = 500
 			font = "hoi_18b"
 			context_aware_text = {
 				localization_key = BLA_school_committee_member_HYA
 				JOIN_HYA = [BLA.BLAHyakkiyakoSchoolCommitteeMember]
 			}
 		}
-		
+
 		#ABY
 		iconType = {
 			name = "abydos_flag_frame"
@@ -246,13 +250,14 @@ guiTypes = {
 			name = "abydos_text"
 			orientation = upper_left
 			position = { x= 230 y = 505 }
+			maxWidth = 500
 			font = "hoi_18b"
 			context_aware_text = {
 				localization_key = BLA_school_committee_member_ABY
 				JOIN_ABY = [BLA.BLAAbydosSchoolCommitteeMember]
 			}
 		}
-		
+
 		#SHA
 		iconType = {
 			name = "shanhaijing_flag_frame"
@@ -292,13 +297,14 @@ guiTypes = {
 			name = "shanhaijing_text"
 			orientation = upper_left
 			position = { x= 230 y = 605 }
+			maxWidth = 500
 			font = "hoi_18b"
 			context_aware_text = {
 				localization_key = BLA_school_committee_member_SHA
 				JOIN_SHA = [BLA.BLAShanhaijingSchoolCommitteeMember]
 			}
 		}
-		
+
 		#RED
 		iconType = {
 			name = "redwinter_flag_frame"
@@ -338,13 +344,14 @@ guiTypes = {
 			name = "redwinter_text"
 			orientation = upper_left
 			position = { x= 230 y = 705 }
+			maxWidth = 500
 			font = "hoi_18b"
 			context_aware_text = {
 				localization_key = BLA_school_committee_member_RED
 				JOIN_RED = [BLA.BLARedwinterSchoolCommitteeMember]
 			}
 		}
-		
+
 		#ARI
 		iconType = {
 			name = "arius_flag_frame"
@@ -384,13 +391,14 @@ guiTypes = {
 			name = "arius_text"
 			orientation = upper_left
 			position = { x= 230 y = 805 }
+			maxWidth = 500
 			font = "hoi_18b"
 			context_aware_text = {
 				localization_key = BLA_school_committee_member_ARI
 				JOIN_ARI = [BLA.BLAAriusSchoolCommitteeMember]
 			}
 		}
-		
+
 		#VAL
 		iconType = {
 			name = "valkyrie_flag_frame"
@@ -430,13 +438,14 @@ guiTypes = {
 			name = "valkyrie_text"
 			orientation = upper_left
 			position = { x= 230 y = 905 }
+			maxWidth = 500
 			font = "hoi_18b"
 			context_aware_text = {
 				localization_key = BLA_school_committee_member_VAL
 				JOIN_VAL = [BLA.BLAValkyrieSchoolCommitteeMember]
 			}
 		}
-		
+
 		#SRT
 		iconType = {
 			name = "srt_flag_frame"
@@ -476,10 +485,152 @@ guiTypes = {
 			name = "srt_text"
 			orientation = upper_left
 			position = { x= 230 y = 1005 }
+			maxWidth = 500
 			font = "hoi_18b"
 			context_aware_text = {
 				localization_key = BLA_school_committee_member_SRT
 				JOIN_SRT = [BLA.BLASRTSchoolCommitteeMember]
+			}
+		}
+
+		#HIG
+		iconType = {
+			name = "hig_flag_frame"
+			spriteType = "GFX_flag_border"
+			orientation = upper_left
+			position = { x= 80 y = 1020 }
+			scale = 0.7
+			centerPosition = yes
+		}
+		iconType = {
+			name = "HIG_flag"
+			spriteType = "GFX_BLA_HIG_flag"
+			orientation = upper_left
+			position = { x= 80 y = 1020 }
+			scale = 0.7
+			context_aware_tooltip = HIGFlag
+			centerPosition = yes
+		}
+		iconType = {
+			name = "hig_leader_frame"
+			spriteType = "GFX_event_leader_frame"
+			orientation = upper_left
+			position = { x= 170 y = 1020 }
+			centerPosition = yes
+			scale = 0.4
+		}
+		iconType = {
+			name = "HIG_leader"
+			spriteType = "GFX_BLA_HIG_notparticipated"
+			orientation = upper_left
+			position = { x= 170 y = 1020 }
+			context_aware_tooltip = HIGLeader
+			centerPosition = yes
+			scale = 0.4
+		}
+		instantTextBoxType = {
+			name = "hig_text"
+			orientation = upper_left
+			position = { x= 230 y = 1005 }
+			maxWidth = 500
+			font = "hoi_18b"
+			context_aware_text = {
+				localization_key = BLA_school_committee_member_HIG
+				JOIN_HIG = [BLA.BLAHIGSchoolCommitteeMember]
+			}
+		}
+
+		#WIL
+		iconType = {
+			name = "wil_flag_frame"
+			spriteType = "GFX_flag_border"
+			orientation = upper_left
+			position = { x= 80 y = 1020 }
+			scale = 0.7
+			centerPosition = yes
+		}
+		iconType = {
+			name = "WIL_flag"
+			spriteType = "GFX_BLA_WIL_flag"
+			orientation = upper_left
+			position = { x= 80 y = 1020 }
+			scale = 0.7
+			context_aware_tooltip = WILFlag
+			centerPosition = yes
+		}
+		iconType = {
+			name = "wil_leader_frame"
+			spriteType = "GFX_event_leader_frame"
+			orientation = upper_left
+			position = { x= 170 y = 1020 }
+			centerPosition = yes
+			scale = 0.4
+		}
+		iconType = {
+			name = "WIL_leader"
+			spriteType = "GFX_BLA_WIL_notparticipated"
+			orientation = upper_left
+			position = { x= 170 y = 1020 }
+			context_aware_tooltip = WILLeader
+			centerPosition = yes
+			scale = 0.4
+		}
+		instantTextBoxType = {
+			name = "wil_text"
+			orientation = upper_left
+			position = { x= 230 y = 1005 }
+			maxWidth = 500
+			font = "hoi_18b"
+			context_aware_text = {
+				localization_key = BLA_school_committee_member_WIL
+				JOIN_WIL = [BLA.BLAWILSchoolCommitteeMember]
+			}
+		}
+
+		#ODY
+		iconType = {
+			name = "ody_flag_frame"
+			spriteType = "GFX_flag_border"
+			orientation = upper_left
+			position = { x= 80 y = 1020 }
+			scale = 0.7
+			centerPosition = yes
+		}
+		iconType = {
+			name = "ODY_flag"
+			spriteType = "GFX_BLA_ODY_flag"
+			orientation = upper_left
+			position = { x= 80 y = 1020 }
+			scale = 0.7
+			context_aware_tooltip = ODYFlag
+			centerPosition = yes
+		}
+		iconType = {
+			name = "ody_leader_frame"
+			spriteType = "GFX_event_leader_frame"
+			orientation = upper_left
+			position = { x= 170 y = 1020 }
+			centerPosition = yes
+			scale = 0.4
+		}
+		iconType = {
+			name = "ODY_leader"
+			spriteType = "GFX_BLA_ODY_notparticipated"
+			orientation = upper_left
+			position = { x= 170 y = 1020 }
+			context_aware_tooltip = ODYLeader
+			centerPosition = yes
+			scale = 0.4
+		}
+		instantTextBoxType = {
+			name = "ody_text"
+			orientation = upper_left
+			position = { x= 230 y = 1005 }
+			maxWidth = 500
+			font = "hoi_18b"
+			context_aware_text = {
+				localization_key = BLA_school_committee_member_ODY
+				JOIN_ODY = [BLA.BLAODYSchoolCommitteeMember]
 			}
 		}
 	}

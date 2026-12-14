@@ -6,7 +6,7 @@ BLA_industry_modifier = {
 BLA_army = {
 	enable = { always = yes }
 	icon = GFX_idea_BLA_dynamic_army
-	
+
 	land_mastery_gain_factor = BLA_army_land_mastery_gain_factor
 
 	#더미 변수
@@ -54,32 +54,52 @@ BLA_navy = {
 BLA_air_force = {
 	enable = { NOT = { has_country_flag = no_air_academy } }
 	icon = GFX_idea_BLA_dynamic_airforce
-	
-	experience_gain_air_factor = BLA_air_force_experience_gain_air_factor
-	air_mastery_gain_factor = BLA_air_force_air_mastery_gain_factor
-	air_accidents_factor = BLA_air_force_air_accidents_factor
-	air_mission_efficiency = BLA_air_force_air_mission_efficiency
-	air_training_xp_gain_factor = BLA_air_force_air_training_xp_gain_factor
-	air_range_factor = BLA_air_force_air_range_factor
-	air_ace_generation_chance_factor = BLA_air_force_air_ace_generation_chance_factor
-	air_superiority_efficiency = BLA_air_force_air_superiority_efficiency
-	air_cas_efficiency = BLA_air_force_air_cas_efficiency
-	air_strategic_bomber_bombing_factor = BLA_air_force_air_strategic_bomber_bombing_factor
-	air_intercept_efficiency = BLA_air_force_air_intercept_efficiency
-	air_nav_efficiency = BLA_air_force_air_nav_efficiency
-	air_detection = BLA_air_force_air_detection
-	air_agility_factor = BLA_air_force_air_agility_factor
 
-	#더미 변수
-	#air_transport_build_cost_ic = BLA_air_force_air_transport_build_cost_ic
-	#cas_build_cost_ic = BLA_air_force_cas_build_cost_ic
-	#fighter_build_cost_ic = BLA_air_force_fighter_build_cost_ic
-	#interceptor_build_cost_ic = BLA_air_force_interceptor_build_cost_ic
-	#tactical_bomber_build_cost_ic = BLA_air_force_tactical_bomber_build_cost_ic
-	#missile_build_cost_ic = BLA_air_force_missile_build_cost_ic
-	#naval_bomber_build_cost_ic = BLA_air_force_naval_bomber_build_cost_ic
-	#strategic_bomber_build_cost_ic = BLA_air_force_strategic_bomber_build_cost_ic
-	#suicide_build_cost_ic = BLA_air_force_suicide_build_cost_ic
+	air_mastery_gain_factor = BLA_air_force_air_mastery_gain_factor
+	air_ace_generation_chance_factor = BLA_air_force_air_ace_generation_chance_factor
+	experience_gain_air_factor = BLA_air_force_experience_gain_air_factor
+	air_training_xp_gain_factor = BLA_air_force_air_training_xp_gain_factor
+	air_superiority_efficiency = BLA_air_force_air_superiority_efficiency
+	air_cas_efficiency = BLA_air_force_air_cas_efficiency #0부터 시작
+	ground_attack_factor = BLA_air_force_ground_attack_factor #0부터 시작
+	air_detection = BLA_air_force_air_detection
+	air_strategic_bomber_bombing_factor = BLA_air_force_air_strategic_bomber_bombing_factor #0부터 시작
+	air_bombing_targetting = BLA_air_force_air_bombing_targetting #0부터 시작
+	air_mission_efficiency = BLA_air_force_air_mission_efficiency
+	air_accidents_factor = BLA_air_force_air_accidents_factor
+	air_range_factor = BLA_air_force_air_range_factor #0부터 시작
+	air_escort_efficiency = BLA_air_force_air_escort_efficiency
+	air_intercept_efficiency = BLA_air_force_air_intercept_efficiency #0부터 시작
+	air_attack_factor = BLA_air_force_air_attack_factor #0부터 시작
+
+	custom_modifier_tooltip = BLA_air_force_equipment_tt
+
+	# 경험치/설계 모디파이어 - 얘네는 0부터 시작
+	experience_gain_tac_bomber_training_factor = BLA_air_force_experience_gain_tac_bomber_training_factor
+	experience_gain_strat_bomber_training_factor = BLA_air_force_experience_gain_strat_bomber_training_factor
+	experience_gain_fighter_training_factor = BLA_air_force_experience_gain_fighter_training_factor
+	experience_gain_heavy_fighter_training_factor = BLA_air_force_experience_gain_heavy_fighter_training_factor
+
+	small_plane_airframe_design_cost_factor = BLA_air_force_small_plane_airframe_design_cost_factor
+	small_plane_cas_airframe_design_cost_factor = BLA_air_force_small_plane_cas_airframe_design_cost_factor
+	small_plane_naval_bomber_airframe_design_cost_factor = BLA_air_force_small_plane_naval_bomber_airframe_design_cost_factor
+	small_plane_suicide_airframe_design_cost_factor = BLA_air_force_small_plane_suicide_airframe_design_cost_factor
+	medium_plane_airframe_design_cost_factor = BLA_air_force_medium_plane_airframe_design_cost_factor
+	medium_plane_fighter_airframe_design_cost_factor = BLA_air_force_medium_plane_fighter_airframe_design_cost_factor
+	medium_plane_scout_plane_airframe_design_cost_factor = BLA_air_force_medium_plane_scout_plane_airframe_design_cost_factor
+	large_plane_airframe_design_cost_factor = BLA_air_force_large_plane_airframe_design_cost_factor
+	large_plane_maritime_patrol_plane_airframe_design_cost_factor = BLA_air_force_large_plane_maritime_patrol_plane_airframe_design_cost_factor
+
+	#툴팁용 더미 변수
+	#BLA_air_force_fighter_build_cost_ic
+	#BLA_air_force_heavy_fighter_air_attack
+	#BLA_air_force_heavy_fighter_build_cost_ic
+	#BLA_air_force_cas_air_ground_attack
+	#BLA_air_force_cas_build_cost_ic
+	#BLA_air_force_tactical_bomber_air_attack
+	#BLA_air_force_tactical_bomber_air_ground_attack
+	#BLA_air_force_tactical_bomber_build_cost_ic
+	#BLA_air_force_strategic_bomber_build_cost_ic
 }
 
 BLA_ABY_modifiers = {
